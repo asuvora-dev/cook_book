@@ -1,0 +1,8 @@
+---
+import Amount from './Amount.astro';
+import type { Ingredient, Seg } from '../lib/recipes';
+interface Props { segs: Seg[]; ingredients: Ingredient[]; lang: 'en' | 'ua' }
+const { segs, ingredients, lang } = Astro.props;
+const byId = Object.fromEntries(ingredients.map((i) => [i.id, i]));
+---
+{segs.map((g) => ('t' in g ? g.t : <Amount ing={byId[g.ing]} lang={lang} q={g.q} class="amt amt-in" />))}

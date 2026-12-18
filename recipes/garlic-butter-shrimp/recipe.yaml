@@ -1,0 +1,50 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: fish-seafood
+meal: [lunch, dinner]
+servings: 2
+active_time: 10   # minutes
+total_time: 40    # minutes
+added: 2026-12-18
+# photo: photo.jpg   # no photo yet: the page shows the category icon
+
+ingredients:
+  - id: shrimp
+    amount: 540
+    unit: g
+    en: Argentine red shrimp, frozen, head-on
+    ua: аргентинські червоні креветки, заморожені, з головами
+  - id: garlic
+    amount: 4
+    unit: clove
+    en: garlic, thinly sliced
+    ua: часник, тонко нарізаний
+  - id: butter
+    amount: 50
+    unit: g
+    en: butter
+    ua: вершкове масло
+  - id: oil
+    amount: 1
+    unit: tbsp
+    en: olive oil
+    ua: оливкова олія
+  - id: salt
+    amount: 0.75
+    unit: tsp
+    en: salt
+    ua: сіль
+  - id: chili
+    amount: 0.25
+    unit: tsp
+    en: chili flakes
+    ua: пластівці чилі
+  - id: lemon
+    amount: 1
+    unit: pcs
+    en: lemon, halved
+    ua: лимон, навпіл
+  - id: parsley
+    amount: 2
+    unit: tbsp
+    en: flat-leaf parsley, chopped
+    ua: петрушка, порізана

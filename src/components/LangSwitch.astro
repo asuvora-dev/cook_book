@@ -1,0 +1,9 @@
+---
+interface Props { lang: 'en' | 'ua'; label: string; enHref: string; uaHref: string; keepQuery?: boolean; id?: string }
+const { lang, label, enHref, uaHref, keepQuery, id } = Astro.props;
+const keep = keepQuery ? { 'data-keep-query': '' } : {};
+---
+<nav class="lang" aria-label={label} id={id}>
+  <a href={enHref} hreflang="en" lang="en" aria-current={lang === 'en' ? 'true' : 'false'} {...keep}>EN</a>
+  <a href={uaHref} hreflang="uk" lang="uk" aria-current={lang === 'ua' ? 'true' : 'false'} {...keep}>UA</a>
+</nav>
