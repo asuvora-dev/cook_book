@@ -1,0 +1,9 @@
+---
+// One scalable amount. The browser re-writes the text when servings change.
+import { formatAmount } from '../lib/amount';
+import type { Ingredient } from '../lib/recipes';
+interface Props { ing: Ingredient; lang: 'en' | 'ua'; q?: number; class?: string }
+const { ing, lang, q, class: cls = 'amt' } = Astro.props;
+const base = q !== undefined && !isNaN(q) ? q : ing.amount ?? 0;
+---
+<span class={cls} data-ing={ing.id} data-q={q !== undefined && !isNaN(q) ? String(q) : undefined}>{formatAmount(base, ing.unit, 1, lang)}</span>

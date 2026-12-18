@@ -1,0 +1,40 @@
+title: Pumpkin Soup with Chicken, Ginger & Red Pepper
+summary: Silky pumpkin soup with red pepper and ginger, with shredded chicken stirred back in.
+equipment: [Large pot (5 l), Stick blender, Two forks]
+
+steps:
+  - title: Thaw the chicken
+    text: Thaw {chicken} chicken breast in the fridge overnight. If the middle is still frozen, keep the sealed bag in cold water until soft.
+  - title: Prep the vegetables
+    text: Peel {pumpkin} pumpkin and cut it into 3 cm cubes. Chop {onion} onions and {pepper} red peppers. Grate {ginger} ginger and crush {garlic} garlic.
+  - title: Soften onion and pepper
+    timer: 7m
+    text: Heat {oil} olive oil in a large pot over medium heat. Add the onions and peppers and cook, stirring, until soft but not brown.
+  - title: Add ginger and garlic
+    timer: 1m
+    text: Add the ginger and garlic and stir until they smell good. Don’t let the garlic brown.
+  - title: Simmer with the chicken
+    timer: 15m
+    text: Add the pumpkin, {stock} chicken stock, {water} water and the whole chicken breast. Bring to a boil, cover and simmer until the pumpkin is soft.
+  - title: Check and remove the chicken
+    timer: 5m
+    text: "Cut into the thickest part of the chicken: it must be white all the way through. If not, simmer 5 min more, then lift it onto a board."
+  - title: Shred the chicken
+    text: Shred the chicken into thin strips with two forks.
+  - title: Blend smooth
+    text: Take the pot off the heat and blend the soup with a stick blender until completely smooth.
+  - title: Finish and season
+    timer: 3m
+    text: Stir in {cream} cream, {salt} salt and {bpepper} black pepper, then add the chicken. Warm through for 3 min without boiling. Add {lemon} lemon juice if you like.
+
+notes:
+  why:
+    - The chicken cooks whole in the soup, so it stays juicy and flavours the broth.
+  tips:
+    - "Blend before adding the cream and chicken: the soup stays silky and the meat stays in strips."
+  substitutions:
+    - Instead of 200 ml cream, use 250 ml milk or coconut milk.
+  serving:
+    - Top with a spoon of cream and black pepper. Good with toasted bread.
+  storage:
+    - Keeps 3 days in the fridge. Freeze without the cream for up to 3 months.

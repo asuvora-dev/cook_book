@@ -1,0 +1,343 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import LangSwitch from '../../components/LangSwitch.astro';
+import { getRecipes } from '../../lib/recipes';
+import { cardImage } from '../../lib/images';
+import { CATEGORIES, MEALS, ICONS, T, collator, htmlLang, type Lang } from '../../lib/i18n';
+import { P } from '../../lib/paths';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'en' } }, { params: { lang: 'ua' } }];
+}
+
+const lang = Astro.params.lang as Lang;
+const t = T[lang];
+const recipes = getRecipes();
+const coll = collator(lang);
+const fmtTime = (m: number) => {
+  const min = lang === 'ua' ? 'хв' : 'min', h = lang === 'ua' ? 'год' : 'h';
+  return m < 60 ? `${m} ${min}` : `${Math.floor(m / 60)} ${h}` + (m % 60 ? ` ${m % 60} ${min}` : '');
+};
+const norm = (s: string) => s.toLowerCase().replace(/[’ʼ`]/g, "'");
+
+const sections = await Promise.all(
+  CATEGORIES.map(async (c) => {
+    const items = await Promise.all(
+      recipes
+        .filter((r) => r.category === c.key)
+        .sort((a, b) => coll.compare(a[lang].title, b[lang].title))
+        .map(async (r) => ({
+          r,
+          img: r.photo ? await cardImage(r.photo) : null,
+          search: norm([r[lang].title, c[lang], ...r.ingredients.map((i) => i[lang])].join(' | ')),
+        })),
+    );
+    return { cat: c, items };
+  }),
+).then((s) => s.filter((x) => x.items.length));
+
+const usedCats = new Set(sections.map((s) => s.cat.key));
+const cats = CATEGORIES.filter((c) => usedCats.has(c.key));
+const strings = {
+  recipes: [1, 2, 5].map((n) => t.recipes(n)),
+  show: [1, 2, 5].map((n) => t.show(n)),
+};
+---
+<Base title={`${t.title} · Cook Book`} lang={htmlLang(lang)} routeLang={lang}>
+  <svg aria-hidden="true" width="0" height="0" style="position:absolute;width:0;height:0">
+    <defs>
+      <filter id="lgPill" x="0" y="0" width="294" height="54" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+        <feImage href="/img/lg-pill.png" x="0" y="0" width="294" height="54" preserveAspectRatio="none" result="map" />
+        <feDisplacementMap in="SourceGraphic" in2="map" scale="50" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+      <filter id="lgCircle" x="0" y="0" width="54" height="54" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+        <feImage href="/img/lg-circle.png" x="0" y="0" width="54" height="54" preserveAspectRatio="none" result="map" />
+        <feDisplacementMap in="SourceGraphic" in2="map" scale="41" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
+  <div class="home" id="home" data-strings={JSON.stringify(strings)}>
+    <header class="top">
+      <div class="top-l">
+        <h1 class="serif">{t.title}</h1>
+        <span class="offline-pill" role="status"><Icon d={P.offline} size={15} />{t.offline}</span>
+      </div>
+      <LangSwitch lang={lang} label={t.langL} enHref="/en/" uaHref="/ua/" keepQuery />
+    </header>
+
+    <aside class="tip" id="tip" aria-label={t.tipL} hidden>
+      <img src="/pwa/icon-192.png" alt="" width="40" height="40" />
+      <div class="tip-text">
+        <strong>{t.tipH}</strong>
+        <span>{t.tipA} <Icon d={P.share} size={16} label={t.share} class="inline" /> {t.tipB}</span>
+      </div>
+      <button type="button" class="tip-x" id="tip-x" aria-label={t.close}><Icon d={P.close} size={18} sw={2.4} /></button>
+    </aside>
+
+    <div class="cats noscroll" role="group" aria-label={t.catL}>
+      <button type="button" class="chip" data-cat="all" aria-pressed="true">{t.all}</button>
+      {cats.map((c) => <button type="button" class="chip" data-cat={c.key} aria-pressed="false">{c[lang]}</button>)}
+    </div>
+
+    <div class="meals" role="group" aria-label={t.mealL}>
+      {MEALS.map((m) => (
+        <button type="button" class="meal glass" data-meal={m.key} aria-pressed="false">
+          <Icon d={m.icon} size={22} sw={1.7} />
+          <span>{m[lang]}</span>
+        </button>
+      ))}
+    </div>
+
+    <div class="count" id="count" hidden>
+      <span id="count-line"></span>
+      <button type="button" class="link" data-clear-all>{t.clear}</button>
+    </div>
+
+    <main id="list">
+      {sections.map((s) => (
+        <section class="sec" data-sec={s.cat.key}>
+          <h2 class="serif"><span>{s.cat[lang]}</span><span class="sec-n">{s.items.length}</span></h2>
+          <div class="grid">
+            {s.items.map(({ r, img, search }) => (
+              <a href={`/${lang}/${r.slug}/`} class="card" data-cat={r.category} data-meal={r.meal.join(' ')} data-search={search}>
+                <div class="card-ph">
+                  {img ? (
+                    <picture>
+                      <source srcset={img.avif} type="image/avif" />
+                      <img src={img.webp} alt="" width="400" height="300" loading="lazy" decoding="async" />
+                    </picture>
+                  ) : (
+                    <div class="card-icon"><Icon d={ICONS[r.category]} size={40} sw={1.3} /></div>
+                  )}
+                  <span class="card-time glass-photo"><Icon d={P.clock} size={14} sw={2.4} />{fmtTime(r.totalTime)}</span>
+                </div>
+                <h3 class="serif">{r[lang].title}</h3>
+              </a>
+            ))}
+          </div>
+        </section>
+      ))}
+
+      <div class="empty" id="empty" hidden>
+        <Icon d={P.emptySearch} size={44} sw={1.4} />
+        <h2 class="serif">{t.emptyH}</h2>
+        <p>{t.emptyP}</p>
+        <button type="button" class="btn btn-outline" data-clear-all>{t.clearFilters}</button>
+      </div>
+    </main>
+
+    <div class="bar" id="bar">
+      <label class="glass lg-pill search">
+        <Icon d={P.search} size={20} />
+        <input type="search" id="q" aria-label={t.search} placeholder={t.search} autocomplete="off" enterkeyhint="search" />
+        <button type="button" class="q-x" id="q-x" aria-label={t.clearSearch} hidden><Icon d={P.close} size={16} sw={2.4} /></button>
+      </label>
+      <button type="button" class="glass lg-circle filt" id="open-sheet" aria-label={t.filters} aria-haspopup="dialog">
+        <Icon d={P.filters} size={20} />
+        <span class="badge" id="badge" hidden>0</span>
+      </button>
+    </div>
+
+    <div class="scrim" id="scrim" hidden></div>
+    <div class="sheet glass" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-h" hidden>
+      <div class="sheet-top">
+        <h2 class="serif" id="sheet-h">{t.filters}</h2>
+        <button type="button" class="round" data-close-sheet aria-label={t.close}><Icon d={P.close} size={18} sw={2.4} /></button>
+      </div>
+      <div class="eyebrow">{t.catL}</div>
+      <div class="wrap">
+        <button type="button" class="chip" data-cat="all" aria-pressed="true">{t.all}</button>
+        {cats.map((c) => <button type="button" class="chip" data-cat={c.key} aria-pressed="false">{c[lang]}</button>)}
+      </div>
+      <div class="eyebrow" style="margin-top:4px">{t.mealL}</div>
+      <div class="wrap">
+        {MEALS.map((m) => (
+          <button type="button" class="chip chip-meal" data-meal={m.key} aria-pressed="false">
+            <Icon d={m.icon} size={18} sw={1.8} /><span>{m[lang]}</span>
+          </button>
+        ))}
+      </div>
+      <div class="sheet-btns">
+        <button type="button" class="link big" data-clear-filters>{t.clear}</button>
+        <button type="button" class="btn btn-primary show" data-close-sheet id="show-btn"></button>
+      </div>
+    </div>
+  </div>
+</Base>
+
+<script>
+  type S = { recipes: string[]; show: string[] };
+  const root = document.getElementById('home')!;
+  const strings: S = JSON.parse(root.dataset.strings!);
+  const isUa = document.documentElement.dataset.lang === 'ua';
+  // Strings were rendered for 1, 2 and 5 to cover plural forms; swap in the real number.
+  const plural = (list: string[], n: number) => {
+    let i: number;
+    if (isUa) { const a = n % 10, b = n % 100; i = a === 1 && b !== 11 ? 0 : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 1 : 2; }
+    else i = n === 1 ? 0 : 1;
+    return list[i].replace(/\d+/, String(n));
+  };
+  const norm = (s: string) => s.toLowerCase().replace(/[’ʼ`]/g, "'").trim();
+
+  const params = new URLSearchParams(location.search);
+  let q = params.get('q') || '';
+  let cat = params.get('cat') || 'all';
+  let meals = (params.get('meal') || '').split(',').filter(Boolean);
+
+  const $ = <T extends Element>(s: string) => document.querySelector<T>(s)!;
+  const $$ = <T extends Element>(s: string) => Array.from(document.querySelectorAll<T>(s));
+  const qIn = $<HTMLInputElement>('#q');
+  const cards = $$<HTMLAnchorElement>('.card');
+  const secs = $$<HTMLElement>('.sec');
+  if (!$$(`[data-cat="${CSS.escape(cat)}"]`).length) cat = 'all';
+  qIn.value = q;
+
+  function writeUrl() {
+    const p = new URLSearchParams();
+    if (q.trim()) p.set('q', q.trim());
+    if (cat !== 'all') p.set('cat', cat);
+    if (meals.length) p.set('meal', meals.join(','));
+    const s = p.toString();
+    history.replaceState(null, '', location.pathname + (s ? '?' + s : ''));
+    $$<HTMLAnchorElement>('[data-keep-query]').forEach((a) => { a.href = a.pathname + (s ? '?' + s : ''); });
+  }
+
+  function apply() {
+    const words = norm(q).split(/\s+/).filter(Boolean);
+    const count = (useCat: boolean) => cards.filter((c) => {
+      if (useCat && cat !== 'all' && c.dataset.cat !== cat) return false;
+      if (meals.length && !c.dataset.meal!.split(' ').some((m) => meals.includes(m))) return false;
+      return words.every((w) => c.dataset.search!.includes(w));
+    });
+    const shown = new Set(count(true));
+    cards.forEach((c) => { c.hidden = !shown.has(c); });
+    secs.forEach((s) => {
+      const n = s.querySelectorAll('.card:not([hidden])').length;
+      s.hidden = n === 0;
+      s.querySelector('.sec-n')!.textContent = String(n);
+    });
+    $$<HTMLButtonElement>('[data-cat]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cat === cat)));
+    $$<HTMLButtonElement>('[data-meal]').forEach((b) => b.setAttribute('aria-pressed', String(meals.includes(b.dataset.meal!))));
+    const nF = (cat !== 'all' ? 1 : 0) + meals.length;
+    const filtering = !!q.trim() || nF > 0;
+    $('#empty').toggleAttribute('hidden', shown.size > 0);
+    $('#count').toggleAttribute('hidden', !(filtering && shown.size > 0));
+    $('#count-line').textContent = plural(strings.recipes, shown.size);
+    $('#show-btn').textContent = plural(strings.show, shown.size);
+    const badge = $('#badge'); badge.textContent = String(nF); badge.toggleAttribute('hidden', nF === 0);
+    $('#q-x').toggleAttribute('hidden', !q);
+    writeUrl();
+  }
+
+  document.addEventListener('click', (e) => {
+    const el = (e.target as Element).closest<HTMLElement>('button');
+    if (!el) return;
+    if (el.dataset.cat) { cat = el.dataset.cat; apply(); }
+    else if (el.dataset.meal) {
+      const m = el.dataset.meal; meals = meals.includes(m) ? meals.filter((x) => x !== m) : meals.concat(m); apply();
+    } else if (el.hasAttribute('data-clear-all')) { q = ''; qIn.value = ''; cat = 'all'; meals = []; apply(); }
+    else if (el.hasAttribute('data-clear-filters')) { cat = 'all'; meals = []; apply(); }
+  });
+  qIn.addEventListener('input', () => { q = qIn.value; apply(); });
+  qIn.addEventListener('keydown', (e) => { if (e.key === 'Enter') qIn.blur(); });
+  $('#q-x').addEventListener('click', () => { q = ''; qIn.value = ''; apply(); qIn.focus(); });
+
+  // Filter sheet
+  const sheet = $<HTMLElement>('#sheet'), scrim = $<HTMLElement>('#scrim'), opener = $<HTMLButtonElement>('#open-sheet');
+  function setSheet(open: boolean) {
+    sheet.hidden = !open; scrim.hidden = !open; $('#bar').toggleAttribute('hidden', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+    if (open) sheet.querySelector<HTMLElement>('[data-close-sheet]')!.focus(); else opener.focus();
+  }
+  opener.addEventListener('click', () => setSheet(true));
+  scrim.addEventListener('click', () => setSheet(false));
+  $$<HTMLButtonElement>('[data-close-sheet]').forEach((b) => b.addEventListener('click', () => setSheet(false)));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !sheet.hidden) setSheet(false); });
+
+  // Install tip: iPhone/iPad browser only, until closed once.
+  const tip = $<HTMLElement>('#tip');
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  let closed = false; try { closed = !!localStorage.getItem('cb-tip-closed'); } catch {}
+  if (ios && !document.documentElement.classList.contains('is-app') && !closed) tip.hidden = false;
+  $('#tip-x').addEventListener('click', () => { tip.hidden = true; try { localStorage.setItem('cb-tip-closed', '1'); } catch {} });
+
+  apply();
+</script>
+
+<style>
+  .home { max-width: 1180px; margin: 0 auto; padding: 0 16px calc(110px + var(--safe-bottom)); display: flex; flex-direction: column; gap: 14px; }
+  .top {
+    position: sticky; top: 0; z-index: 4; margin: 0 -16px -6px; padding: calc(var(--top-pad) + 8px) 16px 10px;
+    background: var(--white); display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  }
+  .top-l { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  h1 { margin: 0; font-size: 36px; line-height: 1.1; font-weight: 700; letter-spacing: -.01em; color: var(--green); }
+
+  .tip { display: flex; align-items: flex-start; gap: 12px; padding: 14px 8px 14px 16px; border-radius: 22px; background: var(--light); }
+  .tip img { flex: 0 0 40px; border-radius: 10px; }
+  .tip-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; padding-top: 1px; }
+  .tip-text strong { font-size: 15px; font-weight: 800; color: var(--green); }
+  .tip-text span { font-size: 14px; line-height: 1.45; }
+  .tip-text :global(svg.inline) { display: inline; vertical-align: -3px; color: var(--green); }
+  .tip-x { flex: 0 0 44px; width: 44px; height: 44px; margin-top: -6px; border-radius: 999px; border: 0; background: transparent; color: var(--muted); display: flex; align-items: center; justify-content: center; padding: 0; }
+
+  .cats { margin: 0 -16px; padding: 2px 16px; display: flex; gap: 8px; overflow-x: auto; }
+  .meals { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; max-width: 560px; }
+  .meal {
+    height: 62px; border-radius: 18px; padding: 0 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+    font-size: 13px; font-weight: 700; color: var(--green); transition: background-color .15s, color .15s;
+  }
+  .meal[aria-pressed="true"] { background: var(--green); color: var(--light); -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; border-color: var(--green); }
+  @media (hover: hover) { .meal[aria-pressed="false"]:hover { background: var(--green); color: var(--light); } }
+
+  .count { display: flex; align-items: center; justify-content: space-between; margin: 2px 2px -4px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .link { height: 36px; padding: 0 4px; border: 0; background: transparent; font-size: 14px; font-weight: 700; color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+  .link.big { height: 56px; padding: 0 12px; font-size: 16px; }
+
+  main { display: flex; flex-direction: column; gap: 14px; }
+  .sec { display: flex; flex-direction: column; gap: 10px; margin-top: 6px; }
+  .sec h2 { margin: 0 2px; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; font-size: 24px; line-height: 1.2; font-weight: 600; color: var(--green); }
+  .sec-n { font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  @media (min-width: 640px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (min-width: 960px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; } .home { padding-left: 32px; padding-right: 32px; } .top, .cats { margin-left: -32px; margin-right: -32px; padding-left: 32px; padding-right: 32px; } }
+  .card { display: flex; flex-direction: column; text-decoration: none; color: inherit; background: var(--light); border-radius: 22px; overflow: hidden; transition: transform .15s; }
+  .card:active { transform: scale(.98); }
+  .card-ph { position: relative; aspect-ratio: 4 / 3; min-height: 120px; background: #E3E8E4; }
+  .card-ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .card-icon { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--icon); }
+  .card-time { position: absolute; left: 8px; bottom: 8px; height: 30px; padding: 0 10px; border-radius: 999px; display: flex; align-items: center; gap: 5px; font-size: 13px; font-weight: 700; color: var(--light); }
+  .card h3 { margin: 0; padding: 10px 12px 14px; font-size: 17px; line-height: 1.25; font-weight: 700; color: var(--green); }
+
+  .empty { margin-top: 28px; padding: 32px 24px; border-radius: 26px; background: var(--light); display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; color: var(--icon); }
+  .empty h2 { margin: 4px 0 0; font-size: 24px; font-weight: 600; color: var(--green); }
+  .empty p { margin: 0; font-size: 16px; line-height: 1.45; color: var(--muted); }
+  .empty .btn { margin-top: 8px; height: 48px; padding: 0 22px; font-size: 15px; font-weight: 700; border-width: 1.5px; }
+
+  .bar { position: fixed; z-index: 5; left: 50%; transform: translateX(-50%); width: min(100% - 32px, 560px); bottom: max(34px, calc(var(--safe-bottom) + 12px)); display: flex; gap: 10px; align-items: center; }
+  .search { position: relative; flex: 1; height: 54px; border-radius: 999px; padding: 0 8px 0 18px; display: flex; align-items: center; gap: 10px; color: var(--green); overflow: hidden; }
+  .lg-pill { backdrop-filter: url(#lgPill) blur(4px) saturate(150%) brightness(1.05); }
+  .lg-circle { backdrop-filter: url(#lgCircle) blur(4px) saturate(150%) brightness(1.05); }
+  .search input { flex: 1; min-width: 0; height: 44px; border: 0; outline: 0; background: transparent; font-size: 16px; font-weight: 600; color: var(--green); -webkit-appearance: none; appearance: none; }
+  .search input::placeholder { color: var(--muted); opacity: 1; }
+  .search input::-webkit-search-cancel-button { display: none; }
+  .search:focus-within { outline: 3px solid var(--focus); outline-offset: 2px; }
+  .q-x { flex: 0 0 38px; height: 38px; border-radius: 999px; border: 0; background: rgba(30,58,43,.1); color: var(--green); display: flex; align-items: center; justify-content: center; padding: 0; }
+  .filt { position: relative; flex: 0 0 54px; width: 54px; height: 54px; border-radius: 999px; color: var(--green); display: flex; align-items: center; justify-content: center; padding: 0; }
+  .badge { position: absolute; top: -4px; right: -4px; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; background: var(--green); color: var(--light); font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center; border: 2px solid var(--white); }
+
+  .scrim { position: fixed; inset: 0; z-index: 6; background: rgba(16,32,24,.32); }
+  .sheet {
+    position: fixed; z-index: 7; left: 50%; transform: translateX(-50%); width: min(100% - 16px, 560px); bottom: max(8px, var(--safe-bottom));
+    border-radius: 36px; padding: 22px 20px 24px; display: flex; flex-direction: column; gap: 14px; background: rgba(255,255,255,.86);
+    max-height: calc(100% - var(--top-pad) - 16px); overflow-y: auto;
+  }
+  .sheet-top { display: flex; align-items: center; justify-content: space-between; }
+  .sheet h2 { margin: 0; font-size: 26px; font-weight: 700; color: var(--green); }
+  .wrap { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip-meal { display: flex; align-items: center; gap: 6px; padding: 0 16px 0 12px; }
+  .sheet-btns { display: flex; align-items: center; gap: 12px; margin-top: 10px; }
+  .show { flex: 1; height: 56px; font-size: 17px; }
+</style>

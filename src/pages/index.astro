@@ -1,0 +1,25 @@
+---
+// "/" picks a language: the last one used, else the phone's language, else English.
+import Base from '../layouts/Base.astro';
+---
+<Base title="Cook Book" lang="en">
+  <script is:inline>
+    (function () {
+      var l = null;
+      try { l = localStorage.getItem('cb-lang'); } catch (e) {}
+      if (l !== 'en' && l !== 'ua') {
+        var langs = navigator.languages || [navigator.language || 'en'];
+        l = 'en';
+        for (var i = 0; i < langs.length; i++) {
+          var c = String(langs[i]).toLowerCase().slice(0, 2);
+          if (c === 'uk') { l = 'ua'; break; }
+          if (c === 'en') break;
+        }
+      }
+      location.replace('/' + l + '/' + location.search);
+    })();
+  </script>
+  <main style="padding:48px 24px;text-align:center;font-family:var(--sans)">
+    <p><a href="/en/">Recipes (English)</a> · <a href="/ua/" lang="uk">Рецепти (українською)</a></p>
+  </main>
+</Base>

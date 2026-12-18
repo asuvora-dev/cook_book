@@ -1,0 +1,39 @@
+---
+// Shown by the service worker when a page is not saved yet and there is no internet.
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { P } from '../lib/paths';
+---
+<Base title="Offline · Cook Book" lang="en">
+  <div class="off">
+    <div><a href="/" class="round" aria-label="Saved recipes · Збережені рецепти"><Icon d={P.back} size={22} /></a></div>
+    <div class="mid">
+      <span class="ic" aria-hidden="true"><Icon d={P.offline} size={58} sw={1.3} /></span>
+      <section lang="en">
+        <h1 class="serif">You’re offline</h1>
+        <p>This page isn’t saved on your phone yet. Open it once with internet, and next time it works offline.</p>
+      </section>
+      <div class="div" aria-hidden="true"><span></span><Icon d={P.leaf} size={16} sw={1.6} /><span></span></div>
+      <section lang="uk">
+        <h2 class="serif">Немає інтернету</h2>
+        <p>Ця сторінка ще не збережена на телефоні. Відкрийте її один раз з інтернетом — і далі вона працюватиме офлайн.</p>
+      </section>
+    </div>
+    <button type="button" class="btn btn-primary again" onclick="location.reload()">
+      <Icon d={P.reset} size={20} sw={2.4} /><span>Try again · <span lang="uk">Спробувати ще</span></span>
+    </button>
+    <a href="/" class="btn btn-outline saved">Saved recipes ·&nbsp;<span lang="uk">Збережені рецепти</span></a>
+  </div>
+</Base>
+<style>
+  .off { min-height: 100svh; max-width: 520px; margin: 0 auto; padding: calc(var(--top-pad) + 8px) 24px max(34px, calc(var(--safe-bottom) + 12px)); display: flex; flex-direction: column; }
+  .mid { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 22px; padding: 24px 0; }
+  .ic { align-self: center; width: 120px; height: 120px; border-radius: 999px; background: var(--light); display: flex; align-items: center; justify-content: center; color: var(--icon); }
+  section { display: flex; flex-direction: column; gap: 8px; text-align: center; }
+  h1, h2 { margin: 0; font-size: 32px; line-height: 1.15; font-weight: 700; color: var(--green); }
+  p { margin: 0; font-size: 16px; line-height: 1.5; color: var(--muted); }
+  .div { display: flex; align-items: center; gap: 12px; color: var(--tick); }
+  .div span { flex: 1; height: 1px; background: var(--line); }
+  .again { height: 62px; font-size: 18px; }
+  .saved { margin-top: 12px; height: 56px; font-size: 16px; }
+</style>

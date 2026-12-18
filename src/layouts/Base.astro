@@ -1,0 +1,52 @@
+---
+import '@fontsource/manrope/400.css';
+import '@fontsource/manrope/600.css';
+import '@fontsource/manrope/700.css';
+import '@fontsource/manrope/800.css';
+import '@fontsource/playfair-display/600.css';
+import '@fontsource/playfair-display/700.css';
+import '@fontsource/playfair-display/600-italic.css';
+import '../styles/global.css';
+import { DEVICES, splashName } from '../../scripts/devices.mjs';
+
+interface Props { title: string; lang: 'en' | 'uk'; routeLang?: 'en' | 'ua'; description?: string }
+const { title, lang, routeLang, description } = Astro.props;
+---
+<!doctype html>
+<html lang={lang} data-lang={routeLang}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>{title}</title>
+  {description && <meta name="description" content={description} />}
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/pwa/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/pwa/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Cook Book" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  {DEVICES.map((d) => (
+    <link rel="apple-touch-startup-image" href={`/pwa/${splashName(d)}`}
+      media={`screen and (device-width: ${d.w}px) and (device-height: ${d.h}px) and (-webkit-device-pixel-ratio: ${d.r}) and (orientation: portrait)`} />
+  ))}
+  <script is:inline>
+    // Before paint: offline flag, standalone flag, remember language.
+    (function () {
+      var h = document.documentElement;
+      var set = function () { h.classList.toggle('is-offline', !navigator.onLine); };
+      set(); addEventListener('online', set); addEventListener('offline', set);
+      if (navigator.standalone || matchMedia('(display-mode: standalone)').matches) h.classList.add('is-app');
+      var l = h.getAttribute('data-lang');
+      if (l) try { localStorage.setItem('cb-lang', l); } catch (e) {}
+      if ('serviceWorker' in navigator) addEventListener('load', function () { navigator.serviceWorker.register('/sw.js'); });
+    })();
+  </script>
+  <slot name="head" />
+</head>
+<body>
+  <slot />
+</body>
+</html>

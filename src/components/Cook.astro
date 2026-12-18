@@ -1,0 +1,271 @@
+---
+// Cooking mode: a full-screen layer on the recipe page, opened with #cook.
+import Icon from './Icon.astro';
+import Amount from './Amount.astro';
+import StepText from './StepText.astro';
+import type { Recipe } from '../lib/recipes';
+import { ICONS, T, duration, type Lang } from '../lib/i18n';
+import { P } from '../lib/paths';
+
+interface Props { recipe: Recipe; lang: Lang; heroSrc?: string; heroFull?: string; otherHref: string }
+const { recipe: r, lang, heroSrc, heroFull, otherHref } = Astro.props;
+const d = r[lang];
+const t = T[lang];
+const byId = Object.fromEntries(r.ingredients.map((i) => [i.id, i]));
+// "For this step": the step's `uses`, else every ingredient named in its text.
+const stepIngs = d.steps.map((s) => {
+  if (s.uses.length) return s.uses.map((id) => ({ ing: byId[id], q: NaN }));
+  const seen = new Set<string>();
+  return s.segs.flatMap((g) => ('ing' in g && !seen.has(g.ing) ? (seen.add(g.ing), [{ ing: byId[g.ing], q: g.q }]) : []));
+});
+const n = d.steps.length;
+const langSwitch = (
+  { en: `/en/${r.slug}/#cook`, ua: `/ua/${r.slug}/#cook` }
+);
+---
+<div class="ck" id="cook" role="dialog" aria-modal="true" aria-label={t.cooking} hidden>
+  <!-- Start -->
+  <div class="scr stw" data-screen="start">
+    <div class="st-top">
+      <button type="button" class="round" data-close-cook aria-label={t.closeCook}><Icon d={P.close} sw={2.4} /></button>
+      <nav class="lang" aria-label={t.langL}>
+        <a href={langSwitch.en} hreflang="en" lang="en" aria-current={lang === 'en' ? 'true' : 'false'}>EN</a>
+        <a href={langSwitch.ua} hreflang="uk" lang="uk" aria-current={lang === 'ua' ? 'true' : 'false'}>UA</a>
+      </nav>
+    </div>
+    <div class={`st-photo${heroSrc ? '' : ' nophoto'}`}>
+      {heroSrc ? <img src={heroFull} data-thumb={heroSrc} alt={d.title} decoding="async" loading="lazy" /> :
+        <div class="ph-icon"><Icon d={ICONS[r.category]} size={68} sw={1.1} /></div>}
+    </div>
+    <div class="st-body">
+      <div class="eyebrow st-label">{t.cooking}</div>
+      <h2 class="serif st-title">{d.title}</h2>
+      {d.summary && <p class="st-sum">{d.summary}</p>}
+      <div class="st-chips">
+        <span class="pill">{t.stepsN(n)}</span>
+        <span class="pill"><Icon d={P.clock} size={15} sw={2.4} />{duration(r.totalTime * 60, lang)}</span>
+      </div>
+      <div class="st-actions">
+        <div class="st-serv">
+          <span class="serv-h">{t.servings}</span>
+          <div class="stepper">
+            <button type="button" class="sbtn" data-dec aria-label={t.fewer}><Icon d={P.minus} size={22} sw={2.6} /></button>
+            <output aria-live="polite" data-servings>{r.servings}</output>
+            <button type="button" class="sbtn" data-inc aria-label={t.more}><Icon d={P.plus} size={22} sw={2.6} /></button>
+          </div>
+        </div>
+        <button type="button" class="btn btn-primary st-go" data-go="1"><Icon d={P.play} fill size={22} />{t.begin}</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Steps -->
+  <div class="scr sw" data-screen="step" hidden>
+    <div class="a-head">
+      <div class="a-bar">
+        <button type="button" class="round" data-close-cook aria-label={t.closeCook}><Icon d={P.close} sw={2.4} /></button>
+        <div class="step-of" aria-live="polite" id="step-of"></div>
+        <nav class="lang" aria-label={t.langL}>
+          <a href={langSwitch.en} hreflang="en" lang="en" aria-current={lang === 'en' ? 'true' : 'false'}>EN</a>
+          <a href={langSwitch.ua} hreflang="uk" lang="uk" aria-current={lang === 'ua' ? 'true' : 'false'}>UA</a>
+        </nav>
+      </div>
+      <div class="bars" aria-hidden="true">{d.steps.map(() => <span></span>)}</div>
+      <div class="wake" role="status" id="wake-fail" hidden><Icon d={P.warn} size={18} />{t.wakeFail}</div>
+      <div class="chips" id="timer-chips"></div>
+    </div>
+
+    <div class="a-body noscroll" id="a-body">
+      {d.steps.map((s, i) => (
+        <div class="cstep" data-cstep={i + 1} hidden>
+          <h2 class="serif ttl">{s.title}</h2>
+          <p class="txt"><StepText segs={s.segs} ingredients={r.ingredients} lang={lang} /></p>
+          {stepIngs[i].length > 0 && (
+            <div class="for">
+              <div class="eyebrow">{t.forStep}</div>
+              <ul role="list">
+                {stepIngs[i].map(({ ing, q }) => (
+                  <li>{ing.amount !== null || !isNaN(q) ? <Amount ing={ing} lang={lang} q={q} class="amt fa" /> : <span class="fa">{t.toTaste}</span>}<span>{ing[lang]}</span></li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      ))}
+    </div>
+
+    <div class="a-side">
+      <div class="tm" id="tm" role="timer" aria-live="off" hidden>
+        <div class="tm-l">
+          <span class="tm-label"><span class="tm-check" hidden><Icon d={P.checkBig} size={15} sw={2.8} /></span><span id="tm-label"></span></span>
+          <span class="tm-digits" id="tm-digits">00:00</span>
+        </div>
+        <button type="button" class="tm-reset" id="tm-reset" aria-label={t.resetTimer}><Icon d={P.reset} size={22} sw={2.4} /></button>
+        <button type="button" class="tm-act" id="tm-act"><span class="i-play"><Icon d={P.play} fill size={28} /></span><span class="i-pause" hidden><Icon d={P.pause} fill size={28} /></span></button>
+      </div>
+      <div class="nav">
+        <button type="button" class="nbtn nb-back" id="prev"><span class="nb-in"><Icon d={P.back} size={22} sw={2.6} class="nb-l" />{t.prev}</span></button>
+        <button type="button" class="nbtn nb-next" id="next"><span class="nb-in"><span id="next-label">{t.next}</span><Icon d={P.next} size={22} sw={2.6} class="nb-r" /></span></button>
+      </div>
+    </div>
+
+    <div class="scrim-a" id="alert-scrim" hidden></div>
+    <div class="alert" id="alert" role="alertdialog" aria-modal="true" aria-labelledby="alert-h" aria-describedby="alert-line" hidden>
+      <span class="ring alert-icon" aria-hidden="true"><Icon d={P.bell} size={40} sw={2} /></span>
+      <h2 class="serif" id="alert-h">{t.timesUp}</h2>
+      <p id="alert-line"></p>
+      <div class="alert-btns">
+        <button type="button" class="a-go" id="alert-go"></button>
+        <button type="button" class="a-ok" id="alert-ok">{t.ok}</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Finish -->
+  <div class="scr fin" data-screen="finish" hidden>
+    <div class="fin-top">
+      <button type="button" class="round" data-close-cook aria-label={t.closeCook}><Icon d={P.close} sw={2.4} /></button>
+      <nav class="lang" aria-label={t.langL}>
+        <a href={`/en/${r.slug}/`} hreflang="en" lang="en" aria-current={lang === 'en' ? 'true' : 'false'}>EN</a>
+        <a href={`/ua/${r.slug}/`} hreflang="uk" lang="uk" aria-current={lang === 'ua' ? 'true' : 'false'}>UA</a>
+      </nav>
+    </div>
+    <div class="fin-mid">
+      <span class="fin-icon" aria-hidden="true"><Icon d={P.checkBig} size={56} sw={2.4} /></span>
+      <h2 class="serif fin-h">{t.enjoy}</h2>
+      <p class="serif fin-t">{d.title}</p>
+      <p class="fin-note">{t.cleared}</p>
+    </div>
+    <div class="fin-btns">
+      <button type="button" class="btn btn-primary" data-close-cook>{t.backRecipe}</button>
+      <a href={`/${lang}/`} class="btn btn-outline">{t.allRecipes}</a>
+    </div>
+  </div>
+</div>
+
+<style>
+  .ck { position: fixed; inset: 0; z-index: 50; background: var(--white); container-type: inline-size; container-name: ck; overflow: hidden; }
+  .scr { height: 100%; }
+  .scr[hidden] { display: none; }
+  .ph-icon { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--icon); }
+
+  /* Start */
+  .stw { display: flex; flex-direction: column; }
+  .st-top { padding: calc(var(--top-pad) + 8px) 20px 12px; display: flex; align-items: center; justify-content: space-between; }
+  .st-photo { position: relative; flex: 1 1 290px; max-height: 290px; min-height: 140px; margin: 0 16px; border-radius: 28px; overflow: hidden; background: var(--light); }
+  .st-photo.nophoto { flex-basis: 180px; max-height: 180px; }
+  .st-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .st-body { flex: 0 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding: 20px 20px max(34px, calc(var(--safe-bottom) + 12px)); }
+  .st-title { margin: 0; font-size: 30px; line-height: 1.15; font-weight: 700; color: var(--green); }
+  .st-sum { margin: 0; font-size: 17px; line-height: 1.5; color: var(--muted); }
+  .st-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill { height: 36px; padding: 0 14px; border-radius: 999px; background: var(--light); display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 800; color: var(--green); }
+  .st-actions { margin-top: auto; padding-top: 8px; display: flex; flex-direction: column; gap: 12px; }
+  .st-serv { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 8px 8px 18px; border-radius: 24px; background: var(--light); }
+  .serv-h { font-size: 17px; font-weight: 800; color: var(--green); }
+  .stepper { display: flex; align-items: center; gap: 4px; }
+  .sbtn { width: 52px; height: 52px; border-radius: 999px; border: 0; background: var(--white); color: var(--green); display: flex; align-items: center; justify-content: center; padding: 0; box-shadow: 0 1px 3px rgba(30,58,43,.12); }
+  output { min-width: 48px; text-align: center; font-size: 26px; font-weight: 800; color: var(--green); font-variant-numeric: tabular-nums; }
+  .st-go { flex: 0 0 62px; height: 62px; font-size: 20px; box-shadow: 0 10px 26px rgba(30,58,43,.3); }
+
+  /* Step */
+  .sw { padding: calc(var(--top-pad) + 8px) 20px max(34px, calc(var(--safe-bottom) + 12px)); display: flex; flex-direction: column; gap: 12px; }
+  .a-head { display: flex; flex-direction: column; gap: 12px; }
+  .a-bar { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); align-items: center; gap: 10px; }
+  .a-bar .lang { justify-self: end; }
+  .step-of { font-size: 17px; font-weight: 800; color: var(--green); white-space: nowrap; }
+  .bars { display: flex; gap: 4px; }
+  .bars span { flex: 1; height: 6px; border-radius: 3px; background: var(--line); }
+  .bars span.on { background: var(--green); }
+  .wake { display: flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 14px; background: #FFF4DC; font-size: 14px; font-weight: 700; color: #6B4A00; }
+  .wake[hidden] { display: none; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips:empty { display: none; }
+  .chips :global(button) { height: 40px; padding: 0 14px 0 10px; border-radius: 999px; border: 0; background: var(--light); color: var(--green); display: flex; align-items: center; gap: 7px; font-size: 15px; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .chips :global(button.run) { background: var(--green); color: var(--light); }
+  .a-body { flex: 1; min-height: 0; overflow-y: auto; padding-top: 4px; }
+  .cstep { display: flex; flex-direction: column; gap: 14px; }
+  .cstep[hidden] { display: none; }
+  .ttl { margin: 0; font-size: 34px; line-height: 1.12; font-weight: 700; color: var(--green); }
+  .txt { margin: 0; font-size: 22px; line-height: 1.45; }
+  .for { display: flex; flex-direction: column; gap: 8px; margin-top: 2px; }
+  .for .eyebrow { font-size: 12px; letter-spacing: .1em; }
+  .for ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .for li { display: flex; align-items: baseline; gap: 12px; padding: 11px 16px; border-radius: 16px; background: var(--light); font-size: 18px; line-height: 1.3; }
+  .for :global(.fa) { flex: 0 0 auto; font-weight: 800; color: var(--green); font-variant-numeric: tabular-nums; }
+  .a-side { display: flex; flex-direction: column; gap: 12px; }
+
+  .tm { border-radius: 28px; padding: 12px 12px 12px 22px; background: var(--light); color: var(--green); display: flex; align-items: center; gap: 10px; }
+  .tm[hidden] { display: none; }
+  .tm.run { background: var(--green); color: var(--light); }
+  .tm-l { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  .tm-label { display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
+  .tm-digits { font-size: 60px; line-height: 1.05; font-weight: 800; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+  .tm-reset { flex: 0 0 52px; width: 52px; height: 52px; border-radius: 999px; border: 2px solid rgba(30,58,43,.35); background: transparent; color: inherit; display: flex; align-items: center; justify-content: center; padding: 0; }
+  .tm.run .tm-reset { border-color: rgba(241,242,241,.45); }
+  .tm-act { flex: 0 0 72px; width: 72px; height: 72px; border-radius: 999px; border: 0; background: var(--green); color: var(--light); display: flex; align-items: center; justify-content: center; padding: 0; }
+  .tm.run .tm-act { background: var(--light); color: var(--green); }
+  .tm-act span[hidden], .tm-check[hidden] { display: none; }
+
+  .nav { display: flex; gap: 10px; }
+  .nbtn { flex: 1 1 0; min-width: 0; height: 64px; border-radius: 999px; border: 2px solid var(--green); display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 800; }
+  .nbtn[hidden] { display: none; }
+  .nb-back { background: var(--white); color: var(--green); }
+  .nb-next { background: var(--green); color: var(--light); }
+  .nb-in { position: relative; display: inline-flex; align-items: center; }
+  .nb-in :global(.nb-l) { position: absolute; right: 100%; margin-right: 6px; }
+  .nb-in :global(.nb-r) { position: absolute; left: 100%; margin-left: 6px; }
+
+  .scrim-a { position: absolute; inset: 0; background: rgba(16,32,24,.45); z-index: 2; }
+  .alert { position: absolute; z-index: 3; left: 16px; right: 16px; top: 50%; transform: translateY(-50%); border-radius: 36px; background: var(--green); color: var(--light); padding: 30px 24px 24px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; box-shadow: 0 24px 60px rgba(0,0,0,.35); max-width: 460px; margin: 0 auto; }
+  .alert[hidden], .scrim-a[hidden] { display: none; }
+  .alert-icon { width: 84px; height: 84px; border-radius: 999px; background: var(--light); color: var(--green); display: flex; align-items: center; justify-content: center; }
+  .alert h2 { margin: 8px 0 0; font-size: 38px; line-height: 1.1; font-weight: 700; }
+  .alert p { margin: 0; font-size: 19px; line-height: 1.4; opacity: .9; }
+  .alert-btns { align-self: stretch; display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+  .a-go { height: 64px; border-radius: 999px; border: 0; background: var(--light); color: var(--green); font-size: 19px; font-weight: 800; }
+  .a-ok { height: 56px; border-radius: 999px; border: 2px solid rgba(241,242,241,.5); background: transparent; color: var(--light); font-size: 17px; font-weight: 800; }
+  @keyframes ring { 0%,100% { transform: rotate(0) } 20% { transform: rotate(-14deg) } 40% { transform: rotate(12deg) } 60% { transform: rotate(-8deg) } 80% { transform: rotate(5deg) } }
+  .ring { animation: ring 1.2s ease-in-out infinite; transform-origin: 50% 10%; }
+
+  /* Finish */
+  .fin { padding: calc(var(--top-pad) + 8px) 24px max(34px, calc(var(--safe-bottom) + 12px)); display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; }
+  .fin-top { align-self: stretch; display: flex; align-items: center; justify-content: space-between; }
+  .fin-mid { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
+  .fin-icon { width: 112px; height: 112px; border-radius: 999px; background: var(--green); color: var(--light); display: flex; align-items: center; justify-content: center; }
+  .fin-h { margin: 6px 0 0; font-size: 40px; line-height: 1.1; font-weight: 700; color: var(--green); }
+  .fin-t { margin: 0; font-style: italic; font-size: 20px; line-height: 1.35; color: var(--muted); }
+  .fin-note { margin: 8px 0 0; max-width: 300px; font-size: 16px; line-height: 1.5; color: var(--muted); }
+  .fin-btns { align-self: stretch; display: flex; flex-direction: column; gap: 12px; max-width: 460px; width: 100%; margin: 0 auto; }
+  .fin-btns > :first-child { min-height: 62px; font-size: 19px; }
+  .fin-btns > :last-child { min-height: 56px; font-size: 17px; }
+
+  /* Landscape phone, tablet, laptop */
+  @container ck (min-width: 700px) {
+    .stw { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); grid-template-rows: auto minmax(0,1fr); column-gap: 28px; padding: 12px max(56px, env(safe-area-inset-right)) 21px max(56px, env(safe-area-inset-left)); }
+    .st-top { grid-column: 1 / -1; padding: 0 0 10px; }
+    .st-photo { grid-column: 1; margin: 0; max-height: none; }
+    .st-body { grid-column: 2; padding: 0; gap: 10px; }
+    .st-label { display: none; }
+    .st-title { font-size: 24px; }
+    .st-sum { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 16px; }
+    .st-actions { flex-direction: row; align-items: center; }
+    .st-serv { flex: 0 0 auto; padding: 5px 5px 5px 14px; }
+    .st-serv .sbtn { width: 44px; height: 44px; }
+    .st-serv output { min-width: 40px; font-size: 22px; }
+    .st-go { flex: 1 1 0; min-width: 0; height: 56px; box-shadow: none; }
+    .sw { display: grid; grid-template-columns: minmax(0,1fr) 320px; grid-template-rows: auto minmax(0,1fr); column-gap: 32px; row-gap: 10px; padding: 12px max(56px, env(safe-area-inset-right)) 21px max(56px, env(safe-area-inset-left)); }
+    .a-head { grid-column: 1 / -1; gap: 8px; }
+    .a-body { grid-column: 1; grid-row: 2; }
+    .a-side { grid-column: 2; grid-row: 2; justify-content: flex-end; }
+    .ttl { font-size: 28px; }
+    .txt { font-size: 20px; }
+    .fin { padding: 14px 56px 21px; gap: 8px; }
+    .fin-btns { flex-direction: row; }
+    .fin-btns > * { flex: 1 1 0; }
+    .fin-icon { width: 64px; height: 64px; }
+    .fin-note { display: none; }
+    .alert { padding: 20px 24px; }
+    .alert-icon { display: none; }
+  }
+</style>

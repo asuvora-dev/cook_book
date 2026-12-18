@@ -1,0 +1,9 @@
+---
+// Stroke icon from one SVG path (24x24 grid).
+interface Props { d: string; size?: number; sw?: number; fill?: boolean; label?: string; class?: string }
+const { d, size = 20, sw = 2.2, fill = false, label, class: cls = '' } = Astro.props;
+---
+<svg class={`i ${cls}`} width={size} height={size} viewBox="0 0 24 24"
+  fill={fill ? 'currentColor' : 'none'} stroke={fill ? 'none' : 'currentColor'} stroke-width={sw}
+  stroke-linecap="round" stroke-linejoin="round"
+  aria-hidden={label ? undefined : 'true'} role={label ? 'img' : undefined} aria-label={label}><path d={d} /></svg>

@@ -1,0 +1,31 @@
+title: Garlic Butter Red Shrimp
+summary: Red shrimp seared in a very hot pan, then tossed in garlic butter and lemon.
+equipment: [Wide skillet, Paper towels]
+
+steps:
+  - title: Thaw
+    timer: 25m
+    text: Thaw {shrimp} shrimp in the fridge overnight, or keep the sealed bag in cold water for 20–25 min. No warm water, no microwave.
+  - title: Dry and season
+    text: Pat the shrimp very dry with paper towels. Toss with {salt} salt, {chili} chili flakes and {oil} olive oil.
+  - title: Heat the pan
+    timer: 2m
+    text: Heat the skillet over high heat until it nearly smokes. Cook in 2 batches if the shrimp don’t fit in one layer.
+  - title: Sear
+    timer: 2m
+    text: Lay the shrimp in and don’t touch them for 60 s. Flip and cook 45–60 s more. Done when the shells are bright orange-red and the flesh is opaque.
+  - title: Garlic butter
+    timer: 45s
+    text: Turn the heat to low. Add {butter} butter and {garlic} garlic and swirl for 30–45 s, until the garlic smells good but is still pale.
+  - title: Finish
+    text: Off the heat, squeeze in half the lemon, add {parsley} parsley and toss. Serve at once with the other lemon half.
+    uses: [lemon, parsley]
+
+notes:
+  why:
+    - Shrimp release a lot of water. A dry surface and a very hot pan mean they sear, not boil.
+    - Butter and garlic go in last so the garlic doesn’t burn during the hot sear.
+  tips:
+    - "No stove: toss thawed, dried shrimp with oil, garlic, salt and chili and grill on the top rack for 3–4 min. Same result, less control."
+  serving:
+    - Serve with bread for the pan juices. Squeeze the heads over the plate, that’s where the flavour is.

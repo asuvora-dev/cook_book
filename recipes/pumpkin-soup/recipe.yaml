@@ -1,0 +1,74 @@
+category: soups
+meal: [lunch, dinner]
+servings: 8
+active_time: 30
+total_time: 50
+added: 2026-12-18
+photo: photo.jpg
+
+ingredients:
+  - id: pumpkin
+    amount: 2
+    unit: kg
+    en: pumpkin
+    ua: гарбуз
+  - id: chicken
+    amount: 570
+    unit: g
+    en: chicken breast
+    ua: куряче філе
+  - id: onion
+    amount: 2
+    unit: pcs
+    en: onions
+    ua: цибулини
+  - id: pepper
+    amount: 2
+    unit: pcs
+    en: red bell peppers
+    ua: червоні солодкі перці
+  - id: ginger
+    amount: 30
+    unit: g
+    en: fresh ginger
+    ua: свіжий імбир
+  - id: garlic
+    amount: 4
+    unit: clove
+    en: garlic
+    ua: часник
+  - id: oil
+    amount: 2
+    unit: tbsp
+    en: olive oil
+    ua: оливкова олія
+  - id: stock
+    amount: 1.2
+    unit: l
+    en: chicken stock
+    ua: курячий бульйон
+  - id: water
+    amount: 400
+    unit: ml
+    en: water
+    ua: вода
+  - id: cream
+    amount: 200
+    unit: ml
+    en: cooking cream
+    ua: вершки для готування
+  - id: salt
+    amount: 1.5
+    unit: tsp
+    en: salt
+    ua: сіль
+  - id: bpepper
+    amount: 0.5
+    unit: tsp
+    en: black pepper
+    ua: чорний перець
+  - id: lemon
+    amount: 1
+    unit: tbsp
+    en: lemon juice (optional)
+    ua: лимонний сік (за бажанням)

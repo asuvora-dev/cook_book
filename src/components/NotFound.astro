@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from './Icon.astro';
+import LangSwitch from './LangSwitch.astro';
+import { T, htmlLang, type Lang } from '../lib/i18n';
+import { P } from '../lib/paths';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+---
+<Base title={`${t.nfH} · Cook Book`} lang={htmlLang(lang)}>
+  <div class="nf">
+    <div class="nf-top">
+      <a href={`/${lang}/`} class="round" aria-label={t.allRecipes}><Icon d={P.back} size={22} /></a>
+      <LangSwitch lang={lang} label={t.langL} enHref="/en/404/" uaHref="/ua/404/" />
+    </div>
+    <div class="nf-mid">
+      <span class="nf-icon" aria-hidden="true"><Icon d={P.plate} size={64} sw={1.2} /></span>
+      <div class="eyebrow">{t.code}</div>
+      <h1 class="serif">{t.nfH}</h1>
+      <p>{t.nfP}</p>
+    </div>
+    <a href={`/${lang}/`} class="btn btn-primary nf-btn">{t.allRecipes}</a>
+  </div>
+</Base>
+<style>
+  .nf { min-height: 100svh; max-width: 520px; margin: 0 auto; padding: calc(var(--top-pad) + 8px) 20px max(34px, calc(var(--safe-bottom) + 12px)); display: flex; flex-direction: column; }
+  .nf-top { display: flex; align-items: center; justify-content: space-between; }
+  .nf-mid { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; padding: 32px 0; }
+  .nf-icon { width: 132px; height: 132px; border-radius: 999px; background: var(--light); display: flex; align-items: center; justify-content: center; color: var(--icon); }
+  .nf-mid .eyebrow { margin-top: 10px; letter-spacing: .1em; }
+  h1 { margin: 0; font-size: 36px; line-height: 1.12; font-weight: 700; color: var(--green); }
+  p { margin: 0; max-width: 310px; font-size: 17px; line-height: 1.5; color: var(--muted); }
+  .nf-btn { height: 62px; font-size: 19px; }
+</style>
