@@ -1,0 +1,33 @@
+title: Celery, Apple & Prosciutto Crunch Salad
+summary: Raw, crisp and salty. Thin celery, tart apple, prosciutto and toasted walnuts in a lemon-mustard dressing.
+equipment: [Dry pan, Serving bowl, Whisk]
+
+steps:
+  - title: Toast the walnuts
+    timer: 4m
+    text: Toast {walnuts} walnuts in a dry pan on medium heat, shaking every 30 s, until they smell nutty. Tip onto a plate at once and chop roughly when cool.
+  - title: Mix the dressing
+    text: In the serving bowl, whisk {lemon} lemon juice with {mustard} mustard, {honey} honey, {salt} salt and {pepper} pepper. Whisk in {oil} olive oil in a thin stream.
+  - title: Slice celery and apple
+    text: Slice the celery very thin on a steep diagonal. Core the apple, cut it into matchsticks and drop them straight into the dressing.
+    uses: [celery, apple]
+  - title: Toss and rest
+    timer: 5m
+    text: Add the celery and walnuts, toss well and leave for 5 min.
+  - title: Finish
+    text: Tear the prosciutto into ribbons and lay them on top. Scatter {parmesan} Parmesan and add pepper to taste.
+    uses: [prosciutto, parmesan]
+
+notes:
+  why:
+    - Nuts keep cooking in a hot pan and turn bitter, so move them off at once.
+    - Thin slicing tames the stringy celery fibres.
+    - The lemon in the dressing stops the apple going brown, no lemon water needed.
+    - Prosciutto clumps and goes soggy if tossed in, so drape it on top.
+  tips:
+    - Pick the pale inner celery sticks. The dark outer ones are stringy and need peeling if eaten raw.
+    - You likely need no extra salt because of the ham and cheese.
+  substitutions:
+    - Pecans or toasted sunflower seeds instead of walnuts. A firm pear instead of apple.
+    - Speck, bresaola, smoked turkey or crisp bacon instead of prosciutto. Vegetarian? Skip the ham and add butter beans.
+    - Pecorino instead of Parmesan, or feta with a little more honey.

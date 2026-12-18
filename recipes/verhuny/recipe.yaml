@@ -1,0 +1,45 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# Based on Yevhen Klopotenko's recipe.
+category: baking-desserts
+meal: [breakfast, snack]
+servings: 8
+active_time: 50
+total_time: 70
+added: 2026-12-18
+
+ingredients:
+  - id: flour
+    amount: 400
+    unit: g
+    en: plain wheat flour (+ a little for dusting)
+    ua: пшеничне борошно (+ трохи для підпилу)
+  - id: kefir
+    amount: 250
+    unit: ml
+    en: kefir, 2.5% fat or more
+    ua: кефір 2,5% або жирніший
+  - id: sugar
+    amount: 100
+    unit: g
+    en: sugar
+    ua: цукор
+  - id: egg
+    amount: 1
+    unit: pcs
+    en: egg
+    ua: яйце
+  - id: bp
+    amount: 0.5
+    unit: tsp
+    en: baking powder (e.g. Royal)
+    ua: розпушувач (напр. Royal)
+  - id: oil
+    amount: 500
+    unit: ml
+    en: sunflower oil, for frying
+    ua: соняшникова олія для смаження
+  - id: powder
+    amount: 50
+    unit: g
+    en: icing sugar, to serve
+    ua: цукрова пудра для подачі

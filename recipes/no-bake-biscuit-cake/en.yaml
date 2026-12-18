@@ -1,0 +1,41 @@
+title: No-Bake Biscuit Cake (Raffaello or Tiramisu)
+summary: Petit Beurre biscuits dipped in milk or coffee and layered with mascarpone-coconut cream. No oven, sets overnight.
+equipment: [Rectangular dish, Mixer or spatula, 2 shallow bowls, Toothpicks]
+
+steps:
+  - title: Choose your dip
+    text: "Pick one. Raffaello: milk only, 120 ml. Tiramisu: cooled coffee only, 120 ml. Half and half: {milk} milk and {coffee} coffee in 2 shallow bowls."
+    uses: [milk, coffee]
+  - title: Make the cream
+    timer: 1m
+    text: Mix {mascarpone} cold mascarpone and {condensed} condensed milk on low speed just until smooth, 30–60 s. Stir in {coconut} coconut by hand, 10–15 slow strokes.
+  - title: Dip and layer
+    text: Dip each biscuit for 1 second and lay them 2 wide and 3½ long in the dish. Spread cream over each layer. Repeat until the biscuits are used up.
+    uses: [biscuits]
+  - title: Cover the sides
+    text: Spread cream over the top and all the sides. Scrape up cream from the dish and cover any bare biscuit edges.
+  - title: Top with coconut
+    text: Sprinkle {topping} coconut over the top.
+  - title: Chill
+    timer: 6h
+    text: Cover loosely with cling film, held off the cream with 2–3 toothpicks. Chill at least 6 h, best overnight.
+  - title: Serve
+    text: Slice with a sharp knife dipped in hot water, wiping it between cuts.
+
+notes:
+  why:
+    - Hot coffee melts the cream, so cool it first.
+    - Overmixed mascarpone turns grainy. Stop as soon as it’s smooth, and never use the mixer for the coconut.
+    - Biscuits soaked longer than 1 s break. They soften fully in the fridge.
+    - Bare edges stay hard because no cream softens them.
+  tips:
+    - Half and half. Dip one end of the cake in milk and the other in coffee, the same end in every layer. Mark the coffee end with a toothpick. A middle slice has both flavours.
+    - For a nuttier top, toast the topping coconut in a dry pan on medium-low for about 3 min, stirring all the time. Cool before sprinkling.
+  substitutions:
+    - Lighter cream. Blend 100 g cottage cheese (e.g. Philadelphia) fully smooth, 1–2 min, pour off the liquid and stir it in. Adds about 75 kcal and 11 g protein to the whole cake. Unblended, the cream turns grainy.
+    - Add 30–50 g chopped roasted almonds or peanuts between the layers or on top.
+  storage:
+    - Keeps 2–3 days in the fridge.
+    - Leftover condensed milk keeps about 1 week in a lidded jar in the fridge.
+  nutrition:
+    - About 2,800 kcal per cake (about 750 g). That’s about 375 kcal per 100 g, or 350 kcal per slice of 8. Coffee adds almost nothing.

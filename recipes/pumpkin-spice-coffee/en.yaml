@@ -1,0 +1,31 @@
+title: Pumpkin Spice Moka Pot Coffee
+summary: Spices mixed into the coffee grounds, so the water pulls out their flavour as it brews. Made for a 2-cup moka pot.
+equipment: [2-cup moka pot, Fine grater for nutmeg, Milk frother (optional)]
+
+steps:
+  - title: Mix the spices
+    text: Mix the cinnamon, ginger, nutmeg and cloves. Use ground spices only. Or use ⅓ tsp ready-made pumpkin spice mix.
+    uses: [cinnamon, ginger, nutmeg, cloves]
+  - title: Fill the water
+    text: Pour {water} hot water into the bottom chamber, just below the brass valve. Never put spices in the water.
+  - title: Load the basket
+    text: Stir the spices into {coffee} coffee until the colour is even and fill the basket. Level it with your finger, don’t press. Wipe the rim and screw the pot together tightly.
+  - title: Brew
+    timer: 4m
+    text: Put the pot on medium-low heat with the lid open. When the coffee turns pale and gurgles, take it off and cool the base under cold water.
+  - title: "Optional: spiced latte"
+    text: Warm {milk} milk with {honey} honey until it steams, don’t boil, then froth. Pour the coffee in.
+  - title: Clean right away
+    text: Rinse the basket, filter plate and rubber gasket with water while warm. No soap on aluminium.
+
+notes:
+  why:
+    - Spices in the water can block the safety valve and the funnel tube. In the grounds they brew safely.
+    - Hot water shortens the time on the stove, so the coffee tastes less bitter and burnt.
+    - Milk fat carries the spice flavour, so the latte tastes rounder and stronger.
+    - Spice oils stay in the gasket and flavour your next plain coffee, so rinse at once.
+  tips:
+    - First time, try half the spice. Cinnamon and cloves turn bitter or medicinal quickly.
+    - "Without milk: use a scant pinch of cinnamon and skip the cloves the first time. ½ tsp honey in the cup softens the spice the way milk does."
+    - "To keep the pot clean: brew plain coffee and stir ¼ tsp spice mix into the hot milk instead."
+    - Grate nutmeg on the finest side of a grater. 2–3 strokes is enough, fresh nutmeg is strong.

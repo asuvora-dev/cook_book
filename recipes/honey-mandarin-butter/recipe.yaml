@@ -1,0 +1,40 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# No category fits a spread exactly; it sits with baking because it goes on bread.
+category: baking-desserts
+meal: [breakfast, snack]
+servings: 4
+active_time: 15
+total_time: 60
+added: 2026-12-18
+
+ingredients:
+  - id: butter
+    amount: 100
+    unit: g
+    en: butter
+    ua: вершкове масло
+  - id: thyme
+    amount: 3
+    unit: pcs
+    en: fresh thyme sprigs
+    ua: гілочки свіжого чебрецю
+  - id: peel
+    amount: 1
+    unit: pcs
+    en: mandarin, peel strips (coloured part only) + juice
+    ua: мандарин, смужки шкірки (лише кольоровий шар) + сік
+  - id: honey
+    amount: 1
+    unit: tsp
+    en: honey
+    ua: мед
+  - id: juice
+    amount: 0.5
+    unit: tsp
+    en: mandarin or lemon juice
+    ua: сік мандарина або лимона
+  - id: salt
+    amount: 1
+    unit: pinch
+    en: flaky salt
+    ua: пластівчаста сіль

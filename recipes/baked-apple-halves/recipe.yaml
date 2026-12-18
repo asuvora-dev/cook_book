@@ -1,0 +1,59 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: baking-desserts
+meal: [breakfast, snack]
+servings: 4
+active_time: 15
+total_time: 40
+added: 2026-12-18
+
+ingredients:
+  - id: apples
+    amount: 4
+    unit: pcs
+    en: firm apples, peel on
+    ua: тверді яблука, зі шкіркою
+  - id: lemon
+    amount: 1
+    unit: tbsp
+    en: lemon juice
+    ua: лимонний сік
+  - id: walnuts
+    amount: 40
+    unit: g
+    en: walnuts, roughly chopped
+    ua: волоські горіхи, грубо порубані
+  - id: honey
+    amount: 2
+    unit: tbsp
+    en: honey, for the filling
+    ua: мед для начинки
+  - id: cinnamon
+    amount: 1
+    unit: tsp
+    en: ground cinnamon
+    ua: мелена кориця
+  - id: salt
+    amount: 1
+    unit: pinch
+    en: salt
+    ua: сіль
+  - id: butter
+    amount: 20
+    unit: g
+    en: butter, soft
+    ua: вершкове масло, м’яке
+  - id: raisins
+    amount: 2
+    unit: tbsp
+    en: raisins (optional)
+    ua: родзинки (за бажанням)
+  - id: water
+    amount: 60
+    unit: ml
+    en: water, for the dish
+    ua: вода, у форму
+  - id: drizzle
+    amount: 1
+    unit: tbsp
+    en: honey, to drizzle
+    ua: мед, щоб полити

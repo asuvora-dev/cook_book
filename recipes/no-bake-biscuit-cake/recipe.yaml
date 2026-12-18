@@ -1,0 +1,44 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: baking-desserts
+meal: [snack]
+servings: 8
+active_time: 25
+total_time: 385   # 25 min + at least 6 h in the fridge
+added: 2026-12-18
+
+ingredients:
+  - id: biscuits
+    amount: 225
+    unit: g
+    en: Petit Beurre biscuits, no added sugar (e.g. Papadopoulos), about 1 pack
+    ua: печиво Petit Beurre без цукру (напр. Papadopoulos), приблизно 1 пачка
+  - id: milk
+    amount: 60
+    unit: ml
+    en: milk, for dipping
+    ua: молоко, для вмочування
+  - id: coffee
+    amount: 60
+    unit: ml
+    en: strong coffee, cooled, no sugar, for dipping
+    ua: міцна кава, охолоджена, без цукру, для вмочування
+  - id: mascarpone
+    amount: 250
+    unit: g
+    en: mascarpone, cold
+    ua: маскарпоне, холодний
+  - id: condensed
+    amount: 150
+    unit: g
+    en: sweetened condensed milk (e.g. Nounou)
+    ua: згущене молоко (напр. Nounou)
+  - id: coconut
+    amount: 50
+    unit: g
+    en: desiccated coconut, for the cream
+    ua: кокосова стружка, для крему
+  - id: topping
+    amount: 15
+    unit: g
+    en: desiccated coconut, for the top
+    ua: кокосова стружка, зверху

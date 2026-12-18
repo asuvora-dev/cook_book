@@ -1,0 +1,50 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# Amounts are for Anna's 2-cup moka pot. 2 servings = a 3–4 cup pot.
+category: drinks
+meal: [breakfast]
+servings: 1
+active_time: 8
+total_time: 10
+added: 2026-12-18
+
+ingredients:
+  - id: coffee
+    amount: 10
+    unit: g
+    en: ground coffee, moka grind (medium-fine)
+    ua: мелена кава для мока (середній помел)
+  - id: water
+    amount: 100
+    unit: ml
+    en: hot water
+    ua: гаряча вода
+  - id: cinnamon
+    amount: 1
+    unit: pinch
+    en: ground cinnamon, a big pinch (⅛ tsp)
+    ua: мелена кориця, велика дрібка (⅛ ч. л.)
+  - id: ginger
+    amount: 1
+    unit: pinch
+    en: ground ginger
+    ua: мелений імбир
+  - id: nutmeg
+    amount: 1
+    unit: pinch
+    en: nutmeg, freshly grated (2–3 strokes)
+    ua: мускатний горіх, свіжотертий (2–3 рухи по тертці)
+  - id: cloves
+    amount: 1
+    unit: pinch
+    en: ground cloves, a tiny pinch
+    ua: мелена гвоздика, крихітна дрібка
+  - id: milk
+    amount: 100
+    unit: ml
+    en: milk (optional, for a latte)
+    ua: молоко (за бажанням, для лате)
+  - id: honey
+    amount: 1
+    unit: tsp
+    en: honey or sugar (optional)
+    ua: мед або цукор (за бажанням)
