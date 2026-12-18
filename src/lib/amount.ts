@@ -44,7 +44,10 @@ export function formatAmount(base: number, unit: Unit, k: number, lang: 'en' | '
     v = v >= 100 ? Math.round(v / 10) * 10 : v >= 10 ? Math.max(5, Math.round(v / 5) * 5) : Math.max(1, Math.round(v));
     n = v; txt = v.toLocaleString(lang === 'ua' ? 'uk-UA' : 'en-US');
   } else if (u.round === 'decimal') {
-    n = Math.round(v * 10) / 10; txt = lang === 'ua' ? String(n).replace('.', ',') : String(n);
+    n = Math.round(v * 10) / 10;
+    // Too small to show as 0.1 kg / 0.1 l: show grams / millilitres instead of "0 kg".
+    if (n === 0) return formatAmount(v * 1000, unit === 'kg' ? 'g' : 'ml', 1, lang);
+    txt = lang === 'ua' ? String(n).replace('.', ',') : String(n);
   } else {
     const r = frac(v, u.round === 'quarter' ? 0.25 : 0.5); n = r.n; txt = r.txt;
   }

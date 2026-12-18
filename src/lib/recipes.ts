@@ -52,12 +52,19 @@ function parseText(text: string, ids: Set<string>, slug: string, where: string):
     if (m[2]) {
       const raw = m[2].replace(',', '.');
       q = raw.includes('/') ? +raw.split('/')[0] / +raw.split('/')[1] : +raw;
-      if (!isFinite(q)) fail(slug, `${where}: bad partial amount in {${m[0]}}`);
+      if (!(q > 0) || !isFinite(q)) fail(slug, `${where}: partial amount in ${m[0]} must be a number above 0`);
     }
     out.push({ ing: m[1], q });
     last = re.lastIndex;
   }
   if (last < text.length) out.push({ t: text.slice(last) });
+  // Anything left with { or } is a broken tag, e.g. {oil: 1} or {oil:½}. Stop instead of showing it raw.
+  for (const g of out) {
+    if ('t' in g && /[{}]/.test(g.t)) {
+      const bad = (g.t.match(/\{[^}]*\}?|\}/) || ['{'])[0];
+      fail(slug, `${where}: broken amount tag "${bad}". Write {id} or {id:N} with no spaces; N is a number like 1, 0.5 or 1/2`);
+    }
+  }
   return out;
 }
 

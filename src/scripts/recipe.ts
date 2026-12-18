@@ -15,10 +15,14 @@ const n = data.steps.length;
 const $ = <T extends Element = HTMLElement>(s: string, r: ParentNode = document) => r.querySelector<T>(s)!;
 const $$ = <T extends Element = HTMLElement>(s: string, r: ParentNode = document) => Array.from(r.querySelectorAll<T>(s));
 
+// Even reading window.localStorage throws when the browser blocks site storage,
+// so the storage object is looked up inside the try. Without storage the page still works, it just forgets.
+type Where = 'local' | 'session';
+const area = (w: Where): Storage => (w === 'local' ? window.localStorage : window.sessionStorage);
 const store = {
-  get<T>(k: string, s: Storage = localStorage): T | null { try { return JSON.parse(s.getItem(k) || 'null'); } catch { return null; } },
-  set(k: string, v: unknown, s: Storage = localStorage) { try { s.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } },
-  del(k: string, s: Storage = localStorage) { try { s.removeItem(k); } catch { /* */ } },
+  get<T>(k: string, w: Where = 'local'): T | null { try { return JSON.parse(area(w).getItem(k) || 'null'); } catch { return null; } },
+  set(k: string, v: unknown, w: Where = 'local') { try { area(w).setItem(k, JSON.stringify(v)); } catch { /* blocked or full */ } },
+  del(k: string, w: Where = 'local') { try { area(w).removeItem(k); } catch { /* blocked */ } },
 };
 
 // ---------- servings and ticks (kept per recipe until Reset or Finish) ----------
@@ -91,7 +95,7 @@ const CKEY = 'cb-cook-' + data.slug;
 const cook = $('#cook');
 type CookState = { screen: 'start' | 'step' | 'finish'; step: number; timers: Record<number, Timer> };
 let cs: CookState = { screen: 'start', step: 1, timers: {} };
-const restored = store.get<CookState>(CKEY, sessionStorage);
+const restored = store.get<CookState>(CKEY, 'session');
 if (restored && restored.step >= 1 && restored.step <= n) cs = restored;
 let openedHere = false;
 let loop = 0;
@@ -99,7 +103,7 @@ let loop = 0;
 const now = () => Date.now();
 const remaining = (x: Timer) => x.st === 'running' ? Math.max(0, Math.ceil(((x.end || 0) - now()) / 1000)) : x.left;
 const mmss = (s: number) => (s >= 3600 ? Math.floor(s / 3600) + ':' : '') + String(Math.floor((s % 3600) / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
-const persist = () => store.set(CKEY, cs, sessionStorage);
+const persist = () => store.set(CKEY, cs, 'session');
 
 function show(screen: CookState['screen']) {
   cs.screen = screen;
@@ -172,8 +176,11 @@ function unlockAudio() {
 }
 let lastRing = 0;
 function ring() {
-  if (!audio || now() - lastRing < 2500) return;
+  if (now() - lastRing < 2500) return;
   lastRing = now();
+  try { navigator.vibrate?.([200, 120, 200]); } catch { /* no vibration */ }
+  if (!audio) return;
+  if (audio.state === 'suspended') audio.resume().catch(() => {});
   const t0 = audio.currentTime;
   [0, 0.35, 0.7].forEach((d) => {
     const o = audio!.createOscillator(), g = audio!.createGain();
@@ -183,9 +190,10 @@ function ring() {
     g.gain.exponentialRampToValueAtTime(0.0001, t0 + d + 0.25);
     o.connect(g).connect(audio!.destination); o.start(t0 + d); o.stop(t0 + d + 0.3);
   });
-  navigator.vibrate?.([200, 120, 200]);
 }
 
+// Timers keep counting while cooking mode is closed (e.g. reading the notes) and after a reload.
+// When one ends with cooking mode closed, cooking mode opens again to show the time's-up alert.
 function tick() {
   let changed = false;
   for (const k of Object.keys(cs.timers)) {
@@ -193,8 +201,19 @@ function tick() {
     if (x.st === 'running' && remaining(x) === 0) { cs.timers[+k] = { st: 'done', left: 0 }; changed = true; }
   }
   if (changed) persist();
-  if (Object.values(cs.timers).some((x) => x.st === 'done')) ring();
+  const anyDone = Object.values(cs.timers).some((x) => x.st === 'done');
+  if (anyDone && (!cook.hidden || changed)) ring();
+  if (cook.hidden) {
+    if (changed && anyDone) { cs.screen = 'step'; openedHere = true; location.hash = 'cook'; }
+    else ensureLoop();
+    return;
+  }
   if (cs.screen === 'step') renderTimers();
+}
+function ensureLoop() {
+  const need = !cook.hidden || Object.values(cs.timers).some((x) => x.st === 'running');
+  if (need && !loop) loop = window.setInterval(tick, 250);
+  else if (!need && loop) { clearInterval(loop); loop = 0; }
 }
 
 $('#tm-act').addEventListener('click', () => {
@@ -229,7 +248,7 @@ function finish() {
   renderAmounts(); renderTicks();
   cs = { screen: 'finish', step: 1, timers: {} };
   show('finish');
-  store.del(CKEY, sessionStorage);
+  store.del(CKEY, 'session');
 }
 
 // Keep the screen on while cooking (installed app on iOS 18.4+, most browsers).
@@ -244,7 +263,9 @@ async function wake() {
   } catch { fail(true); }
 }
 document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState === 'visible' && !cook.hidden) { if (!lock) wake(); tick(); }
+  if (document.visibilityState !== 'visible') return;
+  if (!cook.hidden && !lock) wake();
+  tick();
 });
 
 function openCook() {
@@ -254,16 +275,16 @@ function openCook() {
   document.documentElement.style.overflow = 'hidden';
   show(cs.screen);
   wake();
-  loop = window.setInterval(tick, 250);
-  $('[data-close-cook]', $(`[data-screen="${cs.screen}"]`, cook)).focus();
+  ensureLoop();
+  if ($('#alert').hidden) $('[data-close-cook]', $(`[data-screen="${cs.screen}"]`, cook)).focus();
 }
 function hideCook() {
   if (cook.hidden) return;
   cook.hidden = true;
   document.documentElement.style.overflow = '';
-  clearInterval(loop);
   if (lock) { lock.release().catch(() => {}); lock = null; }
-  if (cs.screen === 'finish') { cs = { screen: 'start', step: 1, timers: {} }; store.del(CKEY, sessionStorage); }
+  if (cs.screen === 'finish') { cs = { screen: 'start', step: 1, timers: {} }; store.del(CKEY, 'session'); }
+  ensureLoop();
   $('#start-cooking').focus();
 }
 function closeCook() {
@@ -280,3 +301,6 @@ document.addEventListener('keydown', (e) => {
 const sync = () => (location.hash === '#cook' ? openCook() : hideCook());
 addEventListener('hashchange', sync);
 sync();
+ensureLoop();
+// After a reload the browser only allows sound after a new tap, so unlock it on the first one.
+if (Object.keys(cs.timers).length) document.addEventListener('pointerdown', unlockAudio, { once: true, capture: true });

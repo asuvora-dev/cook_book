@@ -191,7 +191,7 @@ const strings = {
   const qIn = $<HTMLInputElement>('#q');
   const cards = $$<HTMLAnchorElement>('.card');
   const secs = $$<HTMLElement>('.sec');
-  if (!$$(`[data-cat="${CSS.escape(cat)}"]`).length) cat = 'all';
+  if (!$$(`button[data-cat="${CSS.escape(cat)}"]`).length) cat = 'all';
   qIn.value = q;
 
   function writeUrl() {
@@ -218,8 +218,9 @@ const strings = {
       s.hidden = n === 0;
       s.querySelector('.sec-n')!.textContent = String(n);
     });
-    $$<HTMLButtonElement>('[data-cat]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cat === cat)));
-    $$<HTMLButtonElement>('[data-meal]').forEach((b) => b.setAttribute('aria-pressed', String(meals.includes(b.dataset.meal!))));
+    // Only the filter buttons are toggles; cards carry data-cat/data-meal too.
+    $$<HTMLButtonElement>('button[data-cat]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cat === cat)));
+    $$<HTMLButtonElement>('button[data-meal]').forEach((b) => b.setAttribute('aria-pressed', String(meals.includes(b.dataset.meal!))));
     const nF = (cat !== 'all' ? 1 : 0) + meals.length;
     const filtering = !!q.trim() || nF > 0;
     $('#empty').toggleAttribute('hidden', shown.size > 0);
