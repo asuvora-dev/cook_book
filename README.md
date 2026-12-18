@@ -30,3 +30,8 @@ Routes: `/` picks the last-used language (else the phone's), `/en/…` and `/ua/
 `/en/404/`, `/ua/404/`, `/offline/`.
 
 The old plain-HTML pages (`index.html`, `pages/`, `images/`) are kept as they were. They are not part of the new site.
+
+## Deploys
+
+Netlify project `harbour-cook-book`, linked to this repo. Build settings come from `netlify.toml`.
+Every pull request gets a preview link; merging into `main` publishes https://harbour-cook-book.netlify.app.
