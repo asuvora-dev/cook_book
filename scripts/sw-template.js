@@ -31,14 +31,23 @@ async function page(req) {
   catch { return (await caches.match('/offline/', { cacheName: PAGES })) || Response.error(); }
 }
 
-async function asset(req) {
-  const hit = await caches.match(req, { ignoreSearch: true, ignoreVary: true });
-  if (hit) return hit;
+// Photo cache keeps the photos used most recently (LRU): every use moves a photo to the
+// end of the cache's key list, and trim() drops from the front.
+async function touch(req, res) {
+  const c = await caches.open(PHOTOS);
+  await c.delete(req, { ignoreSearch: true, ignoreVary: true });
+  await c.put(req, res);
+}
+
+async function asset(req, e) {
+  const opts = { ignoreSearch: true, ignoreVary: true };
+  const pre = await caches.match(req, { ...opts, cacheName: PAGES });
+  if (pre) return pre;
+  const saved = await caches.match(req, { ...opts, cacheName: PHOTOS });
+  if (saved) { e.waitUntil(touch(req, saved.clone()).catch(() => {})); return saved; }
   const res = await fetch(req);
   if (res.ok && /\.(avif|webp|jpe?g|png)$/.test(new URL(req.url).pathname)) {
-    const c = await caches.open(PHOTOS);
-    // Most recently seen photos stay; re-adding moves a photo to the end of the list.
-    await c.delete(req); await c.put(req, res.clone()); trim();
+    e.waitUntil(touch(req, res.clone()).then(trim).catch(() => {}));
   }
   return res;
 }
@@ -49,5 +58,5 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin || url.pathname === '/sw.js') return;
   if (req.mode === 'navigate') e.respondWith(page(req));
-  else e.respondWith(asset(req).catch(() => Response.error()));
+  else e.respondWith(asset(req, e).catch(() => Response.error()));
 });
