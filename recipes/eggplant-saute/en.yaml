@@ -6,7 +6,7 @@ steps:
   - title: Salt the eggplant
     timer: 15m
     text: Toss the eggplant cubes with {salt:0.5} salt and leave in a colander. Then pat them dry with a towel.
-    uses: [eggplant]
+    uses: [eggplant, salt]
   - title: Brown the eggplant
     timer: 8m
     text: Heat {oil:3} olive oil in a wide pan over medium-high heat. Add the eggplant in one layer, in batches if needed. Don’t stir for 2–3 min, then toss until golden and soft. Move to a plate.

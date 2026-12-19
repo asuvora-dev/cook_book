@@ -4,7 +4,7 @@ equipment: [2-cup moka pot, Fine grater for nutmeg, Milk frother (optional)]
 
 steps:
   - title: Mix the spices
-    text: Mix the cinnamon, ginger, nutmeg and cloves. Use ground spices only. Or use ⅓ tsp ready-made pumpkin spice mix.
+    text: Mix the cinnamon, ginger, nutmeg and cloves. Use ground spices only. Or use a ready-made pumpkin spice mix, about ⅓ tsp per 10 g coffee.
     uses: [cinnamon, ginger, nutmeg, cloves]
   - title: Fill the water
     text: Pour {water} hot water into the bottom chamber, just below the brass valve. Never put spices in the water.

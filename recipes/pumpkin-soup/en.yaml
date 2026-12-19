@@ -4,7 +4,7 @@ equipment: [Large pot (5 l), Stick blender, Two forks]
 
 steps:
   - title: Thaw the chicken
-    text: Thaw {chicken} chicken breast in the fridge overnight. Or keep it sealed in a bag in cold water for 1.5–2 h, changing the water every 30 min.
+    text: Thaw {chicken} chicken breast in the fridge overnight. Or keep it sealed in a bag in cold water for 1.5–2 h, changing the water every 30 min. No time? Cook it from frozen in step 5, it needs about 10 min more.
   - title: Prep the vegetables
     text: Peel {pumpkin} pumpkin, scrape out the seeds and cut into 4 cm chunks. Dice the onions and red peppers. Grate {ginger} ginger and slice {garlic} garlic.
     uses: [pumpkin, onion, pepper, ginger, garlic]
@@ -15,8 +15,8 @@ steps:
     timer: 1m
     text: Add the ginger and garlic and stir for 1 min until they smell good. Don’t let the garlic brown.
   - title: Simmer with the chicken
-    timer: 15m
-    text: Add the pumpkin, {stock} chicken stock, {water} water and the whole chicken breasts, pushed under the liquid. Bring to a boil, then simmer with the lid half on. Frozen chicken takes about 25 min.
+    timer: 20m
+    text: Add the pumpkin, {stock} chicken stock, {water} water and the whole chicken breasts, pushed under the liquid. Bring to a boil, then simmer with the lid half on.
   - title: Check and remove the chicken
     timer: 5m
     text: The chicken is done when the thickest part is white all the way through, or 74 °C. Lift it onto a board. A knife should slide into the pumpkin easily. If not, simmer 5 min more.

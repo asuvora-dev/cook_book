@@ -4,7 +4,7 @@ equipment: [Rectangular dish, Mixer or spatula, 2 shallow bowls, Toothpicks]
 
 steps:
   - title: Choose your dip
-    text: "Pick one. Raffaello: milk only, 120 ml. Tiramisu: cooled coffee only, 120 ml. Half and half: {milk} milk and {coffee} coffee in 2 shallow bowls."
+    text: "Pick one. Raffaello: milk only, {milk:120}. Tiramisu: cooled coffee only, {coffee:120}. Half and half: {milk} milk and {coffee} coffee in 2 shallow bowls."
     uses: [milk, coffee]
   - title: Make the cream
     timer: 1m
