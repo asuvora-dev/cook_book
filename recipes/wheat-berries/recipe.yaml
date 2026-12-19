@@ -6,6 +6,7 @@ servings: 4
 active_time: 10
 total_time: 540   # incl. 8 h soaking
 added: 2026-12-18
+photo: photo.jpg
 
 ingredients:
   - id: wheat
