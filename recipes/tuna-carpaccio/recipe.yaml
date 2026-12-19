@@ -1,0 +1,49 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: fish-seafood
+meal: [lunch, dinner, snack]
+servings: 4
+active_time: 10
+total_time: 40
+added: 2026-12-18
+
+ingredients:
+  - id: tuna
+    amount: 300
+    unit: g
+    en: sashimi-grade tuna loin
+    ua: філе тунця для сашимі
+  - id: oil
+    amount: 3
+    unit: tbsp
+    en: extra virgin olive oil
+    ua: оливкова олія extra virgin
+  - id: lemon
+    amount: 2
+    unit: tbsp
+    en: fresh lemon juice
+    ua: свіжий лимонний сік
+  - id: soy
+    amount: 1
+    unit: tbsp
+    en: soy sauce
+    ua: соєвий соус
+  - id: honey
+    amount: 1
+    unit: tsp
+    en: honey
+    ua: мед
+  - id: salt
+    amount: 0.25
+    unit: tsp
+    en: flaky sea salt (e.g. Maldon)
+    ua: пластівчаста морська сіль (напр. Maldon)
+  - id: pepper
+    amount: 0.25
+    unit: tsp
+    en: black pepper, freshly ground
+    ua: чорний перець, свіжомелений
+  - id: capers
+    amount: 1
+    unit: tbsp
+    en: capers or chopped chives
+    ua: каперси або порізаний шніт-цибуля

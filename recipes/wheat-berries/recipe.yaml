@@ -1,0 +1,25 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# A side dish: no grains category, so it sits with vegetables.
+category: vegetables
+meal: [lunch, dinner]
+servings: 4
+active_time: 10
+total_time: 540   # incl. 8 h soaking
+added: 2026-12-18
+
+ingredients:
+  - id: wheat
+    amount: 200
+    unit: g
+    en: whole wheat berries
+    ua: цільне зерно пшениці
+  - id: water
+    amount: 600
+    unit: ml
+    en: water, for cooking (+ more for soaking)
+    ua: вода для варіння (+ ще для замочування)
+  - id: salt
+    amount: 0.5
+    unit: tsp
+    en: salt
+    ua: сіль

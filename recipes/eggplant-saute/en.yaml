@@ -1,0 +1,36 @@
+title: Pan-Fried Eggplant & Veggie Sauté
+summary: Golden eggplant cubes with zucchini, pepper and tomato, all in one pan.
+equipment: [Wide pan, Colander]
+
+steps:
+  - title: Salt the eggplant
+    timer: 15m
+    text: Toss the eggplant cubes with {salt:0.5} salt and leave in a colander. Then pat them dry with a towel.
+    uses: [eggplant, salt]
+  - title: Brown the eggplant
+    timer: 8m
+    text: Heat {oil:3} olive oil in a wide pan over medium-high heat. Add the eggplant in one layer, in batches if needed. Don’t stir for 2–3 min, then toss until golden and soft. Move to a plate.
+  - title: Cook onion, pepper, zucchini
+    timer: 8m
+    text: Add the remaining {oil:1} olive oil, then the onion and pepper. Cook until soft with brown edges, about 5 min. Add the zucchini and cook 3–4 min more.
+    uses: [oil, onion, pepper, zucchini]
+  - title: Garlic and tomato
+    timer: 4m
+    text: Push the vegetables aside and fry the garlic for 30 s. Add the tomatoes, {salt:0.5} salt, {bpepper} black pepper and {oregano} oregano. Cook until the tomatoes turn into a light sauce.
+    uses: [garlic, tomato, salt, bpepper, oregano]
+  - title: Combine
+    timer: 2m
+    text: Return the eggplant, toss and warm through for 1–2 min. Taste for salt. Serve warm or at room temperature.
+
+notes:
+  why:
+    - Salt pulls water out of the eggplant, so the cubes brown instead of going soggy.
+    - Eggplant soaks up oil like a sponge, then gives it back once it softens. Add the oil at the start, not later.
+    - Zucchini goes in late because it cooks fast and turns mushy.
+    - Garlic gets only 30 s. Longer, and it burns and turns bitter.
+  tips:
+    - Short on time? Skip the salting. Just make sure the pan is hot and not crowded.
+  serving:
+    - Good with crumbled feta, a squeeze of lemon, or over rice or couscous.
+  storage:
+    - Even better the next day. Keeps 3 days in the fridge.

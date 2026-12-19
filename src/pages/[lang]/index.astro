@@ -409,8 +409,11 @@ const strings = {
 
   .bar { position: fixed; z-index: 5; left: 50%; transform: translateX(-50%); width: min(100% - 32px, 560px); bottom: max(34px, calc(var(--safe-bottom) + 12px)); display: flex; gap: 10px; align-items: center; }
   .search { position: relative; flex: 1; height: 54px; border-radius: 999px; padding: 0 8px 0 18px; display: flex; align-items: center; gap: 10px; color: var(--green); overflow: hidden; }
-  .lg-pill { backdrop-filter: url(#lgPill) blur(4px) saturate(150%) brightness(1.05); }
-  .lg-circle { backdrop-filter: url(#lgCircle) blur(4px) saturate(150%) brightness(1.05); }
+  /* Bottom bar floats over photos and text: more frost than the other glass so it stays readable (Anna, iPhone test). */
+  .bar .glass { background: rgba(255,255,255,.82); }
+  /* -webkit- first for Safari (no url() filters); Chromium aliases it, so the url() line must come last. */
+  .lg-pill { -webkit-backdrop-filter: blur(14px) saturate(160%) brightness(1.05); backdrop-filter: url(#lgPill) blur(14px) saturate(160%) brightness(1.05); }
+  .lg-circle { -webkit-backdrop-filter: blur(14px) saturate(160%) brightness(1.05); backdrop-filter: url(#lgCircle) blur(14px) saturate(160%) brightness(1.05); }
   .search input { flex: 1; min-width: 0; height: 44px; border: 0; outline: 0; background: transparent; font-size: 16px; font-weight: 600; color: var(--green); -webkit-appearance: none; appearance: none; }
   .search input::placeholder { color: var(--muted); opacity: 1; }
   .search input::-webkit-search-cancel-button { display: none; }

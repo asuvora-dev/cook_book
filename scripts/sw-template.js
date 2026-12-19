@@ -18,12 +18,6 @@ self.addEventListener('activate', (e) => {
   })());
 });
 
-async function trim() {
-  const c = await caches.open(PHOTOS);
-  const keys = await c.keys();
-  for (let i = 0; i < keys.length - MAX_PHOTOS; i++) await c.delete(keys[i]);
-}
-
 async function page(req) {
   const hit = await caches.match(req, { ignoreSearch: true, ignoreVary: true, cacheName: PAGES });
   if (hit) return hit;
@@ -31,16 +25,59 @@ async function page(req) {
   catch { return (await caches.match('/offline/', { cacheName: PAGES })) || Response.error(); }
 }
 
+// Photo cache keeps the photos used most recently (LRU). The order is kept in our own
+// index (photo URL -> last use time, stored in the cb-meta cache), not in the cache's key
+// order (keyed by path), because browsers differ on whether a re-put moves a key. A saved photo is never
+// rewritten, so it can't go missing for a moment. All index and cache writes run one at a
+// time through `queue`.
+const META = 'cb-meta';
+const INDEX_URL = '/__photo-lru.json';
+let index = null;
+let queue = Promise.resolve();
+function photoWrite(job) {
+  queue = queue.then(job).catch(() => {});
+  return queue;
+}
+async function loadIndex() {
+  if (index) return index;
+  try { index = await (await (await caches.open(META)).match(INDEX_URL)).json(); } catch { index = {}; }
+  return index;
+}
+async function saveIndex() {
+  await (await caches.open(META)).put(INDEX_URL, new Response(JSON.stringify(index), { headers: { 'Content-Type': 'application/json' } }));
+}
+async function trim(c) {
+  const keys = await c.keys();
+  if (keys.length <= MAX_PHOTOS) return;
+  // Photos never seen by the index (older versions) count as least recently used.
+  const at = (k) => index[new URL(k.url).pathname] || 0;
+  keys.sort((a, b) => at(a) - at(b));
+  for (const k of keys.slice(0, keys.length - MAX_PHOTOS)) { await c.delete(k); delete index[new URL(k.url).pathname]; }
+}
+const touch = (req, res) => photoWrite(async () => {
+  await loadIndex();
+  index[new URL(req.url).pathname] = Date.now();
+  if (res) {
+    const c = await caches.open(PHOTOS);
+    await c.put(req, res);
+    await trim(c);
+  }
+  await saveIndex();
+});
+
+// Returns the response plus any cache write to finish in the background.
 async function asset(req) {
-  const hit = await caches.match(req, { ignoreSearch: true, ignoreVary: true });
-  if (hit) return hit;
+  const opts = { ignoreSearch: true, ignoreVary: true };
+  const pre = await caches.match(req, { ...opts, cacheName: PAGES });
+  if (pre) return { res: pre };
+  const saved = await caches.match(req, { ...opts, cacheName: PHOTOS });
+  if (saved) return { res: saved, bg: () => touch(req, null) };
   const res = await fetch(req);
   if (res.ok && /\.(avif|webp|jpe?g|png)$/.test(new URL(req.url).pathname)) {
-    const c = await caches.open(PHOTOS);
-    // Most recently seen photos stay; re-adding moves a photo to the end of the list.
-    await c.delete(req); await c.put(req, res.clone()); trim();
+    const copy = res.clone();
+    return { res, bg: () => touch(req, copy) };
   }
-  return res;
+  return { res };
 }
 
 self.addEventListener('fetch', (e) => {
@@ -49,5 +86,11 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin || url.pathname === '/sw.js') return;
   if (req.mode === 'navigate') e.respondWith(page(req));
-  else e.respondWith(asset(req).catch(() => Response.error()));
+  else {
+    // waitUntil is called right away (some engines refuse it later); the background
+    // cache write is chained onto it once asset() knows what to save.
+    const work = asset(req);
+    e.waitUntil(work.then((r) => r.bg && r.bg()).catch(() => {}));
+    e.respondWith(work.then((r) => r.res).catch(() => Response.error()));
+  }
 });

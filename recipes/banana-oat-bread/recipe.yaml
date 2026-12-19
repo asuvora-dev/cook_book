@@ -1,0 +1,60 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# The "bread" version Anna baked: no sugar, no chocolate, seeds on top.
+category: baking-desserts
+meal: [breakfast, snack]
+servings: 10   # slices
+active_time: 20
+total_time: 105
+added: 2026-12-18
+
+ingredients:
+  - id: banana
+    amount: 4
+    unit: pcs
+    en: ripe bananas, medium
+    ua: стиглі банани, середні
+  - id: eggs
+    amount: 3
+    unit: pcs
+    en: eggs
+    ua: яйця
+  - id: flour
+    amount: 280
+    unit: g
+    en: oat flour (+ a little for the mould)
+    ua: вівсяне борошно (+ трохи для форми)
+  - id: yogurt
+    amount: 4
+    unit: tbsp
+    en: yogurt, 0% is fine
+    ua: йогурт, можна 0%
+  - id: kefir
+    amount: 50
+    unit: ml
+    en: kefir, if needed
+    ua: кефір, за потреби
+  - id: butter
+    amount: 40
+    unit: g
+    en: butter, melted
+    ua: вершкове масло, розтоплене
+  - id: bp
+    amount: 2
+    unit: tsp
+    en: baking powder (e.g. Royal)
+    ua: розпушувач (напр. Royal)
+  - id: salt
+    amount: 0.5
+    unit: tsp
+    en: salt
+    ua: сіль
+  - id: cinnamon
+    amount: 0.5
+    unit: tsp
+    en: ground cinnamon (optional)
+    ua: мелена кориця (за бажанням)
+  - id: seeds
+    amount: 30
+    unit: g
+    en: sunflower, pumpkin or flax seeds, for the top
+    ua: насіння соняшнику, гарбуза або льону, зверху
