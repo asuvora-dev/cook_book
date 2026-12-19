@@ -92,3 +92,11 @@ html.is-offline .offline-pill { display: flex; }
 
 /* Amounts inside step text */
 .amt-in { font-weight: 800; color: var(--green); }
+
+/* "New version, tap to update" banner (Base layout) */
+.upd { position: fixed; z-index: 40; left: 50%; transform: translateX(-50%); top: calc(var(--top-pad) + 4px); width: max-content; max-width: calc(100% - 32px); }
+.upd-btn {
+  border: 0; border-radius: 999px; padding: 11px 18px; min-height: 44px;
+  background: var(--green); color: var(--light); font-weight: 700; font-size: 15px;
+  box-shadow: 0 10px 26px rgba(30,58,43,.30);
+}

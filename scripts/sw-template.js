@@ -1,6 +1,6 @@
 // Cook Book service worker (generated at build time from scripts/sw-template.js).
-// Updates are silent: a new version waits and takes over on the next app launch,
-// so nothing changes in the middle of cooking.
+// A new version waits. The page offers "New version, tap to update" (never during
+// cooking mode); a tap sends SKIP_WAITING. Otherwise it takes over on the next app launch.
 const VERSION = '__VERSION__';
 const PRECACHE = __PRECACHE__;
 const PAGES = 'cb-pages-' + VERSION;
@@ -9,6 +9,10 @@ const MAX_PHOTOS = 200;
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(PAGES).then((c) => c.addAll(PRECACHE)));
+});
+
+self.addEventListener('message', (e) => {
+  if (e.data && e.data.type === 'SKIP_WAITING') self.skipWaiting();
 });
 
 self.addEventListener('activate', (e) => {
