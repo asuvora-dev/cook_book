@@ -98,7 +98,7 @@ const strings = {
     <main id="list">
       {sections.map((s) => (
         <section class="sec" data-sec={s.cat.key}>
-          <h2 class="serif"><span>{s.cat[lang]}</span><span class="sec-n">{s.items.length}</span></h2>
+          <div class="sec-head"><h2 class="serif"><span>{s.cat[lang]}</span><span class="sec-n">{s.items.length}</span></h2><span class="row-nav"><button type="button" class="row-btn" data-row="-1" aria-label={`${t.rowLeft}: ${s.cat[lang]}`}><Icon d={P.back} size={16} sw={2.4} /></button><button type="button" class="row-btn" data-row="1" aria-label={`${t.rowRight}: ${s.cat[lang]}`}><Icon d={P.next} size={16} sw={2.4} /></button></span></div>
           <div class="grid">
             {s.items.map(({ r, img, search }) => (
               <a href={`/${lang}/${r.slug}/`} class="card" data-cat={r.category} data-meal={r.meal.join(' ')} data-search={search}>
@@ -200,10 +200,13 @@ const strings = {
     if (cat !== 'all') p.set('cat', cat);
     if (meals.length) p.set('meal', meals.join(','));
     const s = p.toString();
-    history.replaceState(null, '', location.pathname + (s ? '?' + s : ''));
+    try { history.replaceState(history.state, '', location.pathname + (s ? '?' + s : '')); } catch { /* Safari rate limit */ } // keeps saved row positions
     $$<HTMLAnchorElement>('[data-keep-query]').forEach((a) => { a.href = a.pathname + (s ? '?' + s : ''); });
   }
 
+  // Same search = same key, however it's spaced ('pasta ' from the iOS keyboard = 'pasta' in the URL).
+  const filterKey = () => q.trim().replace(/\s+/g, ' ').toLowerCase() + '|' + cat + '|' + meals.join(',');
+  let lastKey = filterKey(); // first apply keeps restored row positions
   function apply() {
     const words = norm(q).split(/\s+/).filter(Boolean);
     const count = (useCat: boolean) => cards.filter((c) => {
@@ -213,11 +216,16 @@ const strings = {
     });
     const shown = new Set(count(true));
     cards.forEach((c) => { c.hidden = !shown.has(c); });
+    $('#list').classList.toggle('one-cat', cat !== 'all');
+    // A new search or filter starts every row from its first match.
+    const key = filterKey();
+    if (key !== lastKey) { lastKey = key; rowPos = {}; $$<HTMLElement>('.grid').forEach((g) => { g.scrollLeft = 0; }); clearTimeout(saveT); saveT = window.setTimeout(saveRows, 200); }
     secs.forEach((s) => {
       const n = s.querySelectorAll('.card:not([hidden])').length;
       s.hidden = n === 0;
       s.querySelector('.sec-n')!.textContent = String(n);
     });
+    $$<HTMLElement>('.grid').forEach((g) => navState(g)); // after sections show, so widths are real
     // Only the filter buttons are toggles; cards carry data-cat/data-meal too.
     $$<HTMLButtonElement>('button[data-cat]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cat === cat)));
     $$<HTMLButtonElement>('button[data-meal]').forEach((b) => b.setAttribute('aria-pressed', String(meals.includes(b.dataset.meal!))));
@@ -241,6 +249,64 @@ const strings = {
     } else if (el.hasAttribute('data-clear-all')) { q = ''; qIn.value = ''; cat = 'all'; meals = []; apply(); }
     else if (el.hasAttribute('data-clear-filters')) { cat = 'all'; meals = []; apply(); }
   });
+  // Rows: arrows for mouse users, and each row's position is kept for the Back button.
+  const grids = $$<HTMLElement>('.grid');
+  // Positions live in this history entry's state, so Back restores exactly the visit you left,
+  // and only for the same search and filters.
+  let rowPos: Record<string, number> = {};
+  try { const saved = history.state?.cbRows; if (saved?.key === lastKey) rowPos = saved.pos || {}; } catch {}
+  const secOf = (g: HTMLElement) => (g.closest('.sec') as HTMLElement).dataset.sec!;
+  const setAttr = (el: Element, k: string, v: string) => { if (el.getAttribute(k) !== v) el.setAttribute(k, v); };
+  function navState(g: HTMLElement) {
+    const nav = g.closest('.sec')!.querySelector<HTMLElement>('.row-nav')!;
+    const max = g.scrollWidth - g.clientWidth, x = g.scrollLeft; // read first, then write only changes
+    if (nav.classList.contains('no-scroll') !== (max <= 2)) nav.classList.toggle('no-scroll', max <= 2);
+    // aria-disabled, not disabled: a disabled button would drop keyboard focus at the row's end.
+    setAttr(nav.querySelector('[data-row="-1"]')!, 'aria-disabled', String(x <= 2));
+    setAttr(nav.querySelector('[data-row="1"]')!, 'aria-disabled', String(x >= max - 2));
+  }
+  let saveT = 0;
+  let lastSaved = '';
+  function saveRows() {
+    clearTimeout(saveT);
+    const data = JSON.stringify({ key: lastKey, pos: rowPos });
+    if (data === lastSaved) return; // replaceState is rate-limited in Safari
+    try { history.replaceState({ ...(history.state || {}), cbRows: { key: lastKey, pos: rowPos } }, ''); lastSaved = data; } catch {}
+  }
+  // Positions are kept as "first visible card", not pixels, so they survive a rotation or resize.
+  const shownCards = (g: HTMLElement) => Array.from(g.querySelectorAll<HTMLElement>('.card:not([hidden])'));
+  const firstCard = (g: HTMLElement) => {
+    const cs = shownCards(g), x = g.scrollLeft + 4;
+    if (g.scrollLeft > 2 && g.scrollLeft >= g.scrollWidth - g.clientWidth - 2) return -1; // at the end
+    let i = 0; while (i + 1 < cs.length && cs[i + 1].offsetLeft - cs[0].offsetLeft <= x) i++;
+    return i;
+  };
+  const scrollToCard = (g: HTMLElement, i: number) => {
+    const cs = shownCards(g);
+    if (i === -1) g.scrollLeft = g.scrollWidth;
+    else if (cs[i]) g.scrollLeft = cs[i].offsetLeft - cs[0].offsetLeft;
+  };
+  // Save before leaving: on a card press (before the navigation starts) and on pagehide as a backup.
+  document.addEventListener('pointerdown', (e) => { if ((e.target as Element).closest('.card')) saveRows(); }, true);
+  document.addEventListener('click', (e) => { if ((e.target as Element).closest('.card')) saveRows(); }, true);
+  addEventListener('pagehide', saveRows);
+  grids.forEach((g) => {
+    navState(g);
+    g.addEventListener('scroll', () => {
+      navState(g);
+      rowPos[secOf(g)] = firstCard(g);
+      clearTimeout(saveT);
+      saveT = window.setTimeout(saveRows, 200);
+    }, { passive: true });
+  });
+  addEventListener('resize', () => grids.forEach(navState));
+  document.addEventListener('click', (e) => {
+    const b = (e.target as Element).closest<HTMLButtonElement>('[data-row]');
+    if (!b || b.getAttribute('aria-disabled') === 'true') return;
+    const g = b.closest('.sec')!.querySelector<HTMLElement>('.grid')!;
+    g.scrollBy({ left: Number(b.dataset.row) * g.clientWidth * 0.9, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+
   qIn.addEventListener('input', () => { q = qIn.value; apply(); });
   qIn.addEventListener('keydown', (e) => { if (e.key === 'Enter') qIn.blur(); });
   $('#q-x').addEventListener('click', () => { q = ''; qIn.value = ''; apply(); qIn.focus(); });
@@ -265,6 +331,8 @@ const strings = {
   $('#tip-x').addEventListener('click', () => { tip.hidden = true; try { localStorage.setItem('cb-tip-closed', '1'); } catch {} });
 
   apply();
+  // Restore saved row positions only after the first filter pass, so offsets land on the same cards.
+  grids.forEach((g) => { const i = rowPos[secOf(g)]; if (i) scrollToCard(g, i); navState(g); });
 </script>
 
 <style>
@@ -301,9 +369,31 @@ const strings = {
   .sec { display: flex; flex-direction: column; gap: 10px; margin-top: 6px; }
   .sec h2 { margin: 0 2px; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; font-size: 24px; line-height: 1.2; font-weight: 600; color: var(--green); }
   .sec-n { font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--muted); }
-  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  @media (min-width: 640px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  @media (min-width: 960px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; } .home { padding-left: 32px; padding-right: 32px; } .top, .cats { margin-left: -32px; margin-right: -32px; padding-left: 32px; padding-right: 32px; } }
+  .sec-head { display: flex; align-items: center; gap: 10px; }
+  .sec-head h2 { flex: 1; }
+  /* Arrows only for mouse/trackpad: a mouse wheel can't scroll a row sideways. Touch swipes. */
+  .row-nav { display: none; gap: 6px; }
+  .row-btn { width: 32px; height: 32px; border-radius: 50%; border: 0; background: var(--light); color: var(--green); display: grid; place-items: center; cursor: pointer; }
+  .row-btn[aria-disabled="true"] { opacity: .35; cursor: default; }
+  @media (any-hover: hover) and (any-pointer: fine) { .row-nav { display: inline-flex; } .one-cat .row-nav, .row-nav.no-scroll { display: none; } }
+  /* Each category is one sideways-scrolling row (Anna, 2026-12-19): 2 cards on a phone with
+     the edge of the next one showing, more on wider screens. Native swipe, snaps to cards. */
+  .grid {
+    --gap: 12px; --cols: 2;
+    display: grid; grid-auto-flow: column; gap: var(--gap);
+    grid-auto-columns: calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols) - 12px);
+    margin: -4px -16px 0; padding: 6px 16px 6px; scroll-padding: 0 16px; /* top room for the focus ring */
+    overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .grid::-webkit-scrollbar { display: none; }
+  .grid > .card { scroll-snap-align: start; }
+  /* Mouse and trackpad users get a thin scrollbar so they can see and drag the row. */
+  @media (any-hover: hover) and (any-pointer: fine) { .grid { scrollbar-width: thin; padding-bottom: 10px; } .grid::-webkit-scrollbar { display: block; height: 6px; } .grid::-webkit-scrollbar-thumb { background: rgba(31,58,46,.25); border-radius: 3px; } }
+  /* One category picked: its recipes wrap into a normal grid, so all of them are in view. */
+  .one-cat .grid { grid-auto-flow: row; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); grid-auto-columns: auto; overflow: visible; scroll-snap-type: none; margin: 0; padding: 0; }
+  @media (min-width: 640px) { .grid { --cols: 3; } }
+  @media (min-width: 960px) { .grid { --cols: 4; --gap: 16px; margin: -4px -32px 0; padding-left: 32px; padding-right: 32px; scroll-padding: 0 32px; } .one-cat .grid { margin: 0; padding: 0; } .home { padding-left: 32px; padding-right: 32px; } .top, .cats { margin-left: -32px; margin-right: -32px; padding-left: 32px; padding-right: 32px; } }
   .card { display: flex; flex-direction: column; text-decoration: none; color: inherit; background: var(--light); border-radius: 22px; overflow: hidden; transition: transform .15s; }
   .card:active { transform: scale(.98); }
   .card-ph { position: relative; aspect-ratio: 4 / 3; min-height: 120px; background: #E3E8E4; }
