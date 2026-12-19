@@ -5,6 +5,7 @@ servings: 8
 active_time: 25
 total_time: 385   # 25 min + at least 6 h in the fridge
 added: 2026-12-18
+photo: photo.jpg
 
 ingredients:
   - id: biscuits

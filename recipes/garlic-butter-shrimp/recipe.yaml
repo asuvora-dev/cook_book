@@ -5,6 +5,7 @@ servings: 2
 active_time: 10   # minutes
 total_time: 40    # minutes
 added: 2026-12-18
+photo: photo.jpg
 # photo: photo.jpg   # no photo yet: the page shows the category icon
 
 ingredients:
