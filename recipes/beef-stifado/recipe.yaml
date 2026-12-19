@@ -4,7 +4,7 @@ category: meat-poultry
 meal: [lunch, dinner]
 servings: 8
 active_time: 60
-total_time: 210
+total_time: 240   # step timers ~3 h 40 + prep; firm meat may need 20–30 min more
 added: 2026-12-19
 
 ingredients:
