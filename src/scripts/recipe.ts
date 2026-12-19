@@ -196,7 +196,7 @@ function ring() {
       resuming = true;
       audio.resume().then(() => {
         resuming = false;
-        if (audio!.state === 'running' && Object.values(cs.timers).some((x) => x.st === 'done')) beep();
+        if (audio!.state === 'running' && Object.values(cs.timers).some((x) => x.st === 'done')) { lastRing = now(); beep(); }
       }, () => { resuming = false; });
     }
     return;
