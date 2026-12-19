@@ -98,7 +98,7 @@ const strings = {
     <main id="list">
       {sections.map((s) => (
         <section class="sec" data-sec={s.cat.key}>
-          <h2 class="serif"><span>{s.cat[lang]}</span><span class="sec-end"><span class="sec-n">{s.items.length}</span><span class="row-nav"><button type="button" class="row-btn" data-row="-1" aria-label={t.rowLeft}><Icon d={P.back} size={16} sw={2.4} /></button><button type="button" class="row-btn" data-row="1" aria-label={t.rowRight}><Icon d={P.next} size={16} sw={2.4} /></button></span></span></h2>
+          <div class="sec-head"><h2 class="serif"><span>{s.cat[lang]}</span><span class="sec-n">{s.items.length}</span></h2><span class="row-nav"><button type="button" class="row-btn" data-row="-1" aria-label={`${t.rowLeft}: ${s.cat[lang]}`}><Icon d={P.back} size={16} sw={2.4} /></button><button type="button" class="row-btn" data-row="1" aria-label={`${t.rowRight}: ${s.cat[lang]}`}><Icon d={P.next} size={16} sw={2.4} /></button></span></div>
           <div class="grid">
             {s.items.map(({ r, img, search }) => (
               <a href={`/${lang}/${r.slug}/`} class="card" data-cat={r.category} data-meal={r.meal.join(' ')} data-search={search}>
@@ -200,7 +200,7 @@ const strings = {
     if (cat !== 'all') p.set('cat', cat);
     if (meals.length) p.set('meal', meals.join(','));
     const s = p.toString();
-    history.replaceState(null, '', location.pathname + (s ? '?' + s : ''));
+    history.replaceState(history.state, '', location.pathname + (s ? '?' + s : '')); // keep saved row positions
     $$<HTMLAnchorElement>('[data-keep-query]').forEach((a) => { a.href = a.pathname + (s ? '?' + s : ''); });
   }
 
@@ -219,7 +219,7 @@ const strings = {
     $('#list').classList.toggle('one-cat', cat !== 'all');
     // A new search or filter starts every row from its first match.
     const key = filterKey();
-    if (key !== lastKey) { lastKey = key; rowPos = {}; $$<HTMLElement>('.grid').forEach((g) => { g.scrollLeft = 0; }); saveRows(); }
+    if (key !== lastKey) { lastKey = key; rowPos = {}; $$<HTMLElement>('.grid').forEach((g) => { g.scrollLeft = 0; }); clearTimeout(saveT); saveT = window.setTimeout(saveRows, 200); }
     secs.forEach((s) => {
       const n = s.querySelectorAll('.card:not([hidden])').length;
       s.hidden = n === 0;
@@ -251,27 +251,24 @@ const strings = {
   });
   // Rows: arrows for mouse users, and each row's position is kept for the Back button.
   const grids = $$<HTMLElement>('.grid');
-  const RKEY = 'cb-rows-' + location.pathname;
-  // Restore only when coming Back to the same search and filters the positions were saved under.
+  // Positions live in this history entry's state, so Back restores exactly the visit you left,
+  // and only for the same search and filters.
   let rowPos: Record<string, number> = {};
-  try {
-    const nav = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
-    const saved = JSON.parse(sessionStorage.getItem(RKEY) || 'null');
-    if (nav?.type === 'back_forward' && saved?.key === lastKey) rowPos = saved.pos || {};
-  } catch {}
+  try { const saved = history.state?.cbRows; if (saved?.key === lastKey) rowPos = saved.pos || {}; } catch {}
   const secOf = (g: HTMLElement) => (g.closest('.sec') as HTMLElement).dataset.sec!;
+  const setAttr = (el: Element, k: string, v: string) => { if (el.getAttribute(k) !== v) el.setAttribute(k, v); };
   function navState(g: HTMLElement) {
     const nav = g.closest('.sec')!.querySelector<HTMLElement>('.row-nav')!;
-    const max = g.scrollWidth - g.clientWidth;
-    nav.classList.toggle('no-scroll', max <= 2);
+    const max = g.scrollWidth - g.clientWidth, x = g.scrollLeft; // read first, then write only changes
+    if (nav.classList.contains('no-scroll') !== (max <= 2)) nav.classList.toggle('no-scroll', max <= 2);
     // aria-disabled, not disabled: a disabled button would drop keyboard focus at the row's end.
-    nav.querySelector('[data-row="-1"]')!.setAttribute('aria-disabled', String(g.scrollLeft <= 2));
-    nav.querySelector('[data-row="1"]')!.setAttribute('aria-disabled', String(g.scrollLeft >= max - 2));
+    setAttr(nav.querySelector('[data-row="-1"]')!, 'aria-disabled', String(x <= 2));
+    setAttr(nav.querySelector('[data-row="1"]')!, 'aria-disabled', String(x >= max - 2));
   }
   let saveT = 0;
   function saveRows() {
     clearTimeout(saveT);
-    try { sessionStorage.setItem(RKEY, JSON.stringify({ key: lastKey, pos: rowPos })); } catch {}
+    try { history.replaceState({ ...(history.state || {}), cbRows: { key: lastKey, pos: rowPos } }, ''); } catch {}
   }
   // Leaving the page (opening a recipe) always saves the latest positions.
   addEventListener('pagehide', saveRows);
@@ -289,7 +286,7 @@ const strings = {
     const b = (e.target as Element).closest<HTMLButtonElement>('[data-row]');
     if (!b || b.getAttribute('aria-disabled') === 'true') return;
     const g = b.closest('.sec')!.querySelector<HTMLElement>('.grid')!;
-    g.scrollBy({ left: Number(b.dataset.row) * g.clientWidth * 0.9, behavior: 'smooth' });
+    g.scrollBy({ left: Number(b.dataset.row) * g.clientWidth * 0.9, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   });
 
   qIn.addEventListener('input', () => { q = qIn.value; apply(); });
@@ -354,7 +351,8 @@ const strings = {
   .sec { display: flex; flex-direction: column; gap: 10px; margin-top: 6px; }
   .sec h2 { margin: 0 2px; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; font-size: 24px; line-height: 1.2; font-weight: 600; color: var(--green); }
   .sec-n { font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--muted); }
-  .sec-end { display: inline-flex; align-items: center; gap: 10px; }
+  .sec-head { display: flex; align-items: center; gap: 10px; }
+  .sec-head h2 { flex: 1; }
   /* Arrows only for mouse/trackpad: a mouse wheel can't scroll a row sideways. Touch swipes. */
   .row-nav { display: none; gap: 6px; }
   .row-btn { width: 32px; height: 32px; border-radius: 50%; border: 0; background: var(--light); color: var(--green); display: grid; place-items: center; cursor: pointer; }
