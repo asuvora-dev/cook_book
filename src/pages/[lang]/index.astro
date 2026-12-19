@@ -270,7 +270,9 @@ const strings = {
     clearTimeout(saveT);
     try { history.replaceState({ ...(history.state || {}), cbRows: { key: lastKey, pos: rowPos } }, ''); } catch {}
   }
-  // Leaving the page (opening a recipe) always saves the latest positions.
+  // Save before leaving: on a card press (before the navigation starts) and on pagehide as a backup.
+  document.addEventListener('pointerdown', (e) => { if ((e.target as Element).closest('.card')) saveRows(); }, true);
+  document.addEventListener('click', (e) => { if ((e.target as Element).closest('.card')) saveRows(); }, true);
   addEventListener('pagehide', saveRows);
   grids.forEach((g) => {
     navState(g);
