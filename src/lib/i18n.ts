@@ -78,6 +78,7 @@ export const T = {
     photoLater: 'Full photo loads when online', toTaste: 'to taste',
     // cooking mode
     closeCook: 'Close cooking mode', cooking: 'Cooking mode', begin: 'Start', forStep: 'For this step',
+    rowLeft: 'Scroll left', rowRight: 'Scroll right',
     prev: 'Back', next: 'Next', finish: 'Finish', resetTimer: 'Reset timer', startTimer: 'Start timer',
     pause: 'Pause timer', resume: 'Resume timer', tReady: 'Timer', tRunning: 'Running', tPaused: 'Paused', tDone: 'Done',
     timesUp: 'Time’s up', ok: 'OK', nextStep: 'Next step', goStep: 'Go to step', enjoy: 'Enjoy your meal',
@@ -100,6 +101,7 @@ export const T = {
     ticked: (a: number, b: number) => a + ' з ' + b, stepsN: (n: number) => n + ' ' + ukForm(n, ['крок', 'кроки', 'кроків']),
     photoLater: 'Фото завантажиться з інтернетом', toTaste: 'за смаком',
     closeCook: 'Закрити режим готування', cooking: 'Режим готування', begin: 'Почати', forStep: 'Для цього кроку',
+    rowLeft: 'Гортати ліворуч', rowRight: 'Гортати праворуч',
     prev: 'Назад', next: 'Далі', finish: 'Завершити', resetTimer: 'Скинути таймер', startTimer: 'Запустити таймер',
     pause: 'Пауза', resume: 'Продовжити', tReady: 'Таймер', tRunning: 'Іде відлік', tPaused: 'Пауза', tDone: 'Готово',
     timesUp: 'Час вийшов', ok: 'Добре', nextStep: 'Наступний крок', goStep: 'До кроку', enjoy: 'Смачного!',
