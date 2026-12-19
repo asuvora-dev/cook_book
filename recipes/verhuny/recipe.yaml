@@ -36,6 +36,7 @@ ingredients:
   - id: oil
     amount: 500
     unit: ml
+    scale: false     # pan depth, not servings
     en: sunflower oil, for frying
     ua: соняшникова олія для смаження
   - id: powder
