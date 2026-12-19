@@ -276,7 +276,6 @@ const strings = {
   // Leaving the page (opening a recipe) always saves the latest positions.
   addEventListener('pagehide', saveRows);
   grids.forEach((g) => {
-    if (rowPos[secOf(g)]) g.scrollLeft = rowPos[secOf(g)];
     navState(g);
     g.addEventListener('scroll', () => {
       navState(g);
@@ -317,6 +316,8 @@ const strings = {
   $('#tip-x').addEventListener('click', () => { tip.hidden = true; try { localStorage.setItem('cb-tip-closed', '1'); } catch {} });
 
   apply();
+  // Restore saved row positions only after the first filter pass, so offsets land on the same cards.
+  grids.forEach((g) => { const x = rowPos[secOf(g)]; if (x) g.scrollLeft = x; navState(g); });
 </script>
 
 <style>
