@@ -187,7 +187,9 @@ function ring() {
   lastRing = now();
   try { navigator.vibrate?.([200, 120, 200]); } catch { /* no vibration */ }
   if (!audio) return;
-  if (audio.state !== 'running') audio.resume().catch(() => {});
+  // Parked (locked screen, other app): resume needs a tap, so don't queue beeps that would
+  // all play at once later. The next ring after the tap-unlock plays normally.
+  if (audio.state !== 'running') { audio.resume().catch(() => {}); return; }
   const t0 = audio.currentTime;
   [0, 0.35, 0.7].forEach((d) => {
     const o = audio!.createOscillator(), g = audio!.createGain();
@@ -312,7 +314,7 @@ addEventListener('hashchange', sync);
 sync();
 ensureLoop();
 // After a reload or a screen lock, sound only comes back after a new tap, so every tap tries to unlock it.
-// Only while cooking or a timer exists: creating audio on any tap would pause the user's music on iPhone.
-const unlockIfCooking = () => { if (!cook.hidden || Object.keys(cs.timers).length) unlockAudio(); };
+// Only while cooking mode is open or a timer is running or ringing: creating audio on any tap would pause the user's music on iPhone.
+const unlockIfCooking = () => { if (!cook.hidden || Object.values(cs.timers).some((x) => x.st === 'running' || x.st === 'done')) unlockAudio(); };
 document.addEventListener('touchend', unlockIfCooking, { capture: true, passive: true });
 document.addEventListener('click', unlockIfCooking, true);
