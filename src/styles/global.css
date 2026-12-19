@@ -93,10 +93,15 @@ html.is-offline .offline-pill { display: flex; }
 /* Amounts inside step text */
 .amt-in { font-weight: 800; color: var(--green); }
 
-/* "New version, tap to update" banner (Base layout) */
-.upd { position: fixed; z-index: 40; left: 50%; transform: translateX(-50%); top: calc(var(--top-pad) + 4px); width: max-content; max-width: calc(100% - 32px); }
-.upd-btn {
-  border: 0; border-radius: 999px; padding: 11px 18px; min-height: 44px;
-  background: var(--green); color: var(--light); font-weight: 700; font-size: 15px;
-  box-shadow: 0 10px 26px rgba(30,58,43,.30);
+/* "New version, tap to update" banner (Base layout). Sits above the bottom search bar /
+   Start cooking button, clear of the top bar; under the filter sheet (z 6-7). */
+.upd {
+  position: fixed; z-index: 5; left: 50%; transform: translateX(-50%);
+  bottom: calc(max(34px, calc(var(--safe-bottom) + 12px)) + 70px);
+  width: max-content; max-width: calc(100% - 32px);
+  display: flex; align-items: center; gap: 2px; padding: 4px; border-radius: 999px;
+  background: var(--green); color: var(--light); box-shadow: 0 10px 26px rgba(30,58,43,.30);
 }
+.upd-btn { border: 0; background: none; color: inherit; border-radius: 999px; padding: 8px 6px 8px 14px; min-height: 40px; font-weight: 700; font-size: 15px; text-align: left; }
+.upd-x { flex: none; width: 40px; height: 40px; border: 0; border-radius: 999px; padding: 0; background: rgba(255,255,255,.12); color: inherit; display: flex; align-items: center; justify-content: center; }
+.upd :focus-visible { outline-color: var(--light); }

@@ -49,36 +49,67 @@ const { title, lang, routeLang, description } = Astro.props;
   <slot />
   <div class="upd" id="upd" role="status" hidden>
     <button type="button" class="upd-btn" id="upd-btn"></button>
+    <button type="button" class="upd-x" id="upd-x"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
   </div>
   <script is:inline>
     // Service worker + "New version, tap to update". A new version waits until the user
-    // taps (or the app is fully closed). The banner never shows while cooking mode is open.
+    // taps (or the app is fully closed). No switch while cooking mode is open or a timer
+    // runs, in this tab or any other open tab (they answer over a BroadcastChannel).
     (function () {
       if (!('serviceWorker' in navigator)) return;
-      var sw = navigator.serviceWorker;
-      var box = document.getElementById('upd'), btn = document.getElementById('upd-btn');
-      btn.textContent = document.documentElement.lang === 'uk' ? 'Нова версія · торкніться, щоб оновити' : 'New version · tap to update';
-      var reg = null, ready = false, tapped = false, lastCheck = 0, had = !!sw.controller;
-      function cooking() { var c = document.getElementById('cook'); return !!(c && !c.hidden); }
-      function show() { box.hidden = !ready || cooking(); }
+      var sw = navigator.serviceWorker, h = document.documentElement;
+      var box = document.getElementById('upd'), btn = document.getElementById('upd-btn'), x = document.getElementById('upd-x');
+      var uk = h.lang === 'uk';
+      var TXT = uk ? 'Нова версія · торкніться, щоб оновити' : 'New version · tap to update';
+      var LATER = uk ? 'Спершу завершіть готування в іншій вкладці' : 'Finish cooking in your other tab first';
+      btn.textContent = TXT;
+      x.setAttribute('aria-label', uk ? 'Пізніше' : 'Later');
+      var reg = null, pending = false, ready = false, closed = false, tapped = false, lastCheck = 0, had = !!sw.controller;
+      var bc = 'BroadcastChannel' in window ? new BroadcastChannel('cb-update') : null;
+      function busy() {
+        var c = document.getElementById('cook');
+        return !!(c && !c.hidden) || h.hasAttribute('data-cb-timers');
+      }
+      function show() { box.hidden = !ready || closed || busy(); }
       function offer() { ready = true; show(); }
       function watch(w) {
         if (!w) return;
         w.addEventListener('statechange', function () { if (w.state === 'installed' && sw.controller) offer(); });
       }
+      if (bc) bc.onmessage = function (e) { if (e.data === 'busy?' && busy()) bc.postMessage('busy'); };
+      // Resolves true if another open tab is cooking or has a timer going.
+      function othersBusy() {
+        return new Promise(function (done) {
+          if (!bc) return done(false);
+          var hit = false, ask = new BroadcastChannel('cb-update');
+          ask.onmessage = function (e) { if (e.data === 'busy') hit = true; };
+          ask.postMessage('busy?');
+          setTimeout(function () { ask.close(); done(hit); }, 400);
+        });
+      }
       btn.addEventListener('click', function () {
-        tapped = true; btn.disabled = true;
-        if (reg && reg.waiting) reg.waiting.postMessage({ type: 'SKIP_WAITING' });
-        else location.reload();
+        if (pending) return;
+        pending = true;
+        othersBusy().then(function (other) {
+          if (other || busy()) {
+            btn.textContent = LATER;
+            setTimeout(function () { btn.textContent = TXT; pending = false; }, 3500);
+            return;
+          }
+          tapped = true;
+          if (reg && reg.waiting) reg.waiting.postMessage({ type: 'SKIP_WAITING' });
+          else location.reload();
+        });
       });
-      // The new worker took over (after a tap here or in another tab): load the new pages.
+      x.addEventListener('click', function () { closed = true; show(); });
       // The first install also fires this (no old version then): nothing to offer.
       sw.addEventListener('controllerchange', function () {
         if (!had) { had = true; return; }
-        if (tapped) location.reload(); else offer();
+        if (tapped) location.reload(); else { closed = false; offer(); }
       });
       var cook = document.getElementById('cook');
       if (cook) new MutationObserver(show).observe(cook, { attributes: true, attributeFilter: ['hidden'] });
+      new MutationObserver(show).observe(h, { attributes: true, attributeFilter: ['data-cb-timers'] });
       function check() {
         var now = Date.now();
         if (!reg || now - lastCheck < 60000) return;
