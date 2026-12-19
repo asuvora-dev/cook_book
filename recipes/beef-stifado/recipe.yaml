@@ -1,0 +1,90 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's PDF "Beef Stifado (no cinnamon)".
+category: meat-poultry
+meal: [lunch, dinner]
+servings: 8
+active_time: 60
+total_time: 240   # step timers ~3 h 40 + prep; firm meat may need 20–30 min more
+added: 2026-12-19
+
+ingredients:
+  - id: beef
+    amount: 1600
+    unit: g
+    en: beef, thawed and trimmed
+    ua: яловичина, розморожена й зачищена
+  - id: shallots
+    amount: 1000
+    unit: g
+    en: small onions or shallots
+    ua: дрібна цибуля або шалот
+  - id: oil
+    amount: 4
+    unit: tbsp
+    en: olive oil
+    ua: оливкова олія
+  - id: onion
+    amount: 1
+    unit: pcs
+    en: large onion, chopped
+    ua: велика цибулина, порізана
+  - id: garlic
+    amount: 5
+    unit: clove
+    en: garlic, sliced
+    ua: часник, порізаний
+  - id: paste
+    amount: 2
+    unit: tbsp
+    en: tomato paste
+    ua: томатна паста
+  - id: wine
+    amount: 200
+    unit: ml
+    en: dry red wine
+    ua: сухе червоне вино
+  - id: vinegar
+    amount: 3
+    unit: tbsp
+    en: red wine vinegar
+    ua: червоний винний оцет
+  - id: tomatoes
+    amount: 400
+    unit: g
+    en: crushed tomatoes
+    ua: подрібнені томати
+  - id: water
+    amount: 400
+    unit: ml
+    en: hot water or unsalted broth
+    ua: гаряча вода або несолоний бульйон
+  - id: bay
+    amount: 3
+    unit: pcs
+    en: bay leaves
+    ua: лаврові листки
+  - id: allspice
+    amount: 6
+    unit: pcs
+    en: whole allspice berries
+    ua: горошини запашного перцю
+  - id: rosemary
+    amount: 1
+    unit: pcs
+    en: rosemary sprig
+    ua: гілочка розмарину
+  - id: honey
+    amount: 1
+    unit: tsp
+    en: honey
+    ua: мед
+  - id: salt
+    amount: 2
+    unit: tsp
+    en: fine salt
+    ua: дрібна сіль
+  - id: pepper
+    amount: 0.5
+    unit: tsp
+    en: black pepper
+    ua: чорний перець
