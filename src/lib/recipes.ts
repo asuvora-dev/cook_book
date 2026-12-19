@@ -78,7 +78,9 @@ function loadLang(slug: string, lang: Lang, ids: Set<string>, noAmount: Set<stri
   const knownNotes = NOTE_KINDS.map((n) => n.key as string);
   const notes = Object.entries(d.notes || {}).map(([key, items]) => {
     if (!knownNotes.includes(key)) fail(slug, `${file}: unknown note type "${key}". Use: ${knownNotes.join(', ')}`);
-    return { key, items: (Array.isArray(items) ? items : [items]).map(String) };
+    const list = Array.isArray(items) ? items : [items];
+    list.forEach((x) => typeof x === 'string' || fail(slug, `${file}: a "${key}" note is not plain text. Put it in quotes if it has ": " in it`));
+    return { key, items: list.map(String) };
   });
   notes.sort((a, b) => knownNotes.indexOf(a.key) - knownNotes.indexOf(b.key));
   return {

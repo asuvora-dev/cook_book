@@ -15,7 +15,8 @@ const byId = Object.fromEntries(r.ingredients.map((i) => [i.id, i]));
 // "For this step": the step's `uses`, else every ingredient named in its text.
 const stepIngs = d.steps.map((s) => {
   // An ingredient in `uses` that the text tags as a part ({salt:0.5}) shows that part, not the full amount.
-  const partOf = (id: string) => { const g = s.segs.find((x) => 'ing' in x && x.ing === id); return g && 'q' in g ? g.q : NaN; };
+  // Only when that tag is the ingredient's single mention in the step; otherwise show the full amount.
+  const partOf = (id: string) => { const gs = s.segs.filter((x) => 'ing' in x && x.ing === id); return gs.length === 1 && 'q' in gs[0] ? gs[0].q : NaN; };
   if (s.uses.length) return s.uses.map((id) => ({ ing: byId[id], q: partOf(id) }));
   const seen = new Set<string>();
   return s.segs.flatMap((g) => ('ing' in g && !seen.has(g.ing) ? (seen.add(g.ing), [{ ing: byId[g.ing], q: g.q }]) : []));

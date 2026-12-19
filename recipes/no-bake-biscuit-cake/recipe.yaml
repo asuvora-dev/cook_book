@@ -15,13 +15,13 @@ ingredients:
   - id: milk
     amount: 60
     unit: ml
-    en: milk, for dipping
-    ua: молоко, для вмочування
+    en: milk, for dipping (double for milk-only)
+    ua: молоко, для вмочування (подвійна порція, якщо лише молоко)
   - id: coffee
     amount: 60
     unit: ml
-    en: strong coffee, cooled, no sugar, for dipping
-    ua: міцна кава, охолоджена, без цукру, для вмочування
+    en: strong coffee, cooled, no sugar, for dipping (double for coffee-only)
+    ua: міцна кава, охолоджена, без цукру, для вмочування (подвійна порція, якщо лише кава)
   - id: mascarpone
     amount: 250
     unit: g
