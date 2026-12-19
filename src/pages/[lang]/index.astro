@@ -217,13 +217,13 @@ const strings = {
     $('#list').classList.toggle('one-cat', cat !== 'all');
     // A new search or filter starts every row from its first match.
     const key = q + '|' + cat + '|' + meals.join(',');
-    if (key !== lastKey) { lastKey = key; $$<HTMLElement>('.grid').forEach((g) => { g.scrollLeft = 0; }); }
-    $$<HTMLElement>('.grid').forEach((g) => navState(g));
+    if (key !== lastKey) { lastKey = key; rowPos = {}; $$<HTMLElement>('.grid').forEach((g) => { g.scrollLeft = 0; }); }
     secs.forEach((s) => {
       const n = s.querySelectorAll('.card:not([hidden])').length;
       s.hidden = n === 0;
       s.querySelector('.sec-n')!.textContent = String(n);
     });
+    $$<HTMLElement>('.grid').forEach((g) => navState(g)); // after sections show, so widths are real
     // Only the filter buttons are toggles; cards carry data-cat/data-meal too.
     $$<HTMLButtonElement>('button[data-cat]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cat === cat)));
     $$<HTMLButtonElement>('button[data-meal]').forEach((b) => b.setAttribute('aria-pressed', String(meals.includes(b.dataset.meal!))));
@@ -250,15 +250,21 @@ const strings = {
   // Rows: arrows for mouse users, and each row's position is kept for the Back button.
   const grids = $$<HTMLElement>('.grid');
   const RKEY = 'cb-rows-' + location.pathname;
+  // Restore only when coming Back to the same search and filters the positions were saved under.
   let rowPos: Record<string, number> = {};
-  try { rowPos = JSON.parse(sessionStorage.getItem(RKEY) || '{}'); } catch {}
+  try {
+    const nav = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
+    const saved = JSON.parse(sessionStorage.getItem(RKEY) || 'null');
+    if (nav?.type === 'back_forward' && saved?.key === lastKey) rowPos = saved.pos || {};
+  } catch {}
   const secOf = (g: HTMLElement) => (g.closest('.sec') as HTMLElement).dataset.sec!;
   function navState(g: HTMLElement) {
     const nav = g.closest('.sec')!.querySelector<HTMLElement>('.row-nav')!;
     const max = g.scrollWidth - g.clientWidth;
     nav.classList.toggle('no-scroll', max <= 2);
-    nav.querySelector<HTMLButtonElement>('[data-row="-1"]')!.disabled = g.scrollLeft <= 2;
-    nav.querySelector<HTMLButtonElement>('[data-row="1"]')!.disabled = g.scrollLeft >= max - 2;
+    // aria-disabled, not disabled: a disabled button would drop keyboard focus at the row's end.
+    nav.querySelector('[data-row="-1"]')!.setAttribute('aria-disabled', String(g.scrollLeft <= 2));
+    nav.querySelector('[data-row="1"]')!.setAttribute('aria-disabled', String(g.scrollLeft >= max - 2));
   }
   let saveT = 0;
   grids.forEach((g) => {
@@ -268,13 +274,13 @@ const strings = {
       navState(g);
       rowPos[secOf(g)] = g.scrollLeft;
       clearTimeout(saveT);
-      saveT = window.setTimeout(() => { try { sessionStorage.setItem(RKEY, JSON.stringify(rowPos)); } catch {} }, 200);
+      saveT = window.setTimeout(() => { try { sessionStorage.setItem(RKEY, JSON.stringify({ key: lastKey, pos: rowPos })); } catch {} }, 200);
     }, { passive: true });
   });
   addEventListener('resize', () => grids.forEach(navState));
   document.addEventListener('click', (e) => {
     const b = (e.target as Element).closest<HTMLButtonElement>('[data-row]');
-    if (!b) return;
+    if (!b || b.getAttribute('aria-disabled') === 'true') return;
     const g = b.closest('.sec')!.querySelector<HTMLElement>('.grid')!;
     g.scrollBy({ left: Number(b.dataset.row) * g.clientWidth * 0.9, behavior: 'smooth' });
   });
@@ -343,7 +349,7 @@ const strings = {
   /* Arrows only for mouse/trackpad: a mouse wheel can't scroll a row sideways. Touch swipes. */
   .row-nav { display: none; gap: 6px; }
   .row-btn { width: 32px; height: 32px; border-radius: 50%; border: 0; background: var(--light); color: var(--green); display: grid; place-items: center; cursor: pointer; }
-  .row-btn:disabled { opacity: .35; cursor: default; }
+  .row-btn[aria-disabled="true"] { opacity: .35; cursor: default; }
   @media (hover: hover) and (pointer: fine) { .row-nav { display: inline-flex; } .one-cat .row-nav, .row-nav.no-scroll { display: none; } }
   /* Each category is one sideways-scrolling row (Anna, 2026-12-19): 2 cards on a phone with
      the edge of the next one showing, more on wider screens. Native swipe, snaps to cards. */
