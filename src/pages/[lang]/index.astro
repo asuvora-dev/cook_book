@@ -277,12 +277,14 @@ const strings = {
   const shownCards = (g: HTMLElement) => Array.from(g.querySelectorAll<HTMLElement>('.card:not([hidden])'));
   const firstCard = (g: HTMLElement) => {
     const cs = shownCards(g), x = g.scrollLeft + 4;
+    if (g.scrollLeft > 2 && g.scrollLeft >= g.scrollWidth - g.clientWidth - 2) return -1; // at the end
     let i = 0; while (i + 1 < cs.length && cs[i + 1].offsetLeft - cs[0].offsetLeft <= x) i++;
     return i;
   };
   const scrollToCard = (g: HTMLElement, i: number) => {
     const cs = shownCards(g);
-    if (cs[i]) g.scrollLeft = cs[i].offsetLeft - cs[0].offsetLeft;
+    if (i === -1) g.scrollLeft = g.scrollWidth;
+    else if (cs[i]) g.scrollLeft = cs[i].offsetLeft - cs[0].offsetLeft;
   };
   // Save before leaving: on a card press (before the navigation starts) and on pagehide as a backup.
   document.addEventListener('pointerdown', (e) => { if ((e.target as Element).closest('.card')) saveRows(); }, true);
