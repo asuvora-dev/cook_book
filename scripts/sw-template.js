@@ -25,23 +25,44 @@ async function page(req) {
   catch { return (await caches.match('/offline/', { cacheName: PAGES })) || Response.error(); }
 }
 
-// Photo cache keeps the photos used most recently (LRU). Cache.put() replaces the old entry
-// and adds the new one at the end of the key list in one step, so a use is just a put, and
-// trim() drops from the front. All photo-cache writes run one at a time through `queue`,
-// so a trim never works from a key list that another write has already changed.
+// Photo cache keeps the photos used most recently (LRU). The order is kept in our own
+// index (photo URL -> last use time, stored in the cb-meta cache), not in the cache's key
+// order (keyed by path), because browsers differ on whether a re-put moves a key. A saved photo is never
+// rewritten, so it can't go missing for a moment. All index and cache writes run one at a
+// time through `queue`.
+const META = 'cb-meta';
+const INDEX_URL = '/__photo-lru.json';
+let index = null;
 let queue = Promise.resolve();
 function photoWrite(job) {
   queue = queue.then(job).catch(() => {});
   return queue;
 }
+async function loadIndex() {
+  if (index) return index;
+  try { index = await (await (await caches.open(META)).match(INDEX_URL)).json(); } catch { index = {}; }
+  return index;
+}
+async function saveIndex() {
+  await (await caches.open(META)).put(INDEX_URL, new Response(JSON.stringify(index), { headers: { 'Content-Type': 'application/json' } }));
+}
 async function trim(c) {
   const keys = await c.keys();
-  for (let i = 0; i < keys.length - MAX_PHOTOS; i++) await c.delete(keys[i]);
+  if (keys.length <= MAX_PHOTOS) return;
+  // Photos never seen by the index (older versions) count as least recently used.
+  const at = (k) => index[new URL(k.url).pathname] || 0;
+  keys.sort((a, b) => at(a) - at(b));
+  for (const k of keys.slice(0, keys.length - MAX_PHOTOS)) { await c.delete(k); delete index[new URL(k.url).pathname]; }
 }
-const touch = (req, res, andTrim) => photoWrite(async () => {
-  const c = await caches.open(PHOTOS);
-  await c.put(req, res);
-  if (andTrim) await trim(c);
+const touch = (req, res) => photoWrite(async () => {
+  await loadIndex();
+  index[new URL(req.url).pathname] = Date.now();
+  if (res) {
+    const c = await caches.open(PHOTOS);
+    await c.put(req, res);
+    await trim(c);
+  }
+  await saveIndex();
 });
 
 // Returns the response plus any cache write to finish in the background.
@@ -50,11 +71,11 @@ async function asset(req) {
   const pre = await caches.match(req, { ...opts, cacheName: PAGES });
   if (pre) return { res: pre };
   const saved = await caches.match(req, { ...opts, cacheName: PHOTOS });
-  if (saved) { const copy = saved.clone(); return { res: saved, bg: () => touch(req, copy, false) }; }
+  if (saved) return { res: saved, bg: () => touch(req, null) };
   const res = await fetch(req);
   if (res.ok && /\.(avif|webp|jpe?g|png)$/.test(new URL(req.url).pathname)) {
     const copy = res.clone();
-    return { res, bg: () => touch(req, copy, true) };
+    return { res, bg: () => touch(req, copy) };
   }
   return { res };
 }
