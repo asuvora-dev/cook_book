@@ -1,0 +1,62 @@
+title: Beef Stifado (no cinnamon)
+summary: Slow-cooked beef with sweet small onions, tomato, bay and allspice. Mostly hands-off.
+equipment: [Wide heavy pot with a lid, Bowl, Clean plate]
+
+steps:
+  - title: Prepare the beef
+    text: Thaw {beef} beef fully in the fridge first (1–2 days). Cut off dry grey-brown parts. Cut into 4 cm cubes and pat very dry.
+  - title: Soak the small onions
+    timer: 5m
+    text: Cover {shallots} small onions with boiling water and wait. Drain, trim the ends and slip off the skins. Keep the root end mostly whole.
+  - title: Brown the small onions
+    timer: 10m
+    text: Heat {oil:1} olive oil in a wide, heavy pot on medium. Brown the small onions, turning now and then, until golden. Take them out and set aside.
+    uses: [oil, shallots]
+  - title: Brown the beef
+    timer: 24m
+    text: Turn the heat to medium-high. Brown the beef in 3–4 batches with {oil:2} olive oil, leaving space between pieces, about 6 min per batch. Move it to a clean plate. If the bottom gets too dark, add a splash of water and scrape.
+    uses: [oil, beef]
+  - title: Build the base
+    timer: 7m
+    text: Lower to medium. Add the last {oil:1} olive oil and the chopped onion and cook until soft, about 6 min. Add {garlic} garlic and {paste} tomato paste for the final minute.
+    uses: [oil, onion, garlic, paste]
+  - title: Add the wine and vinegar
+    timer: 4m
+    text: Pour in {wine} red wine and {vinegar} vinegar. Scrape up the brown bits and let it bubble until reduced by half.
+  - title: Simmer the beef
+    timer: 1h 30m
+    text: Return the beef and its juices. Add {tomatoes} crushed tomatoes, {water} hot water, the bay leaves, allspice, rosemary, {honey} honey, {pepper} pepper and {salt:1} salt. Bring to a boil, then cover and cook on low with small, slow bubbles. Stir every 30 min and add a little hot water if it gets dry.
+    uses: [beef, tomatoes, water, bay, allspice, rosemary, honey, pepper, salt]
+  - title: Add the small onions
+    timer: 50m
+    text: Add the browned small onions and stir gently. Cover and cook on low until a fork goes into the meat easily. Still firm? Give it 20–30 min more.
+    uses: [shallots]
+  - title: Thicken the sauce
+    timer: 15m
+    text: Take off the lid and simmer until the sauce is thick and shiny. Taste and add up to {salt:1} salt, only as needed.
+  - title: Rest and serve
+    timer: 15m
+    text: Turn off the heat, cover and rest. Remove the bay, allspice and rosemary.
+    uses: [bay, allspice, rosemary]
+
+notes:
+  why:
+    - Pieces smaller than 4 cm dry out in the long simmer.
+    - Wet meat steams and won’t brown, so pat it very dry.
+    - The small onions are browned first and added late so they stay whole.
+    - Garlic goes in late so it doesn’t burn.
+    - The brown bits on the pot bottom hold most of the flavour.
+    - A hard boil makes lean beef tough. Firm meat needs more time, not more heat.
+    - Salt goes in half at the start and half at the end, because the sauce reduces and gets saltier.
+  tips:
+    - Oven option. After step 7 comes to a boil, cover and cook at 160 °C for the same times, in an ovenproof pot.
+  substitutions:
+    - No wine? Use the same amount of broth plus 1 extra tbsp vinegar.
+    - No red wine vinegar? Apple cider vinegar, or half the amount of balsamic.
+    - No whole allspice? ¼ tsp ground. If you dislike warm, sweet spices, skip it and add 1 tsp dried oregano.
+    - No small onions? Medium onions cut into quarters, root end attached.
+    - No crushed tomatoes? Grate 500 g fresh ones.
+  serving:
+    - With potatoes, rice, bulgur or bread.
+  storage:
+    - Cool and refrigerate within 2 hours. Keeps 3 days in the fridge or 3 months in the freezer. Even better the next day.
