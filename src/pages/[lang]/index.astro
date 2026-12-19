@@ -204,7 +204,9 @@ const strings = {
     $$<HTMLAnchorElement>('[data-keep-query]').forEach((a) => { a.href = a.pathname + (s ? '?' + s : ''); });
   }
 
-  let lastKey = q + '|' + cat + '|' + meals.join(','); // first apply keeps restored row positions
+  // Same search = same key, however it's spaced ('pasta ' from the iOS keyboard = 'pasta' in the URL).
+  const filterKey = () => q.trim().replace(/\s+/g, ' ').toLowerCase() + '|' + cat + '|' + meals.join(',');
+  let lastKey = filterKey(); // first apply keeps restored row positions
   function apply() {
     const words = norm(q).split(/\s+/).filter(Boolean);
     const count = (useCat: boolean) => cards.filter((c) => {
@@ -216,8 +218,8 @@ const strings = {
     cards.forEach((c) => { c.hidden = !shown.has(c); });
     $('#list').classList.toggle('one-cat', cat !== 'all');
     // A new search or filter starts every row from its first match.
-    const key = q + '|' + cat + '|' + meals.join(',');
-    if (key !== lastKey) { lastKey = key; rowPos = {}; $$<HTMLElement>('.grid').forEach((g) => { g.scrollLeft = 0; }); }
+    const key = filterKey();
+    if (key !== lastKey) { lastKey = key; rowPos = {}; $$<HTMLElement>('.grid').forEach((g) => { g.scrollLeft = 0; }); saveRows(); }
     secs.forEach((s) => {
       const n = s.querySelectorAll('.card:not([hidden])').length;
       s.hidden = n === 0;
@@ -267,6 +269,12 @@ const strings = {
     nav.querySelector('[data-row="1"]')!.setAttribute('aria-disabled', String(g.scrollLeft >= max - 2));
   }
   let saveT = 0;
+  function saveRows() {
+    clearTimeout(saveT);
+    try { sessionStorage.setItem(RKEY, JSON.stringify({ key: lastKey, pos: rowPos })); } catch {}
+  }
+  // Leaving the page (opening a recipe) always saves the latest positions.
+  addEventListener('pagehide', saveRows);
   grids.forEach((g) => {
     if (rowPos[secOf(g)]) g.scrollLeft = rowPos[secOf(g)];
     navState(g);
@@ -274,7 +282,7 @@ const strings = {
       navState(g);
       rowPos[secOf(g)] = g.scrollLeft;
       clearTimeout(saveT);
-      saveT = window.setTimeout(() => { try { sessionStorage.setItem(RKEY, JSON.stringify({ key: lastKey, pos: rowPos })); } catch {} }, 200);
+      saveT = window.setTimeout(saveRows, 200);
     }, { passive: true });
   });
   addEventListener('resize', () => grids.forEach(navState));
