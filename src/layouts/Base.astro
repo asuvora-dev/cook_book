@@ -71,7 +71,9 @@ const { title, lang, routeLang, description } = Astro.props;
         return !!(c && !c.hidden) || h.hasAttribute('data-cb-timers');
       }
       function show() { box.hidden = !ready || closed || busy(); }
-      function offer() { ready = true; show(); }
+      function reset() { pending = false; tapped = false; btn.textContent = TXT; }
+      // A newer version installed (maybe replacing the one a tap asked for): offer it fresh.
+      function offer() { ready = true; reset(); show(); }
       function watch(w) {
         if (!w) return;
         w.addEventListener('statechange', function () { if (w.state === 'installed' && sw.controller) offer(); });
@@ -97,8 +99,11 @@ const { title, lang, routeLang, description } = Astro.props;
             return;
           }
           tapped = true;
-          if (reg && reg.waiting) reg.waiting.postMessage({ type: 'SKIP_WAITING' });
-          else location.reload();
+          if (reg && reg.waiting) {
+            reg.waiting.postMessage({ type: 'SKIP_WAITING' });
+            // If it never takes over (replaced by a newer one), let the button work again.
+            setTimeout(function () { if (tapped) reset(); }, 10000);
+          } else location.reload();
         });
       });
       x.addEventListener('click', function () { closed = true; show(); });
