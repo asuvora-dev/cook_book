@@ -98,7 +98,7 @@ const strings = {
     <main id="list">
       {sections.map((s) => (
         <section class="sec" data-sec={s.cat.key}>
-          <h2 class="serif"><span>{s.cat[lang]}</span><span class="sec-n">{s.items.length}</span></h2>
+          <h2 class="serif"><span>{s.cat[lang]}</span><span class="sec-end"><span class="sec-n">{s.items.length}</span><span class="row-nav"><button type="button" class="row-btn" data-row="-1" aria-label={t.rowLeft}><Icon d={P.back} size={16} sw={2.4} /></button><button type="button" class="row-btn" data-row="1" aria-label={t.rowRight}><Icon d={P.next} size={16} sw={2.4} /></button></span></span></h2>
           <div class="grid">
             {s.items.map(({ r, img, search }) => (
               <a href={`/${lang}/${r.slug}/`} class="card" data-cat={r.category} data-meal={r.meal.join(' ')} data-search={search}>
@@ -204,7 +204,7 @@ const strings = {
     $$<HTMLAnchorElement>('[data-keep-query]').forEach((a) => { a.href = a.pathname + (s ? '?' + s : ''); });
   }
 
-  let lastKey = '';
+  let lastKey = q + '|' + cat + '|' + meals.join(','); // first apply keeps restored row positions
   function apply() {
     const words = norm(q).split(/\s+/).filter(Boolean);
     const count = (useCat: boolean) => cards.filter((c) => {
@@ -218,6 +218,7 @@ const strings = {
     // A new search or filter starts every row from its first match.
     const key = q + '|' + cat + '|' + meals.join(',');
     if (key !== lastKey) { lastKey = key; $$<HTMLElement>('.grid').forEach((g) => { g.scrollLeft = 0; }); }
+    $$<HTMLElement>('.grid').forEach((g) => navState(g));
     secs.forEach((s) => {
       const n = s.querySelectorAll('.card:not([hidden])').length;
       s.hidden = n === 0;
@@ -246,6 +247,38 @@ const strings = {
     } else if (el.hasAttribute('data-clear-all')) { q = ''; qIn.value = ''; cat = 'all'; meals = []; apply(); }
     else if (el.hasAttribute('data-clear-filters')) { cat = 'all'; meals = []; apply(); }
   });
+  // Rows: arrows for mouse users, and each row's position is kept for the Back button.
+  const grids = $$<HTMLElement>('.grid');
+  const RKEY = 'cb-rows-' + location.pathname;
+  let rowPos: Record<string, number> = {};
+  try { rowPos = JSON.parse(sessionStorage.getItem(RKEY) || '{}'); } catch {}
+  const secOf = (g: HTMLElement) => (g.closest('.sec') as HTMLElement).dataset.sec!;
+  function navState(g: HTMLElement) {
+    const nav = g.closest('.sec')!.querySelector<HTMLElement>('.row-nav')!;
+    const max = g.scrollWidth - g.clientWidth;
+    nav.classList.toggle('no-scroll', max <= 2);
+    nav.querySelector<HTMLButtonElement>('[data-row="-1"]')!.disabled = g.scrollLeft <= 2;
+    nav.querySelector<HTMLButtonElement>('[data-row="1"]')!.disabled = g.scrollLeft >= max - 2;
+  }
+  let saveT = 0;
+  grids.forEach((g) => {
+    if (rowPos[secOf(g)]) g.scrollLeft = rowPos[secOf(g)];
+    navState(g);
+    g.addEventListener('scroll', () => {
+      navState(g);
+      rowPos[secOf(g)] = g.scrollLeft;
+      clearTimeout(saveT);
+      saveT = window.setTimeout(() => { try { sessionStorage.setItem(RKEY, JSON.stringify(rowPos)); } catch {} }, 200);
+    }, { passive: true });
+  });
+  addEventListener('resize', () => grids.forEach(navState));
+  document.addEventListener('click', (e) => {
+    const b = (e.target as Element).closest<HTMLButtonElement>('[data-row]');
+    if (!b) return;
+    const g = b.closest('.sec')!.querySelector<HTMLElement>('.grid')!;
+    g.scrollBy({ left: Number(b.dataset.row) * g.clientWidth * 0.9, behavior: 'smooth' });
+  });
+
   qIn.addEventListener('input', () => { q = qIn.value; apply(); });
   qIn.addEventListener('keydown', (e) => { if (e.key === 'Enter') qIn.blur(); });
   $('#q-x').addEventListener('click', () => { q = ''; qIn.value = ''; apply(); qIn.focus(); });
@@ -306,6 +339,12 @@ const strings = {
   .sec { display: flex; flex-direction: column; gap: 10px; margin-top: 6px; }
   .sec h2 { margin: 0 2px; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; font-size: 24px; line-height: 1.2; font-weight: 600; color: var(--green); }
   .sec-n { font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--muted); }
+  .sec-end { display: inline-flex; align-items: center; gap: 10px; }
+  /* Arrows only for mouse/trackpad: a mouse wheel can't scroll a row sideways. Touch swipes. */
+  .row-nav { display: none; gap: 6px; }
+  .row-btn { width: 32px; height: 32px; border-radius: 50%; border: 0; background: var(--light); color: var(--green); display: grid; place-items: center; cursor: pointer; }
+  .row-btn:disabled { opacity: .35; cursor: default; }
+  @media (hover: hover) and (pointer: fine) { .row-nav { display: inline-flex; } .one-cat .row-nav, .row-nav.no-scroll { display: none; } }
   /* Each category is one sideways-scrolling row (Anna, 2026-12-19): 2 cards on a phone with
      the edge of the next one showing, more on wider screens. Native swipe, snaps to cards. */
   .grid {
