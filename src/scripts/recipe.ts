@@ -312,5 +312,7 @@ addEventListener('hashchange', sync);
 sync();
 ensureLoop();
 // After a reload or a screen lock, sound only comes back after a new tap, so every tap tries to unlock it.
-document.addEventListener('touchend', unlockAudio, { capture: true, passive: true });
-document.addEventListener('click', unlockAudio, true);
+// Only while cooking or a timer exists: creating audio on any tap would pause the user's music on iPhone.
+const unlockIfCooking = () => { if (!cook.hidden || Object.keys(cs.timers).length) unlockAudio(); };
+document.addEventListener('touchend', unlockIfCooking, { capture: true, passive: true });
+document.addEventListener('click', unlockIfCooking, true);

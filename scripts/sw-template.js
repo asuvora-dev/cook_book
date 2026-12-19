@@ -18,12 +18,6 @@ self.addEventListener('activate', (e) => {
   })());
 });
 
-async function trim() {
-  const c = await caches.open(PHOTOS);
-  const keys = await c.keys();
-  for (let i = 0; i < keys.length - MAX_PHOTOS; i++) await c.delete(keys[i]);
-}
-
 async function page(req) {
   const hit = await caches.match(req, { ignoreSearch: true, ignoreVary: true, cacheName: PAGES });
   if (hit) return hit;
@@ -31,25 +25,38 @@ async function page(req) {
   catch { return (await caches.match('/offline/', { cacheName: PAGES })) || Response.error(); }
 }
 
-// Photo cache keeps the photos used most recently (LRU): every use moves a photo to the
-// end of the cache's key list, and trim() drops from the front.
-async function touch(req, res) {
-  const c = await caches.open(PHOTOS);
-  await c.delete(req, { ignoreSearch: true, ignoreVary: true });
-  await c.put(req, res);
+// Photo cache keeps the photos used most recently (LRU). Cache.put() replaces the old entry
+// and adds the new one at the end of the key list in one step, so a use is just a put, and
+// trim() drops from the front. All photo-cache writes run one at a time through `queue`,
+// so a trim never works from a key list that another write has already changed.
+let queue = Promise.resolve();
+function photoWrite(job) {
+  queue = queue.then(job).catch(() => {});
+  return queue;
 }
+async function trim(c) {
+  const keys = await c.keys();
+  for (let i = 0; i < keys.length - MAX_PHOTOS; i++) await c.delete(keys[i]);
+}
+const touch = (req, res, andTrim) => photoWrite(async () => {
+  const c = await caches.open(PHOTOS);
+  await c.put(req, res);
+  if (andTrim) await trim(c);
+});
 
-async function asset(req, e) {
+// Returns the response plus any cache write to finish in the background.
+async function asset(req) {
   const opts = { ignoreSearch: true, ignoreVary: true };
   const pre = await caches.match(req, { ...opts, cacheName: PAGES });
-  if (pre) return pre;
+  if (pre) return { res: pre };
   const saved = await caches.match(req, { ...opts, cacheName: PHOTOS });
-  if (saved) { e.waitUntil(touch(req, saved.clone()).catch(() => {})); return saved; }
+  if (saved) { const copy = saved.clone(); return { res: saved, bg: () => touch(req, copy, false) }; }
   const res = await fetch(req);
   if (res.ok && /\.(avif|webp|jpe?g|png)$/.test(new URL(req.url).pathname)) {
-    e.waitUntil(touch(req, res.clone()).then(trim).catch(() => {}));
+    const copy = res.clone();
+    return { res, bg: () => touch(req, copy, true) };
   }
-  return res;
+  return { res };
 }
 
 self.addEventListener('fetch', (e) => {
@@ -58,5 +65,11 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin || url.pathname === '/sw.js') return;
   if (req.mode === 'navigate') e.respondWith(page(req));
-  else e.respondWith(asset(req, e).catch(() => Response.error()));
+  else {
+    // waitUntil is called right away (some engines refuse it later); the background
+    // cache write is chained onto it once asset() knows what to save.
+    const work = asset(req);
+    e.waitUntil(work.then((r) => r.bg && r.bg()).catch(() => {}));
+    e.respondWith(work.then((r) => r.res).catch(() => Response.error()));
+  }
 });
