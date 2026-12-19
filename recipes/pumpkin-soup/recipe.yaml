@@ -10,8 +10,8 @@ ingredients:
   - id: pumpkin
     amount: 2
     unit: kg
-    en: pumpkin
-    ua: гарбуз
+    en: pumpkin, weighed unpeeled
+    ua: гарбуз, вага з шкіркою
   - id: chicken
     amount: 570
     unit: g
@@ -30,8 +30,8 @@ ingredients:
   - id: ginger
     amount: 30
     unit: g
-    en: fresh ginger
-    ua: свіжий імбир
+    en: fresh ginger, peeled
+    ua: свіжий імбир, очищений
   - id: garlic
     amount: 4
     unit: clove
@@ -45,8 +45,8 @@ ingredients:
   - id: stock
     amount: 1.2
     unit: l
-    en: chicken stock
-    ua: курячий бульйон
+    en: chicken stock, low salt
+    ua: курячий бульйон, малосольний
   - id: water
     amount: 400
     unit: ml

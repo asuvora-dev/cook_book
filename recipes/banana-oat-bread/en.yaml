@@ -1,0 +1,45 @@
+title: Banana Oat Bread
+summary: No sugar, made with oat flour. Dense enough to slice and eat with butter or cheese.
+equipment: [Silicone bundt mould, Baking tray, Pastry brush, Skewer, Foil]
+
+steps:
+  - title: Prepare the mould
+    text: Heat the oven to 180 °C. Melt {butter} butter. Brush a little of it into every groove of the mould. Dust with oat flour, tap out the extra and set the mould on a baking tray.
+  - title: Wet base
+    text: Mash the bananas with a fork almost to a purée. Add the eggs, {yogurt} yogurt, the rest of the butter (about {butter:35}), {salt} salt, {cinnamon} cinnamon and {bp} baking powder. Mix until even.
+    uses: [banana, eggs, yogurt, butter, salt, cinnamon, bp]
+  - title: Add the flour
+    text: Stir in {flour} oat flour just until no dry lumps are left. The batter should be thick and drop off the spoon in a lump. If it’s too stiff to mix, add {kefir} kefir a spoon at a time.
+    uses: [flour, kefir]
+  - title: Let it rest
+    timer: 10m
+    text: Leave the batter for 10 min so the oats swell. Check the thickness again.
+  - title: Bake
+    timer: 55m
+    text: Spread the batter in the mould, no more than ⅔ full, and sprinkle {seeds} seeds on top. Bake 50–60 min. If the top darkens before the middle is done, cover with foil.
+  - title: Check
+    text: Push a skewer into the thickest part, halfway between the wall and the tube. A few moist crumbs are fine. Sticky raw batter means 10–15 min more under foil.
+  - title: Cool completely
+    timer: 15m
+    text: Leave in the mould for 15 min, then turn out onto a rack. Slice only when completely cool.
+
+notes:
+  why:
+    - The riper the bananas, the sweeter the bread without sugar. Brown spots are good.
+    - Butter brings back softness that 0% yogurt takes away, otherwise the crumb turns rubbery.
+    - Silicone insulates and browns less than metal, and this wet batter bakes slowly. Don’t raise the heat, or the crust burns before the middle sets.
+    - Warm oat bread is sticky and crumbles. It firms up as it cools.
+  tips:
+    - Grease the grooves well even in silicone. Sugary banana batter catches in sharp ridges.
+    - Put the empty mould on the tray before filling. A full silicone mould bends and spills.
+    - Middle shelf is right. Higher, and the top darkens before the middle bakes.
+    - Check the oven dial is really at 180 °C. If the bread takes much longer, the oven may be cooler.
+    - Banana oat bread never gives a perfectly dry skewer. It’s naturally moist.
+  substitutions:
+    - More bread-like. Swap 80 g of the oat flour for wholemeal wheat flour.
+    - Add 80 g toasted chopped walnuts to the batter (+525 kcal per loaf).
+    - Milk instead of kefir.
+  storage:
+    - Keeps 3–4 days in the fridge. Slices are great toasted.
+  nutrition:
+    - About 2,200 kcal per loaf without nuts, about 220 kcal per slice of 10. An estimate.

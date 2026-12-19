@@ -1,0 +1,80 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# The source chat gave loose amounts ("a big tub of yogurt"); these are converted to measures.
+category: meat-poultry
+meal: [lunch, dinner]
+servings: 6
+active_time: 35
+total_time: 110
+added: 2026-12-18
+
+ingredients:
+  - id: rabbit
+    amount: 2
+    unit: kg
+    en: rabbit (2 small), cut into pieces
+    ua: кролик (2 невеликі), порізаний на шматки
+  - id: oregano
+    amount: 1
+    unit: tsp
+    en: dried oregano
+    ua: сушений орегано
+  - id: salt
+    amount: 2
+    unit: tsp
+    en: salt
+    ua: сіль
+  - id: pepper
+    amount: 0.5
+    unit: tsp
+    en: black pepper
+    ua: чорний перець
+  - id: oil
+    amount: 3
+    unit: tbsp
+    en: olive oil
+    ua: оливкова олія
+  - id: onion
+    amount: 2
+    unit: pcs
+    en: onions, sliced
+    ua: цибулини, порізані
+  - id: garlic
+    amount: 5
+    unit: clove
+    en: garlic, sliced
+    ua: часник, порізаний
+  - id: wine
+    amount: 100
+    unit: ml
+    en: dry white wine (or water with a squeeze of lemon)
+    ua: сухе біле вино (або вода з краплею лимона)
+  - id: water
+    amount: 500
+    unit: ml
+    en: water or chicken stock, about halfway up the meat
+    ua: вода або курячий бульйон, до половини м’яса
+  - id: bay
+    amount: 1
+    unit: pcs
+    en: bay leaf
+    ua: лавровий лист
+  - id: yogurt
+    amount: 500
+    unit: g
+    en: full-fat Greek yogurt
+    ua: жирний грецький йогурт
+  - id: flour
+    amount: 1.5
+    unit: tbsp
+    en: flour
+    ua: борошно
+  - id: lemon
+    amount: 1
+    unit: pcs
+    en: lemon, zest and a squeeze of juice
+    ua: лимон, цедра й трохи соку
+  - id: dill
+    amount: 3
+    unit: tbsp
+    en: dill or parsley, chopped
+    ua: кріп або петрушка, порізані

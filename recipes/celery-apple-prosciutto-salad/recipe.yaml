@@ -1,0 +1,64 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: vegetables
+meal: [lunch, dinner, snack]
+servings: 2
+active_time: 15
+total_time: 20
+added: 2026-12-18
+
+ingredients:
+  - id: celery
+    amount: 4
+    unit: pcs
+    en: celery sticks, pale inner ones if possible
+    ua: стебла селери, краще світлі внутрішні
+  - id: apple
+    amount: 1
+    unit: pcs
+    en: tart apple (Granny Smith or Pink Lady)
+    ua: кисле яблуко (Granny Smith або Pink Lady)
+  - id: prosciutto
+    amount: 4
+    unit: slice
+    en: prosciutto
+    ua: прошуто
+  - id: walnuts
+    amount: 40
+    unit: g
+    en: walnut halves
+    ua: половинки волоських горіхів
+  - id: parmesan
+    amount: 30
+    unit: g
+    en: Parmesan, shaved
+    ua: пармезан, стружкою
+  - id: lemon
+    amount: 2
+    unit: tbsp
+    en: lemon juice (about 1 lemon)
+    ua: лимонний сік (приблизно 1 лимон)
+  - id: oil
+    amount: 2
+    unit: tbsp
+    en: olive oil
+    ua: оливкова олія
+  - id: mustard
+    amount: 1
+    unit: tsp
+    en: Dijon mustard
+    ua: діжонська гірчиця
+  - id: honey
+    amount: 1
+    unit: tsp
+    en: honey
+    ua: мед
+  - id: salt
+    amount: 0.25
+    unit: tsp
+    en: salt
+    ua: сіль
+  - id: pepper
+    amount: 0.5
+    unit: tsp
+    en: black pepper, coarsely ground
+    ua: чорний перець, грубого помелу

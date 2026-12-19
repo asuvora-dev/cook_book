@@ -1,0 +1,69 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: meat-poultry
+meal: [lunch, dinner]
+servings: 4
+active_time: 20
+total_time: 195   # incl. 2 h marinating
+added: 2026-12-18
+
+ingredients:
+  - id: chicken
+    amount: 1200
+    unit: g
+    en: chicken legs (or 8 drumsticks)
+    ua: курячі стегенця (або 8 гомілок)
+  - id: yogurt
+    amount: 200
+    unit: g
+    en: Greek yogurt
+    ua: грецький йогурт
+  - id: honey
+    amount: 2
+    unit: tbsp
+    en: honey, for the marinade
+    ua: мед для маринаду
+  - id: lemon
+    amount: 1
+    unit: tbsp
+    en: lemon juice
+    ua: лимонний сік
+  - id: zest
+    amount: 1
+    unit: tsp
+    en: lemon zest
+    ua: лимонна цедра
+  - id: garlic
+    amount: 3
+    unit: clove
+    en: garlic, grated
+    ua: часник, натертий
+  - id: paprika
+    amount: 2
+    unit: tsp
+    en: sweet or smoked paprika
+    ua: солодка або копчена паприка
+  - id: thyme
+    amount: 1
+    unit: tsp
+    en: dried thyme (or 1 tbsp fresh leaves)
+    ua: сушений чебрець (або 1 ст. л. свіжого листя)
+  - id: salt
+    amount: 1.5
+    unit: tsp
+    en: salt
+    ua: сіль
+  - id: pepper
+    amount: 0.5
+    unit: tsp
+    en: black pepper
+    ua: чорний перець
+  - id: oil
+    amount: 1
+    unit: tbsp
+    en: olive oil
+    ua: оливкова олія
+  - id: glaze
+    amount: 1
+    unit: tbsp
+    en: honey, for the glaze
+    ua: мед для глазурі

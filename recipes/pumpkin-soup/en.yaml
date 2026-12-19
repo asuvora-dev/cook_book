@@ -1,40 +1,56 @@
 title: Pumpkin Soup with Chicken, Ginger & Red Pepper
-summary: Silky pumpkin soup with red pepper and ginger, with shredded chicken stirred back in.
+summary: Silky pumpkin soup with red pepper and ginger, with shredded chicken stirred back in. Based on RecipeTin Eats’ classic pumpkin soup.
 equipment: [Large pot (5 l), Stick blender, Two forks]
 
 steps:
   - title: Thaw the chicken
-    text: Thaw {chicken} chicken breast in the fridge overnight. If the middle is still frozen, keep the sealed bag in cold water until soft.
+    text: Thaw {chicken} chicken breast in the fridge overnight. Or keep it sealed in a bag in cold water for 1.5–2 h, changing the water every 30 min. No time? Cook it from frozen in step 5, it needs about 10 min more.
   - title: Prep the vegetables
-    text: Peel {pumpkin} pumpkin and cut it into 3 cm cubes. Chop {onion} onions and {pepper} red peppers. Grate {ginger} ginger and crush {garlic} garlic.
+    text: Peel {pumpkin} pumpkin, scrape out the seeds and cut into 4 cm chunks. Dice the onions and red peppers. Grate {ginger} ginger and slice {garlic} garlic.
+    uses: [pumpkin, onion, pepper, ginger, garlic]
   - title: Soften onion and pepper
     timer: 7m
-    text: Heat {oil} olive oil in a large pot over medium heat. Add the onions and peppers and cook, stirring, until soft but not brown.
+    text: Heat {oil} olive oil in a large pot over medium heat. Add the onions and peppers and cook, stirring, until soft and sweet but not brown.
   - title: Add ginger and garlic
     timer: 1m
-    text: Add the ginger and garlic and stir until they smell good. Don’t let the garlic brown.
+    text: Add the ginger and garlic and stir for 1 min until they smell good. Don’t let the garlic brown.
   - title: Simmer with the chicken
-    timer: 15m
-    text: Add the pumpkin, {stock} chicken stock, {water} water and the whole chicken breast. Bring to a boil, cover and simmer until the pumpkin is soft.
+    timer: 20m
+    text: Add the pumpkin, {stock} chicken stock, {water} water and the whole chicken breasts, pushed under the liquid. Bring to a boil, then simmer with the lid half on.
   - title: Check and remove the chicken
     timer: 5m
-    text: "Cut into the thickest part of the chicken: it must be white all the way through. If not, simmer 5 min more, then lift it onto a board."
+    text: The chicken is done when the thickest part is white all the way through, or 74 °C. Lift it onto a board. A knife should slide into the pumpkin easily. If not, simmer 5 min more.
   - title: Shred the chicken
-    text: Shred the chicken into thin strips with two forks.
+    text: Take the pot off the heat. Shred the chicken into thin strips with two forks.
   - title: Blend smooth
-    text: Take the pot off the heat and blend the soup with a stick blender until completely smooth.
+    text: Blend the soup with a stick blender until silky. If it’s too thick, add a splash of water.
   - title: Finish and season
     timer: 3m
-    text: Stir in {cream} cream, {salt} salt and {bpepper} black pepper, then add the chicken. Warm through for 3 min without boiling. Add {lemon} lemon juice if you like.
+    text: Put the pot back on low heat. Stir in {cream} cream, {salt} salt and {bpepper} black pepper, then add the chicken. Warm through for 3 min without boiling. Add {lemon} lemon juice if it tastes flat.
 
 notes:
   why:
-    - The chicken cooks whole in the soup, so it stays juicy and flavours the broth.
+    - The chicken cooks whole in the soup, so it stays juicy and flavours the broth. Small cubes would turn dry and stringy.
+    - Ginger and garlic go in after the onion so the garlic doesn’t burn and turn bitter.
+    - Boiling makes the cream split, so keep it below a boil after adding it.
+    - Lemon brightens the pumpkin and ginger.
   tips:
+    - Use red, yellow or orange peppers only. Green ones taste bitter and turn the soup a muddy colour.
+    - 2 kg unpeeled pumpkin is about 1.6 kg after peeling.
+    - "Pot too full? Leave out the water and add it only at the end if the soup is too thick. The chunks have a lot of air between them, the blended soup takes much less space."
+    - Before blending a very full pot, ladle about 1 l into a small pan and blend both. Keep the blender head under the surface.
+    - With a jug blender, work in batches and fill it only halfway. Hot soup can push the lid off.
     - "Blend before adding the cream and chicken: the soup stays silky and the meat stays in strips."
   substitutions:
-    - Instead of 200 ml cream, use 250 ml milk or coconut milk.
+    - Instead of 200 ml cream, use 250 ml milk or coconut milk. Coconut milk suits the ginger very well.
+    - No fresh ginger? 1 tsp ground ginger, added with the stock. 20 g fresh ginger gives a milder soup.
+    - No stock? 2 stock cubes in 1.2 l water, and use less salt.
+    - "Spices, pick one style: golden (½ tsp turmeric, 1 tsp cumin, 1 tsp coriander), smoky (1 tsp smoked paprika, ½ tsp cumin) or warm (¼ tsp nutmeg and a pinch of cinnamon). Fry them in 1 tbsp oil for 30 s and add before blending."
+    - Thyme suits the warm or smoky style. Add 1 tsp dried while it simmers.
   serving:
-    - Top with a spoon of cream and black pepper. Good with toasted bread.
+    - Top each bowl with a spoon of Greek yogurt or cream and black pepper. Good with toasted bread.
+    - More toppings. Toasted pumpkin seeds, chopped parsley or a pinch of chilli flakes.
   storage:
-    - Keeps 3 days in the fridge. Freeze without the cream for up to 3 months.
+    - Keeps 3–4 days in the fridge. To freeze, take that portion out before adding the cream, up to 3 months. Add cream when you reheat it.
+  nutrition:
+    - About 40 kcal per 100 g, so a 300 g bowl is about 125 kcal. With 2 tbsp Greek yogurt, about 160–180 kcal. An estimate.
