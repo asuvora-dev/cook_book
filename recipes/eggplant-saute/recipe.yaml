@@ -1,0 +1,59 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: vegetables
+meal: [lunch, dinner]
+servings: 2
+active_time: 25
+total_time: 40
+added: 2026-12-18
+
+ingredients:
+  - id: eggplant
+    amount: 1
+    unit: pcs
+    en: medium eggplant, 2 cm cubes
+    ua: середній баклажан, кубики 2 см
+  - id: zucchini
+    amount: 1
+    unit: pcs
+    en: medium zucchini, 2 cm cubes
+    ua: середній кабачок, кубики 2 см
+  - id: pepper
+    amount: 1
+    unit: pcs
+    en: bell pepper, chopped
+    ua: солодкий перець, порізаний
+  - id: onion
+    amount: 1
+    unit: pcs
+    en: medium onion, sliced
+    ua: середня цибулина, порізана
+  - id: garlic
+    amount: 3
+    unit: clove
+    en: garlic, sliced
+    ua: часник, порізаний
+  - id: tomato
+    amount: 2
+    unit: pcs
+    en: medium tomatoes, chopped
+    ua: середні помідори, порізані
+  - id: oil
+    amount: 4
+    unit: tbsp
+    en: olive oil
+    ua: оливкова олія
+  - id: salt
+    amount: 1
+    unit: tsp
+    en: salt
+    ua: сіль
+  - id: bpepper
+    amount: 0.5
+    unit: tsp
+    en: black pepper
+    ua: чорний перець
+  - id: oregano
+    amount: 1
+    unit: tsp
+    en: dried oregano or fresh basil
+    ua: сушений орегано або свіжий базилік

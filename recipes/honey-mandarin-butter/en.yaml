@@ -1,0 +1,38 @@
+title: Honey-Mandarin Thyme Butter
+summary: Butter infused with thyme and mandarin peel, then set with honey and a little juice. Sweet, lightly sour and soft on bread.
+equipment: [Small saucepan, Small sieve, Jar or ramekin]
+
+steps:
+  - title: Peel the mandarin
+    text: Peel thin strips from the mandarin with a peeler, only the orange layer. Squeeze the juice and keep it.
+    uses: [peel]
+  - title: Infuse the butter
+    timer: 5m
+    text: Melt {butter} butter on low heat with the thyme sprigs and peel. Keep it just warm, don’t let it bubble or brown.
+    uses: [butter, thyme]
+  - title: Strain
+    text: Pour through a small sieve into a jar. Throw away the thyme and peel.
+  - title: Cool a little
+    timer: 10m
+    text: Let the butter cool until warm, not hot.
+  - title: Mix in honey and juice
+    text: Stir in {honey} honey, {juice} mandarin juice and a pinch of flaky salt.
+    uses: [honey, juice, salt]
+  - title: Set in the fridge
+    timer: 30m
+    text: Put the jar in the fridge and stir every 5 min until it thickens, then let it set firm.
+
+notes:
+  why:
+    - Honey and juice are mostly water, and water doesn’t mix with liquid fat. Stirring while it cools keeps them spread evenly instead of sinking.
+    - The white layer under the peel is bitter, so take only the coloured part.
+    - Mandarin peel is softer and more floral than orange, which is stronger and a bit bitter.
+  tips:
+    - For a whipped, lighter texture, let the butter cool until soft, then whip it with the honey and juice. Add 1 tbsp crème fraîche per 100 g butter for a gentle tang.
+    - Use fresh thyme and peel each time. Used ones have given most of their flavour.
+  substitutions:
+    - Brown sugar instead of honey gives a caramel note. Dissolve it in the juice first, or use icing sugar, so the butter isn’t grainy.
+    - Lemon juice instead of mandarin juice for more sourness.
+  storage:
+    - Keeps 1 week in the fridge. Soften 10 min at room temperature before spreading.
+    - Keep used thyme and peel in fat only in the fridge, for 1–2 days. At room temperature they can grow bacteria.

@@ -23,6 +23,47 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
+# Old plain-HTML recipe links (pages/*.html) -> new recipe pages
+[[redirects]]
+  from = "/pages/garlic_butter_red_shrimp.html"
+  to = "/en/garlic-butter-shrimp/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/no_bake_cake.html"
+  to = "/en/no-bake-biscuit-cake/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/pan_fried_eggplant_saute.html"
+  to = "/en/eggplant-saute/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/pumpkin_cream_soup.html"
+  to = "/en/pumpkin-soup/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/pumpkin_spice_coffee.html"
+  to = "/en/pumpkin-spice-coffee/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/tuna_carpaccio_marinade.html"
+  to = "/en/tuna-carpaccio/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/verhuni_na_kefiri.html"
+  to = "/ua/verhuny/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/*"
+  to = "/"
+  status = 301
+
 # Not-found pages in the right language
 [[redirects]]
   from = "/ua/*"

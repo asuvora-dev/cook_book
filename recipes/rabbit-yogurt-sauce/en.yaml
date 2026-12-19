@@ -1,0 +1,45 @@
+title: Rabbit in Garlic-Lemon Yogurt Sauce
+summary: Rabbit browned and gently braised, then finished in a creamy Greek yogurt sauce with lemon and dill.
+equipment: [Wide heavy pot with a lid, Bowl, Ladle]
+
+steps:
+  - title: Cut and season
+    text: Cut each rabbit into back legs, front legs and 2–3 saddle pieces, or ask the butcher. Pat dry and season with {salt} salt, {pepper} pepper and {oregano} oregano.
+    uses: [rabbit, salt, pepper, oregano]
+  - title: Brown the rabbit
+    timer: 10m
+    text: Heat {oil} olive oil in the pot until it shimmers. Brown the pieces in batches, a few minutes per side, until golden. Set aside.
+  - title: Onion and garlic
+    timer: 9m
+    text: Lower the heat, add the onions and soften for about 8 min. Add the garlic for the last minute only.
+    uses: [onion, garlic]
+  - title: Deglaze
+    timer: 1m
+    text: Return the rabbit, add {wine} wine and let it bubble for 1 min.
+  - title: Braise
+    timer: 1h 10m
+    text: Add {water} water and the bay leaf. Cover and simmer very gently for 60–75 min, turning once. The saddle cooks faster, so lift it out after about 45 min. It’s ready when the leg meat pulls off the bone easily.
+    uses: [water, bay]
+  - title: Prepare the yogurt
+    text: While it simmers, stir {yogurt} yogurt with {flour} flour until smooth.
+  - title: Temper and add
+    text: Take the pot off the heat. Stir a few ladles of hot liquid into the yogurt one by one, then stir the yogurt into the pot. Return the saddle pieces.
+  - title: Thicken gently
+    timer: 4m
+    text: Put the pot on the lowest heat for 3–5 min until the sauce thickens slightly. Don’t let it boil.
+  - title: Finish
+    text: Add the lemon zest and a squeeze of lemon. Scatter {dill} dill.
+    uses: [lemon, dill]
+
+notes:
+  why:
+    - The flour stops the yogurt from splitting in the hot sauce.
+    - Warming the yogurt slowly with hot liquid keeps it from curdling.
+    - Garlic goes in for only the last minute so it doesn’t burn.
+    - The saddle is lean and dries out if it cooks as long as the legs.
+  substitutions:
+    - Cornstarch works instead of flour, and so does 1 egg yolk whisked into the yogurt.
+    - Low-fat yogurt splits more easily. Use more flour and very gentle heat.
+    - Fresh thyme instead of oregano, mint instead of dill.
+  serving:
+    - With rice, orzo or crusty bread for the sauce.

@@ -1,0 +1,43 @@
+title: Honey-Walnut Baked Apple Halves
+summary: Apple halves filled with walnuts, honey and cinnamon, baked soft and sticky.
+equipment: [Baking dish, Teaspoon or melon baller, Pastry brush]
+
+steps:
+  - title: Preheat the oven
+    timer: 10m
+    text: Heat the oven to 190 °C (fan 170 °C). Pick a dish that fits all the halves snugly.
+  - title: Halve the apples
+    text: Cut each apple across the middle, around its “waist”, not through the stem. If a half wobbles, shave a thin slice off its bottom.
+    uses: [apples]
+  - title: Scoop the core
+    text: Scoop out the core and seeds with a teaspoon. Leave a 1 cm wall and don’t cut through the bottom. Brush the cut sides with {lemon} lemon juice.
+  - title: Mix the filling
+    text: Mix {walnuts} walnuts, {honey} honey, {cinnamon} cinnamon, a pinch of salt, {butter} butter and {raisins} raisins into a sticky paste.
+    uses: [walnuts, honey, cinnamon, salt, butter, raisins]
+  - title: Fill and arrange
+    text: Set the halves cut side up in the dish and pile the filling into each hole. Pour {water} water into the dish, not over the apples.
+  - title: Bake
+    timer: 20m
+    text: Bake 20 min, then check with a knife. They are done when it slides in easily but they still hold their shape. Bigger apples may need 5–10 min more. If the nuts darken too fast, cover with foil.
+  - title: Rest and serve
+    timer: 5m
+    text: Rest 5 min. Spoon the syrup from the dish over the top and drizzle with {drizzle} honey.
+
+notes:
+  why:
+    - Cutting across the middle gives each half a flat base and a wider bowl for the filling.
+    - Halves that touch hold each other up and don’t slump.
+    - A hole in the bottom lets the honey leak out.
+    - The water stops the honey from burning and turns into syrup.
+  tips:
+    - Best apples are firm and medium to large, like Granny Smith, Pink Lady, Braeburn, Golden Delicious or Jonagold. Gala works but bakes softer.
+    - Skip Red Delicious, it turns mealy in the oven.
+    - Thumb test. Press near the stem. If it doesn’t dent, the apple is good for halves.
+    - Soft apples like Gala collapse fast. Start checking at 20 min.
+  substitutions:
+    - Almonds, pecans or rolled oats instead of walnuts. No nuts? 40 g oats plus the raisins.
+    - Brown sugar or maple syrup instead of honey. Coconut oil instead of butter.
+  serving:
+    - Warm, with Greek yogurt.
+  storage:
+    - Keeps 2 days in the fridge. Reheat 30–40 s in the microwave.
