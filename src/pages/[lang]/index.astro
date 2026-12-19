@@ -200,7 +200,7 @@ const strings = {
     if (cat !== 'all') p.set('cat', cat);
     if (meals.length) p.set('meal', meals.join(','));
     const s = p.toString();
-    history.replaceState(history.state, '', location.pathname + (s ? '?' + s : '')); // keep saved row positions
+    try { history.replaceState(history.state, '', location.pathname + (s ? '?' + s : '')); } catch { /* Safari rate limit */ } // keeps saved row positions
     $$<HTMLAnchorElement>('[data-keep-query]').forEach((a) => { a.href = a.pathname + (s ? '?' + s : ''); });
   }
 
@@ -266,10 +266,24 @@ const strings = {
     setAttr(nav.querySelector('[data-row="1"]')!, 'aria-disabled', String(x >= max - 2));
   }
   let saveT = 0;
+  let lastSaved = '';
   function saveRows() {
     clearTimeout(saveT);
-    try { history.replaceState({ ...(history.state || {}), cbRows: { key: lastKey, pos: rowPos } }, ''); } catch {}
+    const data = JSON.stringify({ key: lastKey, pos: rowPos });
+    if (data === lastSaved) return; // replaceState is rate-limited in Safari
+    try { history.replaceState({ ...(history.state || {}), cbRows: { key: lastKey, pos: rowPos } }, ''); lastSaved = data; } catch {}
   }
+  // Positions are kept as "first visible card", not pixels, so they survive a rotation or resize.
+  const shownCards = (g: HTMLElement) => Array.from(g.querySelectorAll<HTMLElement>('.card:not([hidden])'));
+  const firstCard = (g: HTMLElement) => {
+    const cs = shownCards(g), x = g.scrollLeft + 4;
+    let i = 0; while (i + 1 < cs.length && cs[i + 1].offsetLeft - cs[0].offsetLeft <= x) i++;
+    return i;
+  };
+  const scrollToCard = (g: HTMLElement, i: number) => {
+    const cs = shownCards(g);
+    if (cs[i]) g.scrollLeft = cs[i].offsetLeft - cs[0].offsetLeft;
+  };
   // Save before leaving: on a card press (before the navigation starts) and on pagehide as a backup.
   document.addEventListener('pointerdown', (e) => { if ((e.target as Element).closest('.card')) saveRows(); }, true);
   document.addEventListener('click', (e) => { if ((e.target as Element).closest('.card')) saveRows(); }, true);
@@ -278,7 +292,7 @@ const strings = {
     navState(g);
     g.addEventListener('scroll', () => {
       navState(g);
-      rowPos[secOf(g)] = g.scrollLeft;
+      rowPos[secOf(g)] = firstCard(g);
       clearTimeout(saveT);
       saveT = window.setTimeout(saveRows, 200);
     }, { passive: true });
@@ -316,7 +330,7 @@ const strings = {
 
   apply();
   // Restore saved row positions only after the first filter pass, so offsets land on the same cards.
-  grids.forEach((g) => { const x = rowPos[secOf(g)]; if (x) g.scrollLeft = x; navState(g); });
+  grids.forEach((g) => { const i = rowPos[secOf(g)]; if (i) scrollToCard(g, i); navState(g); });
 </script>
 
 <style>
@@ -359,7 +373,7 @@ const strings = {
   .row-nav { display: none; gap: 6px; }
   .row-btn { width: 32px; height: 32px; border-radius: 50%; border: 0; background: var(--light); color: var(--green); display: grid; place-items: center; cursor: pointer; }
   .row-btn[aria-disabled="true"] { opacity: .35; cursor: default; }
-  @media (hover: hover) and (pointer: fine) { .row-nav { display: inline-flex; } .one-cat .row-nav, .row-nav.no-scroll { display: none; } }
+  @media (any-hover: hover) and (any-pointer: fine) { .row-nav { display: inline-flex; } .one-cat .row-nav, .row-nav.no-scroll { display: none; } }
   /* Each category is one sideways-scrolling row (Anna, 2026-12-19): 2 cards on a phone with
      the edge of the next one showing, more on wider screens. Native swipe, snaps to cards. */
   .grid {
@@ -373,7 +387,7 @@ const strings = {
   .grid::-webkit-scrollbar { display: none; }
   .grid > .card { scroll-snap-align: start; }
   /* Mouse and trackpad users get a thin scrollbar so they can see and drag the row. */
-  @media (hover: hover) and (pointer: fine) { .grid { scrollbar-width: thin; padding-bottom: 10px; } .grid::-webkit-scrollbar { display: block; height: 6px; } .grid::-webkit-scrollbar-thumb { background: rgba(31,58,46,.25); border-radius: 3px; } }
+  @media (any-hover: hover) and (any-pointer: fine) { .grid { scrollbar-width: thin; padding-bottom: 10px; } .grid::-webkit-scrollbar { display: block; height: 6px; } .grid::-webkit-scrollbar-thumb { background: rgba(31,58,46,.25); border-radius: 3px; } }
   /* One category picked: its recipes wrap into a normal grid, so all of them are in view. */
   .one-cat .grid { grid-auto-flow: row; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); grid-auto-columns: auto; overflow: visible; scroll-snap-type: none; margin: 0; padding: 0; }
   @media (min-width: 640px) { .grid { --cols: 3; } }
