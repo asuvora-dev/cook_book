@@ -6,8 +6,8 @@ steps:
   - title: Prepare the mould
     text: Heat the oven to 180 °C. Melt {butter} butter. Brush a little of it into every groove of the mould. Dust with oat flour, tap out the extra and set the mould on a baking tray.
   - title: Wet base
-    text: Mash the bananas with a fork almost to a purée. Add the eggs, {yogurt} yogurt, the rest of the butter, {salt} salt, {cinnamon} cinnamon and {bp} baking powder. Mix until even.
-    uses: [banana, eggs, yogurt, salt, cinnamon, bp]
+    text: Mash the bananas with a fork almost to a purée. Add the eggs, {yogurt} yogurt, the rest of the butter (about {butter:35}), {salt} salt, {cinnamon} cinnamon and {bp} baking powder. Mix until even.
+    uses: [banana, eggs, yogurt, butter, salt, cinnamon, bp]
   - title: Add the flour
     text: Stir in {flour} oat flour just until no dry lumps are left. The batter should be thick and drop off the spoon in a lump. If it’s too stiff to mix, add {kefir} kefir a spoon at a time.
     uses: [flour, kefir]

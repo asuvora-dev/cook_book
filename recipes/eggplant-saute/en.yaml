@@ -12,8 +12,8 @@ steps:
     text: Heat {oil:3} olive oil in a wide pan over medium-high heat. Add the eggplant in one layer, in batches if needed. Don’t stir for 2–3 min, then toss until golden and soft. Move to a plate.
   - title: Cook onion, pepper, zucchini
     timer: 8m
-    text: Add the rest of the oil, then the onion and pepper. Cook until soft with brown edges, about 5 min. Add the zucchini and cook 3–4 min more.
-    uses: [onion, pepper, zucchini]
+    text: Add the remaining {oil:1} olive oil, then the onion and pepper. Cook until soft with brown edges, about 5 min. Add the zucchini and cook 3–4 min more.
+    uses: [oil, onion, pepper, zucchini]
   - title: Garlic and tomato
     timer: 4m
     text: Push the vegetables aside and fry the garlic for 30 s. Add the tomatoes, {salt:0.5} salt, {bpepper} black pepper and {oregano} oregano. Cook until the tomatoes turn into a light sauce.
