@@ -169,7 +169,9 @@ function renderTimers() {
 // and after a screen lock it parks the context in "interrupted". So every tap re-checks it,
 // and anything other than "running" is resumed.
 let audio: AudioContext | null = null;
+const hasTimers = data.steps.some((st) => st.timer > 0);
 function unlockAudio() {
+  if (!hasTimers) return; // a recipe that can never ring shouldn't take over the user's audio
   try {
     const AC = window.AudioContext || (window as any).webkitAudioContext;
     if (!audio && AC) audio = new AC();
