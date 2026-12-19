@@ -3,6 +3,8 @@
 One folder per recipe. The folder name is the URL: `recipes/pumpkin-soup/` → `/en/pumpkin-soup/` and `/ua/pumpkin-soup/`.
 Use lower-case English words joined by `-`.
 
+The step-by-step routine for adding a new recipe (intake, writing, photo, PR, merge) is in [ADDING.md](ADDING.md).
+
 Every recipe needs three files. The build stops with a clear message if one is missing,
 a language is missing, or the two languages have a different number of steps.
 
