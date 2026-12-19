@@ -189,9 +189,23 @@ function ring() {
   lastRing = now();
   try { navigator.vibrate?.([200, 120, 200]); } catch { /* no vibration */ }
   if (!audio) return;
-  // Parked (locked screen, other app): resume needs a tap, so don't queue beeps that would
-  // all play at once later. The next ring after the tap-unlock plays normally.
-  if (audio.state !== 'running') { audio.resume().catch(() => {}); return; }
+  // Parked (locked screen, other app): don't queue beeps at a frozen clock, they would all
+  // play at once later. Ask to resume once, and beep as soon as it runs if a timer still rings.
+  if (audio.state !== 'running') {
+    if (!resuming) {
+      resuming = true;
+      audio.resume().then(() => {
+        resuming = false;
+        if (audio!.state === 'running' && Object.values(cs.timers).some((x) => x.st === 'done')) beep();
+      }, () => { resuming = false; });
+    }
+    return;
+  }
+  beep();
+}
+let resuming = false;
+function beep() {
+  if (!audio) return;
   const t0 = audio.currentTime;
   [0, 0.35, 0.7].forEach((d) => {
     const o = audio!.createOscillator(), g = audio!.createGain();
