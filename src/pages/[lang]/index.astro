@@ -301,9 +301,22 @@ const strings = {
   .sec { display: flex; flex-direction: column; gap: 10px; margin-top: 6px; }
   .sec h2 { margin: 0 2px; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; font-size: 24px; line-height: 1.2; font-weight: 600; color: var(--green); }
   .sec-n { font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--muted); }
-  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  @media (min-width: 640px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  @media (min-width: 960px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; } .home { padding-left: 32px; padding-right: 32px; } .top, .cats { margin-left: -32px; margin-right: -32px; padding-left: 32px; padding-right: 32px; } }
+  /* Each category is one sideways-scrolling row (Anna, 2026-12-19): 2 cards on a phone with
+     the edge of the next one showing, more on wider screens. Native swipe, snaps to cards. */
+  .grid {
+    --gap: 12px; --cols: 2;
+    display: grid; grid-auto-flow: column; align-items: start; gap: var(--gap);
+    grid-auto-columns: calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols) - 12px);
+    margin: 0 -16px; padding: 2px 16px 6px; scroll-padding: 0 16px;
+    overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .grid::-webkit-scrollbar { display: none; }
+  .grid > .card { scroll-snap-align: start; }
+  /* Mouse and trackpad users get a thin scrollbar so they can see and drag the row. */
+  @media (hover: hover) and (pointer: fine) { .grid { scrollbar-width: thin; padding-bottom: 10px; } .grid::-webkit-scrollbar { display: block; height: 6px; } .grid::-webkit-scrollbar-thumb { background: rgba(31,58,46,.25); border-radius: 3px; } }
+  @media (min-width: 640px) { .grid { --cols: 3; } }
+  @media (min-width: 960px) { .grid { --cols: 4; --gap: 16px; margin: 0 -32px; padding-left: 32px; padding-right: 32px; scroll-padding: 0 32px; } .home { padding-left: 32px; padding-right: 32px; } .top, .cats { margin-left: -32px; margin-right: -32px; padding-left: 32px; padding-right: 32px; } }
   .card { display: flex; flex-direction: column; text-decoration: none; color: inherit; background: var(--light); border-radius: 22px; overflow: hidden; transition: transform .15s; }
   .card:active { transform: scale(.98); }
   .card-ph { position: relative; aspect-ratio: 4 / 3; min-height: 120px; background: #E3E8E4; }
