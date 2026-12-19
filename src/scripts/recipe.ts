@@ -165,13 +165,22 @@ function renderTimers() {
   } else if (!alert.hidden) { alert.hidden = true; $('#alert-scrim').hidden = true; }
 }
 
-// Sound: iOS only plays audio after a tap, so the context is unlocked when a timer starts.
+// Sound: iOS only allows audio from inside a finished tap (touchend/click, not touchstart),
+// and after a screen lock it parks the context in "interrupted". So every tap re-checks it,
+// and anything other than "running" is resumed.
 let audio: AudioContext | null = null;
+const hasTimers = data.steps.some((st) => st.timer > 0);
 function unlockAudio() {
+  if (!hasTimers) return; // a recipe that can never ring shouldn't take over the user's audio
   try {
     const AC = window.AudioContext || (window as any).webkitAudioContext;
     if (!audio && AC) audio = new AC();
-    if (audio && audio.state === 'suspended') audio.resume();
+    if (!audio || audio.state === 'running') return;
+    audio.resume().catch(() => {});
+    // A silent one-sample sound inside the tap is what really unlocks iOS.
+    const src = audio.createBufferSource();
+    src.buffer = audio.createBuffer(1, 1, 22050);
+    src.connect(audio.destination); src.start(0);
   } catch { /* no audio */ }
 }
 let lastRing = 0;
@@ -180,7 +189,23 @@ function ring() {
   lastRing = now();
   try { navigator.vibrate?.([200, 120, 200]); } catch { /* no vibration */ }
   if (!audio) return;
-  if (audio.state === 'suspended') audio.resume().catch(() => {});
+  // Parked (locked screen, other app): don't queue beeps at a frozen clock, they would all
+  // play at once later. Ask to resume once, and beep as soon as it runs if a timer still rings.
+  if (audio.state !== 'running') {
+    if (!resuming) {
+      resuming = true;
+      audio.resume().then(() => {
+        resuming = false;
+        if (audio!.state === 'running' && Object.values(cs.timers).some((x) => x.st === 'done')) { lastRing = now(); beep(); }
+      }, () => { resuming = false; });
+    }
+    return;
+  }
+  beep();
+}
+let resuming = false;
+function beep() {
+  if (!audio) return;
   const t0 = audio.currentTime;
   [0, 0.35, 0.7].forEach((d) => {
     const o = audio!.createOscillator(), g = audio!.createGain();
@@ -255,6 +280,8 @@ function finish() {
 let lock: any = null;
 async function wake() {
   const fail = (v: boolean) => { $('#wake-fail').hidden = !v; };
+  // A hidden tab can't hold the screen on; ask again when it is visible (visibilitychange), don't warn.
+  if (document.visibilityState !== 'visible') return;
   if (!('wakeLock' in navigator)) return fail(true);
   try {
     lock = await (navigator as any).wakeLock.request('screen');
@@ -302,5 +329,8 @@ const sync = () => (location.hash === '#cook' ? openCook() : hideCook());
 addEventListener('hashchange', sync);
 sync();
 ensureLoop();
-// After a reload the browser only allows sound after a new tap, so unlock it on the first one.
-if (Object.keys(cs.timers).length) document.addEventListener('pointerdown', unlockAudio, { once: true, capture: true });
+// After a reload or a screen lock, sound only comes back after a new tap, so every tap tries to unlock it.
+// Only while a timer is running or ringing (starting a timer unlocks directly): creating audio on any tap would pause the user's music on iPhone.
+const unlockIfCooking = () => { if (Object.values(cs.timers).some((x) => x.st === 'running' || x.st === 'done')) unlockAudio(); };
+document.addEventListener('touchend', unlockIfCooking, { capture: true, passive: true });
+document.addEventListener('click', unlockIfCooking, true);
