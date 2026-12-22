@@ -1,0 +1,46 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshot (IMG_5419).
+category: fish-seafood
+meal: [lunch, dinner, snack]
+servings: 4          # not in the source; chosen
+active_time: 10
+total_time: 30
+added: 2026-12-22
+photo: photo.jpg
+
+ingredients:
+  - id: lavash
+    amount: 1
+    unit: pcs
+    en: thin lavash
+    ua: тонкий лаваш
+  - id: eggs
+    amount: 4
+    unit: pcs
+    en: eggs
+    ua: яйця
+  - id: tuna
+    amount: 1
+    unit: can
+    en: canned tuna (about 150 g), drained
+    ua: консервований тунець (близько 150 г), без рідини
+  - id: tomato
+    amount: 1
+    unit: pcs
+    en: tomato
+    ua: помідор
+  - id: spinach
+    amount: 30
+    unit: g
+    en: fresh spinach (a handful)
+    ua: свіжий шпинат (жменя)
+  - id: corn
+    amount: 60
+    unit: g
+    en: sweet corn, canned or frozen
+    ua: кукурудза, консервована або заморожена
+  - id: parmesan
+    amount: 30
+    unit: g
+    en: Parmesan, grated
+    ua: пармезан, тертий

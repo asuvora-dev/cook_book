@@ -1,0 +1,36 @@
+title: Tuna, Egg & Lavash Bake
+summary: Torn lavash, eggs, tuna, tomato, spinach, corn and Parmesan, mixed and baked in one dish. High in protein, ready in 30 minutes.
+equipment: [Round baking dish (about 24 cm), Baking paper, Grater]
+
+steps:
+  - title: Heat the oven
+    text: Heat the oven to 200 °C. Line the baking dish with baking paper.
+  - title: Prepare the filling
+    text: Open the tuna and drain it. Chop the {tomato} tomato and the spinach ({spinach}). Grate the Parmesan ({parmesan}). Tear the {lavash} lavash into pieces.
+    uses: [tuna, tomato, spinach, parmesan, lavash]
+  - title: Mix everything
+    text: In a large bowl, beat {eggs} eggs. Add the lavash, tuna, tomato, spinach, {corn} corn and Parmesan. Stir well and pour into the dish.
+    uses: [eggs, lavash, tuna, tomato, spinach, corn, parmesan]
+  - title: Bake
+    timer: 15m
+    text: Bake for 15 min at 200 °C, until the top is golden and the eggs are set.
+  - title: Rest and cut
+    timer: 5m
+    text: Let it rest for 5 min, then cut into pieces like a pizza.
+
+notes:
+  why:
+    - Lavash soaks up the egg and holds the bake together, so it cuts like a pizza.
+    - Tuna and eggs make it filling and high in protein.
+  tips:
+    - Drain the tuna well, and dry the tomato a little. Extra liquid makes the bake wet in the middle.
+    - The bake is done when a knife in the centre comes out clean.
+  substitutions:
+    - Use canned tuna in water for a lighter bake, or in oil for a richer one.
+    - No fresh spinach? Use a small handful of frozen, thawed and squeezed dry.
+  serving:
+    - Serve warm or cold, with a green salad or a spoon of yogurt.
+  storage:
+    - Keeps 2 days in the fridge, covered. Reheat in a pan or the oven.
+  nutrition:
+    - The original recipe says about 200 kcal and 22 g protein per piece. The piece size is not given.
