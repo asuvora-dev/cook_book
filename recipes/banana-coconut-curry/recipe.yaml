@@ -1,0 +1,75 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshots (IMG_9171, IMG_9172, IMG_9173).
+category: meat-poultry
+meal: [lunch, dinner]
+servings: 3          # not in the source; chosen for 450 g of meat
+active_time: 25
+total_time: 45       # bananas roast while the meat marinates
+added: 2026-12-22
+photo: photo.jpg
+
+ingredients:
+  - id: turkey
+    amount: 450
+    unit: g
+    en: turkey or chicken breast, cut into strips
+    ua: філе індички або курки, нарізане стрипсами
+  - id: soy
+    amount: 3
+    unit: tbsp
+    en: soy sauce
+    ua: соєвий соус
+  - id: oil
+    amount: 1
+    unit: tbsp
+    en: neutral oil
+    ua: олія
+  - id: paprika
+    amount: 0.5
+    unit: tsp
+    en: smoked paprika
+    ua: копчена паприка
+  - id: pepper
+    en: black pepper
+    ua: чорний перець
+  - id: banana
+    amount: 2
+    unit: pcs
+    en: ripe bananas
+    ua: стиглі банани
+  - id: butter
+    amount: 15
+    unit: g
+    en: butter, for the bananas
+    ua: вершкове масло, для бананів
+  - id: coconut
+    amount: 250
+    unit: ml
+    en: coconut milk
+    ua: кокосове молоко
+  - id: curry
+    amount: 1.25
+    unit: tsp
+    en: curry powder
+    ua: порошок каррі
+  - id: garlic
+    amount: 3
+    unit: clove
+    en: garlic
+    ua: часник
+  - id: ginger
+    amount: 15
+    unit: g
+    en: fresh ginger
+    ua: свіжий імбир
+  - id: lime
+    amount: 2
+    unit: tbsp
+    en: lime juice (plus lime wedges to serve)
+    ua: сік лайма (плюс часточки лайма для подачі)
+  - id: cilantro
+    en: fresh cilantro, to serve
+    ua: свіжа кінза, для подачі
+  - id: peanuts
+    en: roasted peanuts, to serve
+    ua: підсмажений арахіс, для подачі
