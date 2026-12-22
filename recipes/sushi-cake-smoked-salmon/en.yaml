@@ -15,13 +15,14 @@ steps:
   - title: Line the dish and add the salmon
     text: Line the dish with cling film and leave extra hanging over the edges. Cover the bottom with {salmon} smoked salmon in one layer. This will be the top of the cake.
   - title: First rice layer
-    text: Spread half of the rice over the salmon and press it down firmly with wet hands. Lay one sheet of nori on top. Spread {cheese} cream cheese over the nori.
-    uses: [cheese]
+    text: Spread half of the rice over the salmon and press it down firmly with wet hands. Lay {nori:1} sheet of nori on top. Spread {cheese} cream cheese over the nori.
+    uses: [nori, cheese]
   - title: Cucumber and avocado
     text: Lay the cucumber on the cream cheese, then the avocado. Keep each layer even, so the slices come out neat.
     uses: [cucumber, avocado]
   - title: Close the cake
-    text: Add a second sheet of nori, then the rest of the rice, pressed down firmly. Finish with the last sheet of nori.
+    text: Add one of the last {nori:2} sheets of nori, then the rest of the rice, pressed down firmly. Finish with the other sheet.
+    uses: [nori]
   - title: Flip it out
     text: Put the tray or board over the dish. Hold both and turn them over in one move. Lift off the dish and peel away the cling film.
   - title: Cut
@@ -39,7 +40,7 @@ notes:
     - Use a cucumber with few seeds, or scoop the seeds out. They make the layer watery.
   substitutions:
     - Season the cooked rice with a little rice vinegar, if you like the classic sushi taste.
-    - Use a full cucumber instead of half for a thicker layer.
+    - Use twice as much cucumber for a thicker layer.
   serving:
     - Serve with soy sauce, and pickled ginger or wasabi if you like.
   storage:
