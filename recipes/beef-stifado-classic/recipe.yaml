@@ -18,7 +18,7 @@ ingredients:
     amount: 8
     unit: pcs
     en: medium brown onions, cut into quarters
-    ua: середні цибулини, нарізані четвертинками
+    ua: цибуля середня, нарізана четвертинками
   - id: oil
     amount: 250
     unit: ml
@@ -48,7 +48,7 @@ ingredients:
     amount: 2
     unit: pcs
     en: cinnamon sticks
-    ua: палички кориці
+    ua: кориця, палички
   - id: oregano
     amount: 2
     unit: tbsp
