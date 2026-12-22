@@ -6,10 +6,10 @@ steps:
   - title: Heat the oven
     text: Heat the oven to 200 °C. Line the baking dish with baking paper.
   - title: Prepare the filling
-    text: Open the tuna and drain it. Chop the {tomato} tomato and the spinach ({spinach}). Grate the Parmesan ({parmesan}). Tear the {lavash} lavash into pieces.
+    text: Open the tuna and drain it. Chop the tomato ({tomato}) and the spinach ({spinach}). Grate the Parmesan ({parmesan}). Tear the lavash ({lavash}) into pieces.
     uses: [tuna, tomato, spinach, parmesan, lavash]
   - title: Mix everything
-    text: In a large bowl, beat {eggs} eggs. Add the lavash, tuna, tomato, spinach, {corn} corn and Parmesan. Stir well and pour into the dish.
+    text: In a large bowl, beat the eggs ({eggs}). Add the lavash, tuna, tomato, spinach, {corn} corn and Parmesan. Stir well and pour into the dish.
     uses: [eggs, lavash, tuna, tomato, spinach, corn, parmesan]
   - title: Bake
     timer: 15m
@@ -33,4 +33,4 @@ notes:
   storage:
     - Keeps 2 days in the fridge, covered. Reheat in a pan or the oven.
   nutrition:
-    - The original recipe says about 200 kcal and 22 g protein per piece. The piece size is not given.
+    - About 200 kcal and 22 g protein per piece. An estimate; it depends on the piece size.
