@@ -5,23 +5,23 @@ equipment: [Heavy ovenproof pot with a lid, Small saucepan, Slotted spoon, Servi
 steps:
   - title: Brown the beef
     timer: 15m
-    text: Pat {beef} beef dry and cut it into 4 cm cubes. Heat {oil:175} olive oil in a heavy pot on medium-high. Brown the beef on all sides in 2–3 batches, leaving space between pieces. Take it out of the pot.
+    text: Pat {beef} beef dry and cut it into 4 cm cubes. Heat {oil:170} olive oil in a heavy pot on medium-high. Brown the beef on all sides in 2–3 batches, leaving space between pieces. Take it out of the pot.
     uses: [oil, beef]
   - title: Cook the onions and garlic
     timer: 5m
-    text: Add {onions} onions to the pot and cook for 3 min. Add {garlic} garlic, the last {oil:75} olive oil and {paste} tomato paste. Cook for 2 min more.
+    text: Add {onions} onions to the pot and cook for 3 min. Add {garlic} garlic, the last {oil:80} olive oil and {paste} tomato paste. Cook for 2 min more.
     uses: [onions, garlic, oil, paste]
   - title: Add the wine and spices
     timer: 10m
-    text: Heat the oven to 160 °C. Pour in {wine} red wine and let it bubble until reduced by half. Return the beef with its juices. Add {tomatoes} crushed tomatoes, {cinnamon} cinnamon sticks, {oregano} oregano, the bay leaf and {cloves} whole cloves. Grate in the zest of {orange} orange, then squeeze in its juice. Add hot water until the meat is just covered, and salt to taste. Bring to a boil.
-    uses: [wine, beef, tomatoes, cinnamon, oregano, bay, orange, cloves, water, salt]
+    text: Heat the oven to 160 °C. Pour in {wine} red wine and let it bubble until reduced by half. Return the beef with its juices. Add {tomatoes} crushed tomatoes, {cinnamon} cinnamon sticks, {oregano} oregano, the bay leaf and {cloves} whole cloves. Grate in the zest of {orange} orange, then squeeze in its juice. Add hot water until the meat is just covered. Bring to a boil.
+    uses: [wine, beef, tomatoes, cinnamon, oregano, bay, orange, cloves, water]
   - title: Braise in the oven
     timer: 3h
     text: Cover with the lid and braise in the oven at 160 °C for 3 hours. Check the meat. It should fall apart easily with a fork. Still firm? Give it up to 1 hour more.
   - title: Take out the meat
     timer: 5m
     text: Remove the cinnamon sticks, cloves and bay leaf. With a slotted spoon, move the beef and onions to a serving dish. Keep them warm.
-    uses: [cinnamon, cloves, bay]
+    uses: [beef, onions, cinnamon, cloves, bay]
   - title: Finish the sauce
     timer: 10m
     text: Pour the juices from the pot into a saucepan. Simmer until reduced and thick. Take off the heat and stir in {butter} diced butter. Taste and add salt if needed. Pour over the beef.

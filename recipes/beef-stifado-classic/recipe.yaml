@@ -41,8 +41,8 @@ ingredients:
   - id: tomatoes
     amount: 250
     unit: g
-    en: crushed tomatoes (1 tin)
-    ua: подрібнені томати (1 банка)
+    en: crushed tomatoes
+    ua: подрібнені томати
   - id: cinnamon
     amount: 2
     unit: pcs
@@ -70,8 +70,10 @@ ingredients:
     en: whole cloves (spice)
     ua: гвоздика (спеція), цілі бутони
   - id: water
-    en: hot water, just enough to cover
-    ua: гаряча вода, лише щоб покрити
+    amount: 500
+    unit: ml
+    en: hot water (about, just enough to cover the meat)
+    ua: гаряча вода (приблизно, щоб лише покрити м’ясо)
   - id: butter
     amount: 50
     unit: g
