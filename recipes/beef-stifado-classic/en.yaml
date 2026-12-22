@@ -1,6 +1,6 @@
 title: Beef Stifado (classic)
 summary: Greek beef and onion stew in red wine, with cinnamon, cloves and orange. Braised in the oven until the sauce is rich and glossy.
-equipment: [Heavy ovenproof pot with a lid, Small saucepan, Slotted spoon, Serving dish]
+equipment: [Heavy ovenproof pot with a lid, Slotted spoon, Serving dish]
 
 steps:
   - title: Brown the beef
@@ -23,8 +23,8 @@ steps:
     text: Remove the cinnamon sticks, cloves and bay leaf. With a slotted spoon, move the beef and onions to a serving dish. Keep them warm.
     uses: [beef, onions, cinnamon, cloves, bay]
   - title: Finish the sauce
-    timer: 10m
-    text: Pour the juices from the pot into a saucepan. Simmer until reduced and thick. Take off the heat and stir in {butter} diced butter. Taste and add salt if needed. Pour over the beef.
+    timer: 20m
+    text: Skim any extra oil from the top. Simmer the juices in the same pot, uncovered, on medium until reduced and thick. Take off the heat and stir in {butter} diced butter. Taste and season with salt. Pour over the beef.
     uses: [butter, salt]
 
 notes:
