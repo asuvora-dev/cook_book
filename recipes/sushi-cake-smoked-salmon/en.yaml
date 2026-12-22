@@ -1,0 +1,47 @@
+title: Sushi Cake with Smoked Salmon
+summary: Layers of sushi rice, smoked salmon, avocado and cucumber, pressed in a dish and cut like a cake. No rolling needed.
+equipment: [Baking dish or loaf tin (about 20 cm), Cling film, Serving tray or cutting board, Sharp knife]
+
+steps:
+  - title: Cook the rice
+    timer: 12m
+    text: Rinse {rice} sushi rice in cold water until it runs almost clear. Cook it with {water} water, covered, on low heat. Or follow the package. Take it off the heat when the water is gone.
+  - title: Cool the rice
+    timer: 30m
+    text: Keep the pot covered for 10 min, then spread the rice on a wide plate. Let it cool completely. Warm rice melts the salmon and the cream cheese.
+  - title: Prepare the toppings
+    text: Slice the cucumber very thin and the avocado into thin slices. Mix {mayo} mayonnaise with {sriracha} sriracha. Slice the spring onions.
+    uses: [cucumber, avocado, mayo, sriracha, spring]
+  - title: Line the dish and add the salmon
+    text: Line the dish with cling film and leave extra hanging over the edges. Cover the bottom with {salmon} smoked salmon in one layer. This will be the top of the cake.
+  - title: First rice layer
+    text: Spread half of the rice over the salmon and press it down firmly with wet hands. Lay one sheet of nori on top. Spread {cheese} cream cheese over the nori.
+    uses: [rice, nori, cheese]
+  - title: Cucumber and avocado
+    text: Lay the cucumber on the cream cheese, then the avocado. Keep each layer even, so the slices come out neat.
+    uses: [cucumber, avocado]
+  - title: Close the cake
+    text: Add a second sheet of nori, then the rest of the rice, pressed down firmly. Finish with the last sheet of nori.
+    uses: [nori, rice]
+  - title: Flip it out
+    text: Put the tray or board over the dish. Hold both and turn them over in one move. Lift off the dish and peel away the cling film.
+  - title: Cut
+    text: Cut the cake into equal pieces with a sharp knife. Wet the knife a little and wipe it between cuts, so the slices stay clean.
+  - title: Decorate and serve
+    text: Drizzle the sriracha mayo over the top. Sprinkle with the spring onions, {fried} crispy fried onions, {white} white sesame and {black} black sesame. Serve with soy sauce.
+    uses: [mayo, sriracha, spring, fried, white, black]
+
+notes:
+  why:
+    - Cold rice is the key. Warm rice melts the cream cheese and the layers slide.
+    - Wet hands stop the rice from sticking. Pressing it down firmly makes the cake hold together when you flip it.
+  tips:
+    - For cleaner slices, chill the finished cake in the fridge for 30 min before cutting.
+    - Use a cucumber with few seeds, or scoop the seeds out. They make the layer watery.
+  substitutions:
+    - Season the cooked rice with a little rice vinegar, if you like the classic sushi taste.
+    - Use a full cucumber instead of half for a thicker layer.
+  serving:
+    - Serve with soy sauce, and pickled ginger or wasabi if you like.
+  storage:
+    - Best the same day. Keeps 1 day in the fridge, covered. Rice goes hard in the cold, so let it sit at room temperature for 15 min before eating.

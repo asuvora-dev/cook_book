@@ -1,0 +1,79 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: fish-seafood
+meal: [lunch, dinner, snack]
+servings: 4
+active_time: 30
+total_time: 80
+added: 2026-12-22
+photo: photo.jpg
+
+ingredients:
+  - id: rice
+    amount: 250
+    unit: g
+    en: sushi rice
+    ua: рис для суші
+  - id: water
+    amount: 300
+    unit: ml
+    en: water, for cooking the rice (check the package)
+    ua: вода для варіння рису (звірте з упаковкою)
+  - id: salmon
+    amount: 200
+    unit: g
+    en: smoked salmon, sliced
+    ua: слабосолений або копчений лосось, скибочками
+  - id: cucumber
+    amount: 0.5
+    unit: pcs
+    en: cucumber
+    ua: огірок
+  - id: avocado
+    amount: 1
+    unit: pcs
+    en: ripe avocado
+    ua: стиглий авокадо
+  - id: nori
+    amount: 3
+    unit: pcs
+    scale: false
+    en: nori sheets
+    ua: листи норі
+  - id: cheese
+    amount: 3
+    unit: tbsp
+    en: plain cream cheese
+    ua: вершковий сир без добавок
+  - id: mayo
+    amount: 2
+    unit: tbsp
+    en: mayonnaise, for the sriracha mayo
+    ua: майонез, для соусу срірача-майо
+  - id: sriracha
+    amount: 2
+    unit: tsp
+    en: sriracha, for the sriracha mayo
+    ua: срірача, для соусу срірача-майо
+  - id: spring
+    amount: 2
+    unit: pcs
+    en: spring onions
+    ua: зелена цибуля
+  - id: fried
+    amount: 2
+    unit: tbsp
+    en: crispy fried onions
+    ua: смажена хрустка цибуля
+  - id: white
+    amount: 1
+    unit: tsp
+    en: white sesame seeds
+    ua: білий кунжут
+  - id: black
+    amount: 1
+    unit: tsp
+    en: black sesame seeds
+    ua: чорний кунжут
+  - id: soy
+    en: soy sauce, to serve
+    ua: соєвий соус, до подачі
