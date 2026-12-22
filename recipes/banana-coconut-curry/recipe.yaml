@@ -51,7 +51,7 @@ ingredients:
     amount: 1.25
     unit: tsp
     en: curry powder
-    ua: порошок каррі
+    ua: порошок карі
   - id: garlic
     amount: 3
     unit: clove

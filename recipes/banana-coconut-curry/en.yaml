@@ -12,7 +12,7 @@ steps:
     uses: [turkey, soy, oil, paprika, pepper]
   - title: Sear the strips
     timer: 5m
-    text: Heat a frying pan on high. Fry the strips until golden on all sides. Do not overcrowd the pan; work in 2 batches if needed.
+    text: Heat a frying pan on high. Fry the strips until golden on all sides. Work in 2 batches if the pan is crowded, then move the strips to a plate.
   - title: Blend the sauce
     text: Put the roasted bananas in a blender with {coconut} coconut milk, {curry} curry powder, {garlic} garlic, {ginger} peeled ginger, {lime} lime juice and the last {soy:1} soy sauce. Blend until smooth.
     uses: [banana, coconut, curry, garlic, ginger, lime, soy]
@@ -30,7 +30,7 @@ notes:
   why:
     - Roasting caramelises the bananas, so the sauce tastes sweet and rich, not like raw banana.
     - A short marinade seasons the meat. Soy sauce adds salt and savoury depth.
-    - Searing before the sauce gives the strips a golden crust and keeps them juicy.
+    - Searing before the sauce gives the strips a golden crust and a deeper flavour.
     - Lime juice balances the sweetness of the banana and coconut.
   tips:
     - Use bananas that are ripe, with a few brown spots. Green ones taste starchy.
