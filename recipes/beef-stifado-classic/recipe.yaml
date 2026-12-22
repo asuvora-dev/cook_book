@@ -1,0 +1,82 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshots (IMG_9237, IMG_9238). Classic version, with cinnamon.
+category: meat-poultry
+meal: [lunch, dinner]
+servings: 6          # not in the source; chosen for 1.5 kg of beef
+active_time: 45
+total_time: 240      # oven 3 h; firm meat may need up to 1 h more
+added: 2026-12-22
+
+ingredients:
+  - id: beef
+    amount: 1.5
+    unit: kg
+    en: chuck steak, cut into 4 cm cubes
+    ua: яловичина (лопатка або шия), нарізана кубиками по 4 см
+  - id: onions
+    amount: 8
+    unit: pcs
+    en: medium brown onions, cut into quarters
+    ua: середні цибулини, нарізані четвертинками
+  - id: oil
+    amount: 250
+    unit: ml
+    en: extra virgin olive oil
+    ua: оливкова олія першого віджиму
+  - id: garlic
+    amount: 5
+    unit: clove
+    en: garlic, sliced
+    ua: часник, порізаний
+  - id: paste
+    amount: 1
+    unit: tbsp
+    en: tomato paste
+    ua: томатна паста
+  - id: wine
+    amount: 400
+    unit: ml
+    en: dry red wine
+    ua: сухе червоне вино
+  - id: tomatoes
+    amount: 250
+    unit: g
+    en: crushed tomatoes (1 tin)
+    ua: подрібнені томати (1 банка)
+  - id: cinnamon
+    amount: 2
+    unit: pcs
+    en: cinnamon sticks
+    ua: палички кориці
+  - id: oregano
+    amount: 2
+    unit: tbsp
+    en: dried oregano
+    ua: сушений орегано
+  - id: bay
+    amount: 1
+    unit: pcs
+    scale: false
+    en: bay leaf
+    ua: лавровий листок
+  - id: orange
+    amount: 1
+    unit: pcs
+    en: orange (zest and juice)
+    ua: апельсин (цедра й сік)
+  - id: cloves
+    amount: 4
+    unit: pcs
+    en: whole cloves (spice)
+    ua: гвоздика (спеція), цілі бутони
+  - id: water
+    en: hot water, just enough to cover
+    ua: гаряча вода, лише щоб покрити
+  - id: butter
+    amount: 50
+    unit: g
+    en: butter, diced
+    ua: вершкове масло, кубиками
+  - id: salt
+    en: salt
+    ua: сіль

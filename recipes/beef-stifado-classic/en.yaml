@@ -1,0 +1,50 @@
+title: Beef Stifado (classic)
+summary: Greek beef and onion stew in red wine, with cinnamon, cloves and orange. Braised in the oven until the sauce is rich and glossy.
+equipment: [Heavy ovenproof pot with a lid, Small saucepan, Slotted spoon, Serving dish]
+
+steps:
+  - title: Brown the beef
+    timer: 15m
+    text: Pat {beef} beef dry and cut it into 4 cm cubes. Heat {oil:175} olive oil in a heavy pot on medium-high. Brown the beef on all sides in 2–3 batches, leaving space between pieces. Take it out of the pot.
+    uses: [oil, beef]
+  - title: Cook the onions and garlic
+    timer: 5m
+    text: Add {onions} onions to the pot and cook for 3 min. Add {garlic} garlic, the last {oil:75} olive oil and {paste} tomato paste. Cook for 2 min more.
+    uses: [onions, garlic, oil, paste]
+  - title: Add the wine and spices
+    timer: 10m
+    text: Heat the oven to 160 °C. Pour in {wine} red wine and let it bubble until reduced by half. Return the beef with its juices. Add {tomatoes} crushed tomatoes, {cinnamon} cinnamon sticks, {oregano} oregano, the bay leaf and {cloves} whole cloves. Grate in the zest of {orange} orange, then squeeze in its juice. Add hot water until the meat is just covered, and salt to taste. Bring to a boil.
+    uses: [wine, beef, tomatoes, cinnamon, oregano, bay, orange, cloves, water, salt]
+  - title: Braise in the oven
+    timer: 3h
+    text: Cover with the lid and braise in the oven at 160 °C for 3 hours. Check the meat. It should fall apart easily with a fork. Still firm? Give it up to 1 hour more.
+  - title: Take out the meat
+    timer: 5m
+    text: Remove the cinnamon sticks, cloves and bay leaf. With a slotted spoon, move the beef and onions to a serving dish. Keep them warm.
+    uses: [cinnamon, cloves, bay]
+  - title: Finish the sauce
+    timer: 10m
+    text: Pour the juices from the pot into a saucepan. Simmer until reduced and thick. Take off the heat and stir in {butter} diced butter. Taste and add salt if needed. Pour over the beef.
+    uses: [butter, salt]
+
+notes:
+  why:
+    - Dry meat browns better. Wet meat steams and stays grey.
+    - Browning in batches keeps the pot hot, so the beef gets a dark crust.
+    - Reducing the wine first cooks off the sharp alcohol taste.
+    - Oven heat is gentle and even, so the meat gets tender without a hard boil.
+    - Butter at the end makes the sauce glossy and smooth.
+    - Salt at the end, because the sauce gets saltier as it reduces.
+  tips:
+    - Use a pot you can put in the oven. Check that the lid fits tightly.
+    - Firm meat needs more time, not more heat.
+    - Cinnamon here is a warm background note. Take the sticks out at the end so it does not turn bitter.
+  substitutions:
+    - No chuck? Use beef shin or brisket, cut the same way.
+    - No wine? Use the same amount of beef broth and 1 tbsp red wine vinegar.
+    - No crushed tomatoes? Grate 300 g fresh tomatoes.
+    - Prefer less spice? Use 1 cinnamon stick, or try the no-cinnamon version.
+  serving:
+    - With potatoes, rice, orzo or crusty bread.
+  storage:
+    - Cool and refrigerate within 2 hours. Keeps 3 days in the fridge or 3 months in the freezer. Even better the next day.
