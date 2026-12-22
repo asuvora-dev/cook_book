@@ -37,8 +37,8 @@ ingredients:
     amount: 3
     unit: pcs
     scale: false
-    en: nori sheets
-    ua: листи норі
+    en: nori (sheets)
+    ua: норі (листи)
   - id: cheese
     amount: 3
     unit: tbsp
