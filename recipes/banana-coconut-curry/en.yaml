@@ -1,0 +1,46 @@
+title: Turkey or Chicken in Banana-Coconut Curry Sauce
+summary: Golden turkey or chicken strips in a creamy sauce of roasted banana, coconut milk, curry, ginger and lime. Serve over rice.
+equipment: [Baking tray with parchment, Large frying pan, Blender]
+
+steps:
+  - title: Roast the bananas
+    timer: 20m
+    text: Heat the oven to 200 °C. Peel {banana} bananas and cut them in half lengthways. Brush with {butter} melted butter and lay them on a tray with parchment. Roast for 15–20 min until caramelised.
+  - title: Marinate the meat
+    timer: 10m
+    text: While the bananas roast, mix the turkey strips with {soy:2} soy sauce, {oil} oil, {paprika} smoked paprika and black pepper. Leave for 10–15 min.
+    uses: [turkey, soy, oil, paprika, pepper]
+  - title: Sear the strips
+    timer: 5m
+    text: Heat a frying pan on high. Fry the strips until golden on all sides. Work in 2 batches if the pan is crowded, then move the strips to a plate.
+  - title: Blend the sauce
+    text: Put the roasted bananas in a blender with {coconut} coconut milk, {curry} curry powder, {garlic} garlic, {ginger} peeled ginger, {lime} lime juice and the last {soy:1} soy sauce. Blend until smooth.
+    uses: [banana, coconut, curry, garlic, ginger, lime, soy]
+  - title: Heat the sauce
+    timer: 2m
+    text: Pour the sauce into the pan and warm it for 2 min, stirring.
+  - title: Finish with the meat
+    timer: 6m
+    text: Add the strips and simmer for 4–7 min, until the meat is cooked through (74 °C in the middle). Stir now and then.
+  - title: Serve
+    text: Serve over rice with fresh cilantro, a lime wedge and roasted peanuts.
+    uses: [cilantro, peanuts]
+
+notes:
+  why:
+    - Roasting caramelises the bananas, so the sauce tastes sweet and rich, not like raw banana.
+    - A short marinade seasons the meat. Soy sauce adds salt and savoury depth.
+    - Searing before the sauce gives the strips a golden crust and a deeper flavour.
+    - Lime juice balances the sweetness of the banana and coconut.
+  tips:
+    - Use bananas that are ripe, with a few brown spots. Green ones taste starchy.
+    - Do not boil the sauce hard once the meat is in. Strips of breast turn dry quickly.
+    - No thermometer? Cut a thick strip. It should be white inside with no pink.
+  substitutions:
+    - No smoked paprika? Use sweet paprika.
+    - No fresh ginger? Use ½ tsp ground ginger.
+    - Cilantro not your taste? Use parsley or spring onion.
+  serving:
+    - With white rice, fresh cilantro, a wedge of lime and roasted peanuts.
+  storage:
+    - Cool and refrigerate within 2 hours. Keeps 2 days in the fridge. Reheat gently with a splash of water.
