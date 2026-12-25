@@ -1,0 +1,81 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: soups
+meal: [lunch, dinner]
+servings: 10         # estimate: the source says 4–5 litres, about 450 ml a bowl
+active_time: 45
+total_time: 185
+added: 2026-12-25
+photo: photo.jpg
+
+ingredients:
+  - id: beef
+    amount: 750
+    unit: g
+    en: bone-in beef
+    ua: яловичина на кістці
+  - id: water
+    amount: 4
+    unit: l
+    en: water
+    ua: вода
+  - id: potatoes
+    amount: 600
+    unit: g
+    en: potatoes
+    ua: картопля
+  - id: cabbage
+    amount: 380
+    unit: g
+    en: white cabbage
+    ua: капуста білокачанна
+  - id: beet
+    amount: 300
+    unit: g
+    en: beetroot
+    ua: буряк
+  - id: carrot
+    amount: 1
+    unit: pcs
+    en: carrot
+    ua: морква
+  - id: onion
+    amount: 1
+    unit: pcs
+    en: onion
+    ua: цибулина
+  - id: oil
+    amount: 2
+    unit: tbsp
+    scale: false
+    en: vegetable oil, for frying
+    ua: олія для смаження
+  - id: paste
+    amount: 2
+    unit: tbsp
+    en: tomato paste
+    ua: томатна паста
+  - id: vinegar
+    amount: 1
+    unit: tsp
+    en: vinegar 9%
+    ua: оцет 9%
+  - id: bay
+    amount: 2
+    unit: pcs
+    scale: false
+    en: bay leaves
+    ua: лавровий лист
+  - id: garlic
+    amount: 3.5
+    unit: clove
+    en: garlic
+    ua: часник
+  - id: salt
+    en: salt
+    ua: сіль
+  - id: pepper
+    en: black pepper
+    ua: чорний перець
+  - id: herbs
+    en: fresh herbs (e.g. dill)
+    ua: свіжа зелень (наприклад, кріп)
