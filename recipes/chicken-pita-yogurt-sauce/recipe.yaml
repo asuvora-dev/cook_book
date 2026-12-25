@@ -1,0 +1,63 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshots (IMG_9392, IMG_9393, IMG_9394).
+category: meat-poultry
+meal: [lunch, dinner]
+servings: 2          # source gives amounts per 1 pita; we chose 2 and doubled them
+active_time: 20
+total_time: 25
+added: 2026-12-25
+
+ingredients:
+  - id: pita
+    amount: 2
+    unit: pcs
+    en: pita, lavash or pizza base (whatever you find in the shop)
+    ua: піта, лаваш або основа для піци (що знайдете в магазині)
+  - id: mince
+    amount: 300
+    unit: g
+    en: chicken mince
+    ua: курячий фарш
+  - id: spices
+    en: spices you like
+    ua: улюблені спеції
+  - id: salt
+    en: salt and black pepper
+    ua: сіль і чорний перець
+  - id: oil
+    en: olive oil
+    ua: оливкова олія
+  - id: yogurt
+    amount: 250
+    unit: g
+    en: Greek yogurt
+    ua: грецький йогурт
+  - id: cucumber
+    amount: 1
+    unit: pcs
+    en: cucumber
+    ua: огірок
+  - id: dill
+    en: fresh dill
+    ua: свіжий кріп
+  - id: mustard
+    amount: 2
+    unit: tsp
+    en: Dijon mustard
+    ua: діжонська гірчиця
+  - id: lettuce
+    en: iceberg lettuce
+    ua: салат айсберг
+  - id: tomato
+    amount: 1
+    unit: pcs
+    en: tomato
+    ua: помідор
+  - id: onion
+    amount: 0.5
+    unit: pcs
+    en: red onion
+    ua: червона цибуля
+  - id: feta
+    en: feta
+    ua: фета
