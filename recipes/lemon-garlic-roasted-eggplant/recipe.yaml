@@ -49,3 +49,15 @@ ingredients:
   - id: bpepper
     en: black pepper
     ua: чорний перець
+  - id: parsley
+    en: fresh parsley, chopped (optional)
+    ua: свіжа петрушка, посічена (за бажанням)
+  - id: feta
+    en: feta, crumbled (optional)
+    ua: фета, кришена (за бажанням)
+  - id: pinenuts
+    en: toasted pine nuts (optional)
+    ua: підсмажені кедрові горішки (за бажанням)
+  - id: sauce
+    en: tahini or yogurt sauce (optional)
+    ua: соус із тахіні або йогурту (за бажанням)

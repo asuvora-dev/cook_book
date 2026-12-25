@@ -19,7 +19,8 @@ steps:
     timer: 15m
     text: Flip the pieces over. Roast 15 min more, up to 20 min if needed, until golden brown and soft inside.
   - title: Finish and serve
-    text: Take the tray out of the oven. Sprinkle with fresh parsley and crumbled feta, if you like. Drizzle with tahini or yogurt sauce.
+    text: Take the tray out of the oven. If you like, sprinkle with parsley, feta and pine nuts, and drizzle with tahini or yogurt sauce.
+    uses: [parsley, feta, pinenuts, sauce]
 
 notes:
   why:
@@ -31,6 +32,6 @@ notes:
   substitutions:
     - No cumin? Leave it out. The dish is just as good without it.
   serving:
-    - Optional toppings are chopped fresh parsley, crumbled feta, toasted pine nuts, and a drizzle of tahini or yogurt sauce.
+    - The toppings in the last step are all optional.
     - Serve as a side dish with grilled chicken or fish.
     - Add to wraps, bowls or salads, or pair with pita bread and hummus.
