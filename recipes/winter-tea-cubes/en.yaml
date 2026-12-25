@@ -1,0 +1,35 @@
+title: Winter Tea Cubes
+summary: A blend of citrus, ginger, turmeric and honey, frozen in ice cube trays. Drop one cube in a cup of hot water for a warming drink. Makes about 20 cubes.
+equipment: [Blender, Ice cube tray (about 20 cubes), Small sieve (optional)]
+
+steps:
+  - title: Prepare the citrus
+    text: Peel the orange ({orange}) and the lemons ({lemon}). Remove the white pith and the seeds, then cut the fruit into big pieces.
+    uses: [orange, lemon]
+  - title: Prepare the ginger
+    text: Peel {ginger} ginger and chop it roughly.
+  - title: Blend
+    text: Put the citrus, ginger, {turmeric} turmeric, {cinnamon} cinnamon, {pepper} black pepper and {honey} honey into a blender. Blend until smooth.
+    uses: [turmeric, cinnamon, pepper, honey]
+  - title: Fill the tray
+    text: Pour the mixture into an ice cube tray.
+  - title: Freeze
+    timer: 4h
+    text: Freeze until solid. Then move the cubes to a bag or box so they keep well.
+  - title: Make a cup
+    timer: 3m
+    text: Put 1 cube in a cup and pour in a cup of hot water, not boiling. Stir until the cube melts, then drink.
+
+notes:
+  why:
+    - Black pepper helps the body absorb the turmeric, so don’t skip it.
+    - Hot water that is not boiling keeps the honey and lemon tasting fresh.
+  tips:
+    - For a smoother drink, pass the blended mixture through a small sieve before you freeze it.
+    - If the blender struggles, add a splash of water.
+    - Drink 1 cup a day. A full tray lasts about 20 days.
+  substitutions:
+    - Leave the honey out of the mix and stir it into your cup instead. That way you can sweeten each cup the way you like.
+    - You can also drop a cube into a cup of tea.
+  storage:
+    - Keeps in the freezer for up to 3 months.

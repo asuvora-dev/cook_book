@@ -1,0 +1,50 @@
+title: Borscht
+summary: Classic Ukrainian beet soup with beef, cabbage and potatoes. A big pot, about 4.5 litres, that is even better after it rests.
+equipment: [Large pot (5 l), Frying pan, Grater]
+
+steps:
+  - title: Cook the broth
+    timer: 1h 45m
+    text: Put the bone-in beef ({beef}) in the pot with {water} cold water. Bring to the boil, then simmer gently for 1½–2 hours. Skim off any foam from time to time.
+    uses: [beef, water]
+  - title: Fry onion and carrot
+    timer: 5m
+    text: Chop the onion and grate the carrot. Fry them in {oil} oil for 5 min, stirring.
+    uses: [oil, onion, carrot]
+  - title: Add the beetroot
+    timer: 10m
+    text: Grate the beetroot ({beet}) and add it to the pan with {paste} tomato paste and {vinegar} vinegar. Stew for 10 min.
+    uses: [beet, paste, vinegar]
+  - title: Add the potatoes
+    timer: 15m
+    text: Lift out the beef, take the meat off the bone, cut it into pieces and return it to the pot. Cut the potatoes ({potatoes}) into cubes and add them to the broth, with the bay leaves. Cook for 15 min.
+    uses: [potatoes, bay]
+  - title: Add the cabbage
+    timer: 10m
+    text: Shred the cabbage ({cabbage}) and add it to the pot. Cook for 10 more min.
+    uses: [cabbage]
+  - title: Add the fried vegetables
+    timer: 5m
+    text: Add the fried vegetables from the pan. Season with salt and black pepper. Cook for 5 min.
+    uses: [salt, pepper]
+  - title: Add garlic and herbs
+    text: Crush the garlic ({garlic}) and chop the herbs. Stir both into the pot and turn off the heat.
+    uses: [garlic, herbs]
+  - title: Let it rest
+    timer: 35m
+    text: Cover the pot with a lid and leave the borscht to rest for 30–40 min.
+
+notes:
+  why:
+    - Vinegar keeps the beetroot a bright red colour.
+    - Cooking the beef on the bone for a long time gives the broth its depth.
+    - Resting under the lid lets the flavours come together.
+  tips:
+    - Start with cold water. The broth stays clearer.
+    - Add salt near the end and taste. Beef broth takes more salt than you expect.
+  substitutions:
+    - No bone-in beef? Use any beef for soup, or pork ribs.
+  serving:
+    - Serve hot with sour cream and fresh dill.
+  storage:
+    - Cool and refrigerate within 2 hours. Keeps 3 days in the fridge. It tastes even better the next day.
