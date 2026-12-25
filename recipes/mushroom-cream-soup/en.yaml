@@ -9,7 +9,7 @@ steps:
     uses: [butter, onion, garlic]
   - title: Cook the mushrooms
     timer: 8m
-    text: Slice {mushrooms} mushrooms. Add them to the pan with the leaves from the fresh thyme (sprigs: {thyme}). Cook for about 8 min, until the mushrooms let out their juice.
+    text: "Slice {mushrooms} mushrooms. Add them to the pan with the leaves from the fresh thyme (sprigs: {thyme}). Cook for about 8 min, until the mushrooms let out their juice."
     uses: [mushrooms, thyme]
   - title: Add the stock
     timer: 5m
