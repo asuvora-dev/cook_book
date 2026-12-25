@@ -20,6 +20,9 @@ steps:
   - title: Bake
     timer: 1h
     text: Bake at 180 °C for 60 min, until golden and set in the middle.
+  - title: Cool in the tin
+    timer: 15m
+    text: Leave the pie in the tin for about 15 min before cutting, so it keeps its shape.
 
 notes:
   why:
@@ -32,6 +35,6 @@ notes:
   substitutions:
     - Any sweetener can replace the sugar. Use up to the same amount.
   serving:
-    - Cool in the tin for about 15 min before cutting so it keeps its shape. Good warm or cold, with tea or coffee.
+    - Good warm or cold, with tea or coffee.
   storage:
     - Keep covered in the fridge for up to 3 days.

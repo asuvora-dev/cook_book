@@ -4,7 +4,7 @@ category: baking-desserts
 meal: [snack]
 servings: 8          # our estimate, source gives none (20 cm tin)
 active_time: 25
-total_time: 85       # 60 min baking
+total_time: 100      # 60 min baking + 15 min cooling in the tin
 added: 2026-12-25
 photo: photo.jpg
 
