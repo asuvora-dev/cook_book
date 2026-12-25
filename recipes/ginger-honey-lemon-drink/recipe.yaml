@@ -2,7 +2,7 @@
 category: drinks
 servings: 1
 active_time: 5
-total_time: 15
+total_time: 20
 added: 2026-12-25
 
 ingredients:
@@ -10,7 +10,7 @@ ingredients:
     amount: 10
     unit: g
     en: fresh ginger root (about the size of a walnut)
-    ua: свіжий корінь імбиру (приблизно з волоський горіх)
+    ua: свіжий корінь імбиру (завбільшки з волоський горіх)
   - id: water
     amount: 200
     unit: ml
