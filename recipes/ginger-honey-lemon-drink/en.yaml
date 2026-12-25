@@ -11,6 +11,7 @@ steps:
     timer: 10m
     text: Cover and leave it for 10 minutes. Leave it up to 15 minutes if you like it stronger.
   - title: Add honey and lemon
+    timer: 5m
     text: Let the drink cool until warm, then stir in {honey} honey and {lemon} lemon juice. Taste and add more of either. Strain it if you don’t want ginger pieces.
     uses: [honey, lemon]
 
