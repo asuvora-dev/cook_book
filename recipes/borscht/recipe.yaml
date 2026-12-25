@@ -14,7 +14,7 @@ ingredients:
     en: bone-in beef
     ua: яловичина на кістці
   - id: water
-    amount: 4
+    amount: 3
     unit: l
     en: water
     ua: вода
@@ -46,7 +46,6 @@ ingredients:
   - id: oil
     amount: 2
     unit: tbsp
-    scale: false
     en: vegetable oil, for frying
     ua: олія для смаження
   - id: paste
@@ -66,7 +65,7 @@ ingredients:
     en: bay leaves
     ua: лавровий лист
   - id: garlic
-    amount: 3.5
+    amount: 4
     unit: clove
     en: garlic
     ua: часник
