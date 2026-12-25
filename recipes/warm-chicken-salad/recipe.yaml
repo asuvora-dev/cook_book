@@ -12,8 +12,8 @@ ingredients:
   - id: chicken
     amount: 400
     unit: g
-    en: chicken fillets (about 2)
-    ua: куряче філе (близько 2 шт.)
+    en: chicken fillet (about 200 g each)
+    ua: куряче філе (близько 200 г кожне)
   - id: pepper
     amount: 1
     unit: pcs
@@ -37,8 +37,8 @@ ingredients:
   - id: soy
     amount: 3
     unit: tbsp
-    en: soy sauce (1 tbsp for the salad, 2 tbsp for the dressing)
-    ua: соєвий соус (1 ст. л. для салату, 2 ст. л. для соусу)
+    en: soy sauce
+    ua: соєвий соус
   - id: oil
     amount: 1
     unit: tbsp

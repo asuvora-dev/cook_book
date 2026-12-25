@@ -20,10 +20,10 @@ steps:
     text: Add {sesame} sesame seeds and {soy:1} soy sauce. Stir and cook for a few more minutes.
     uses: [sesame, soy]
   - title: Make the dressing
-    text: In a small bowl, mix {cream} sour cream or Greek yogurt, {soy:2} soy sauce and {water} water. Stir in finely chopped dill and {garlic} garlic. Add salt and pepper to taste.
+    text: In a small bowl, mix {cream} sour cream or Greek yogurt, {soy:2} soy sauce and {water} water. Finely chop the dill and {garlic} garlic and stir them in. Add salt and pepper to taste.
     uses: [cream, soy, water, garlic, dill, salt, pepperblack]
   - title: Assemble and serve
-    text: Put iceberg lettuce leaves ({lettuce}) on a plate. Top with the warm vegetables and the chicken. Pour the dressing over and serve right away.
+    text: Divide the iceberg lettuce leaves ({lettuce}) between plates. Top with the warm vegetables and the chicken. Pour the dressing over and serve right away.
     uses: [lettuce]
 
 notes:
@@ -31,7 +31,7 @@ notes:
     - Cooking the vegetables in the same pan picks up the chicken flavour, so there is nothing extra to wash.
     - Warm vegetables on cold lettuce give a nice contrast, so put it together just before eating.
   tips:
-    - Soy sauce is salty. There is 3 tbsp of it in total, so taste before adding more salt.
+    - Soy sauce is salty and goes in both the salad and the dressing, so taste before adding more salt.
     - Pat the chicken dry before frying so it browns instead of steaming.
     - Do not crowd the pan. Fry the chicken in two batches if the pieces overlap.
   substitutions:
