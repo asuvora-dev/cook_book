@@ -12,7 +12,7 @@ steps:
     text: Put the citrus, ginger, {turmeric} turmeric, {cinnamon} cinnamon, {pepper} black pepper and {honey} honey into a blender. Blend until smooth.
     uses: [turmeric, cinnamon, pepper, honey]
   - title: Fill the tray
-    text: Pour the mixture into an ice cube tray. It makes about 20 cubes.
+    text: Pour the mixture into an ice cube tray.
   - title: Freeze
     timer: 4h
     text: Freeze until solid. Then move the cubes to a bag or box so they keep well.
