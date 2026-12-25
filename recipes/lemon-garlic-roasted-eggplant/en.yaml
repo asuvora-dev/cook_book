@@ -1,0 +1,36 @@
+title: Lemon Garlic Roasted Eggplant
+summary: Eggplant roasted in the oven with lemon, garlic and oregano until golden and tender. Easy, with only 15 minutes of work.
+equipment: [Baking tray, Baking paper, Large bowl]
+
+steps:
+  - title: Heat the oven
+    text: Heat the oven to 220 °C. Line a baking tray with baking paper.
+  - title: Salt the eggplant
+    timer: 10m
+    text: Put the eggplant ({eggplant}) in a large bowl. Sprinkle with a little salt and leave it for 10 min. Then pat dry with a towel.
+    uses: [eggplant, salt]
+  - title: Add the flavour
+    text: Add {oil} olive oil, {garlic} garlic, the juice and zest of the lemon ({lemon}), {oregano} oregano, {paprika} paprika, {cumin} cumin, salt and black pepper. Toss well, so every piece is coated.
+    uses: [oil, garlic, lemon, oregano, paprika, cumin, salt, bpepper]
+  - title: Roast, first side
+    timer: 15m
+    text: Spread the eggplant in a single layer on the tray. Roast for 15 min.
+  - title: Flip and roast
+    timer: 15m
+    text: Flip the pieces over. Roast 15 min more, up to 20 min if needed, until golden brown and soft inside.
+  - title: Finish and serve
+    text: Take the tray out of the oven. Sprinkle with fresh parsley and crumbled feta, if you like. Drizzle with tahini or yogurt sauce.
+
+notes:
+  why:
+    - Salt pulls out water, so the eggplant roasts golden instead of going soggy.
+    - A single layer lets the pieces brown. A crowded tray steams them.
+  tips:
+    - Salting is optional. It reduces bitterness, so do it for large, older eggplants.
+    - Use two trays if the pieces do not fit in one layer.
+  substitutions:
+    - No cumin? Leave it out. The dish is just as good without it.
+  serving:
+    - Optional toppings are chopped fresh parsley, crumbled feta, toasted pine nuts, and a drizzle of tahini or yogurt sauce.
+    - Serve as a side dish with grilled chicken or fish.
+    - Add to wraps, bowls or salads, or pair with pita bread and hummus.
