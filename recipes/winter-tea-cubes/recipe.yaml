@@ -1,0 +1,44 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: drinks
+servings: 20
+active_time: 15
+total_time: 255
+added: 2026-12-25
+photo: photo.jpg
+
+ingredients:
+  - id: orange
+    amount: 1
+    unit: pcs
+    en: orange
+    ua: апельсин
+  - id: lemon
+    amount: 2
+    unit: pcs
+    en: lemons
+    ua: лимони
+  - id: ginger
+    amount: 90
+    unit: g
+    en: fresh ginger root (one large piece)
+    ua: свіжий корінь імбиру (один великий шматок)
+  - id: turmeric
+    amount: 1
+    unit: tbsp
+    en: ground turmeric
+    ua: мелена куркума
+  - id: cinnamon
+    amount: 1
+    unit: tsp
+    en: ground cinnamon
+    ua: мелена кориця
+  - id: pepper
+    amount: 0.5
+    unit: tsp
+    en: ground black pepper
+    ua: мелений чорний перець
+  - id: honey
+    amount: 2
+    unit: tbsp
+    en: honey
+    ua: мед
