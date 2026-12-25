@@ -30,8 +30,8 @@ ingredients:
   - id: thyme
     amount: 3
     unit: pcs
-    en: fresh thyme sprigs
-    ua: гілочки свіжого чебрецю
+    en: fresh thyme (sprigs)
+    ua: свіжий чебрець (гілочок)
   - id: stock
     amount: 600
     unit: ml

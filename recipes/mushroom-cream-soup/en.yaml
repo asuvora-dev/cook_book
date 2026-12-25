@@ -9,7 +9,7 @@ steps:
     uses: [butter, onion, garlic]
   - title: Cook the mushrooms
     timer: 8m
-    text: Slice {mushrooms} mushrooms. Add them to the pan with the leaves from {thyme} thyme sprigs. Cook for about 8 min, until the mushrooms let out their juice.
+    text: Slice {mushrooms} mushrooms. Add them to the pan with the leaves from the fresh thyme (sprigs: {thyme}). Cook for about 8 min, until the mushrooms let out their juice.
     uses: [mushrooms, thyme]
   - title: Add the stock
     timer: 5m
@@ -26,7 +26,7 @@ notes:
     - Blending until completely smooth makes the soup silky without any cream.
   tips:
     - Fill the blender only halfway and hold the lid down with a towel. Hot soup can push the lid off.
-    - A stick blender works too. Blend in the pot, off the heat.
+    - A stick blender works too. Move the soup to a tall jug or pot and blend it there.
     - Add salt little by little and taste at the end. Stock is often already salty.
   substitutions:
     - Button or chestnut mushrooms work well. For a stronger taste, mix them with a few wild or dried mushrooms.
