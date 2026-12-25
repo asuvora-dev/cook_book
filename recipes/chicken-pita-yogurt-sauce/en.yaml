@@ -1,0 +1,36 @@
+title: Pita with Chicken Mince & Yogurt Sauce
+summary: A thin layer of seasoned chicken mince is fried on a pita until golden, then topped with cool cucumber-dill yogurt sauce, crisp lettuce, tomato, onion and feta. Ready in 25 minutes.
+equipment: [Large frying pan, Spatula, Grater]
+
+steps:
+  - title: Spread the chicken
+    text: Spread {mince} chicken mince in a thin, even layer over one side of the pitas. Sprinkle with spices, salt and pepper, and drizzle lightly with olive oil.
+    uses: [pita, mince, spices, salt, oil]
+  - title: Fry chicken side down
+    timer: 5m
+    text: Heat a frying pan. Fry the pitas one at a time. Lay a pita in the pan, chicken side down. Press with a spatula and fry for 4–5 min, until golden and the chicken is cooked through.
+  - title: Flip and finish
+    timer: 3m
+    text: Turn the pita over and fry for another 2–3 min. Move it to a board, then fry any remaining pitas the same way.
+  - title: Make the sauce
+    text: Grate the cucumber ({cucumber}) and squeeze out the extra liquid. Mix it with {yogurt} Greek yogurt, dill, {mustard} Dijon mustard, salt and pepper.
+    uses: [cucumber, yogurt, dill, mustard, salt]
+  - title: Fill and serve
+    text: Spread the sauce over the chicken. Add chopped lettuce, tomato ({tomato}), red onion ({onion}) and feta. Roll or fold it up and enjoy.
+    uses: [lettuce, tomato, onion, feta]
+
+notes:
+  why:
+    - A thin layer of mince cooks fast and stays juicy, and the pita turns crisp underneath.
+    - Squeezing the grated cucumber keeps the sauce thick, not watery.
+  tips:
+    - Spread the mince as thin as you can. A thick layer will not cook through before the pita burns.
+    - Press the pita down with the spatula for the first minute so the mince sticks to it.
+    - Cut into the thickest part to check. The chicken must be white inside, with no pink.
+  substitutions:
+    - Use turkey mince instead of chicken.
+    - Fill it with whatever you like. Cucumber, peppers, rocket or olives work well.
+  serving:
+    - Eat right away, while the pita is warm and crisp. Fold it like a taco or roll it up.
+  storage:
+    - Keep the sauce in the fridge for up to 2 days. Cook and fill the pita just before serving.
