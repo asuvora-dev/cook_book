@@ -11,7 +11,7 @@ ingredients:
   - id: oil
     amount: 1
     unit: tsp
-    en: toasted sesame oil
+    en: sesame oil
     ua: кунжутна олія
   - id: mushrooms
     amount: 150
