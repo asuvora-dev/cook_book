@@ -1,0 +1,46 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's screenshots IMG_6575 and IMG_6576.
+category: soups
+meal: [lunch, dinner]
+servings: 4          # from the source ("divide into four plates")
+active_time: 25
+total_time: 30
+added: 2026-12-25
+
+ingredients:
+  - id: butter
+    amount: 50
+    unit: g
+    en: butter
+    ua: вершкове масло
+  - id: onion
+    amount: 2
+    unit: pcs
+    en: onions
+    ua: цибулини
+  - id: garlic
+    amount: 3
+    unit: clove
+    en: garlic
+    ua: часник
+  - id: mushrooms
+    amount: 300
+    unit: g
+    en: mushrooms (wild mushrooms give a stronger taste)
+    ua: гриби (лісові дають насиченіший смак)
+  - id: thyme
+    amount: 3
+    unit: pcs
+    en: fresh thyme sprigs
+    ua: гілочки свіжого чебрецю
+  - id: stock
+    amount: 600
+    unit: ml
+    en: chicken stock
+    ua: курячий бульйон
+  - id: salt
+    en: salt
+    ua: сіль
+  - id: pepper
+    en: black pepper
+    ua: чорний перець

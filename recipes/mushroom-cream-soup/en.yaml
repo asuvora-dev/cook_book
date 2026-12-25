@@ -1,0 +1,38 @@
+title: Mushroom Cream Soup
+summary: A simple, filling soup of mushrooms, onion, garlic and thyme, blended until smooth. Wild mushrooms give it the deepest taste.
+equipment: [Large frying pan, Blender or food processor]
+
+steps:
+  - title: Soften onion and garlic
+    timer: 5m
+    text: Melt {butter} butter in a large frying pan. Add the chopped onions and the sliced garlic ({garlic}) and cook gently, stirring, for 4–5 min.
+    uses: [butter, onion, garlic]
+  - title: Cook the mushrooms
+    timer: 8m
+    text: Slice {mushrooms} mushrooms. Add them to the pan with the leaves from the thyme ({thyme}). Cook until the mushrooms let out their juice.
+    uses: [mushrooms, thyme]
+  - title: Add the stock
+    timer: 8m
+    text: Pour in {stock} chicken stock and keep it on the heat for 5–10 min more.
+  - title: Blend until smooth
+    text: Pour the hot soup into a blender or food processor and blend until completely smooth. Season with salt and black pepper to taste.
+    uses: [salt, pepper]
+  - title: Serve
+    text: Divide the soup between four bowls and serve.
+
+notes:
+  why:
+    - Cooking the mushrooms until they release their juice gives the soup its deep, savoury taste.
+    - Blending the soup while hot makes it silky without any cream.
+  tips:
+    - Fill the blender only halfway and hold the lid down with a towel. Hot soup can push the lid off.
+    - A stick blender works too. Blend in the pot, off the heat.
+    - The source gives no salt, so taste at the end and add it little by little. Stock is often already salty.
+  substitutions:
+    - Button or chestnut mushrooms work well. For a stronger taste, mix them with a few wild or dried mushrooms.
+    - No fresh thyme? Use ½ tsp dried thyme.
+    - Want it creamier? Stir in a few spoons of cream after blending and warm through without boiling.
+  serving:
+    - Good with toasted bread or croutons.
+  storage:
+    - Cool and refrigerate within 2 hours. Keeps 3 days in the fridge. Reheat gently.
