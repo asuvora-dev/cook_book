@@ -1,0 +1,64 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshots (IMG_5198-5201).
+category: vegetables
+meal: [lunch, dinner]
+servings: 4
+active_time: 15
+total_time: 55
+added: 2026-12-25
+photo: photo.jpg
+
+ingredients:
+  - id: eggplant
+    amount: 2
+    unit: pcs
+    en: medium eggplants, cut into cubes or thick slices
+    ua: середні баклажани, нарізані кубиками або товстими кружальцями
+  - id: oil
+    amount: 3
+    unit: tbsp
+    en: olive oil
+    ua: оливкова олія
+  - id: garlic
+    amount: 4
+    unit: clove
+    en: garlic, minced
+    ua: часник, подрібнений
+  - id: lemon
+    amount: 1
+    unit: pcs
+    en: lemon (juice and zest)
+    ua: лимон (сік і цедра)
+  - id: oregano
+    amount: 1
+    unit: tsp
+    en: dried oregano
+    ua: сушений орегано
+  - id: paprika
+    amount: 0.5
+    unit: tsp
+    en: paprika
+    ua: паприка
+  - id: cumin
+    amount: 0.5
+    unit: tsp
+    en: ground cumin (optional)
+    ua: мелений кмин (за бажанням)
+  - id: salt
+    en: salt
+    ua: сіль
+  - id: bpepper
+    en: black pepper
+    ua: чорний перець
+  - id: parsley
+    en: fresh parsley, chopped (optional)
+    ua: свіжа петрушка, посічена (за бажанням)
+  - id: feta
+    en: feta, crumbled (optional)
+    ua: фета, кришена (за бажанням)
+  - id: pinenuts
+    en: toasted pine nuts (optional)
+    ua: підсмажені кедрові горішки (за бажанням)
+  - id: sauce
+    en: tahini or yogurt sauce (optional)
+    ua: соус із тахіні або йогурту (за бажанням)
