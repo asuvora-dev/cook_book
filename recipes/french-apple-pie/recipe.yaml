@@ -1,0 +1,56 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram story screenshot (IMG_5116).
+category: baking-desserts
+meal: [snack]
+servings: 8          # our estimate, source gives none (20 cm tin)
+active_time: 25
+total_time: 85       # 60 min baking
+added: 2026-12-25
+photo: photo.jpg
+
+ingredients:
+  - id: eggs
+    amount: 2
+    unit: pcs
+    en: eggs, room temperature
+    ua: яйця кімнатної температури
+  - id: sugar
+    amount: 50
+    unit: g
+    en: sugar or sweetener (up to this amount)
+    ua: цукор або підсолоджувач (не більше)
+  - id: salt
+    unit: pinch
+    scale: false
+    en: salt
+    ua: сіль
+  - id: milk
+    amount: 100
+    unit: ml
+    en: milk, room temperature
+    ua: молоко кімнатної температури
+  - id: butter
+    amount: 20
+    unit: g
+    en: butter, melted
+    ua: вершкове масло, розтоплене
+  - id: lemon
+    amount: 1
+    unit: pcs
+    en: lemon (zest and juice)
+    ua: лимон (цедра й сік)
+  - id: flour
+    amount: 80
+    unit: g
+    en: plain flour
+    ua: борошно
+  - id: bp
+    amount: 1
+    unit: tsp
+    en: baking powder
+    ua: розпушувач
+  - id: apples
+    amount: 1
+    unit: kg
+    en: apples
+    ua: яблука
