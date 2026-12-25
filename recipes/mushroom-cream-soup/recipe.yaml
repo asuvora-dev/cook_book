@@ -1,5 +1,4 @@
 # Shared data for both languages. See recipes/README.md for every field.
-# From Anna's screenshots IMG_6575 and IMG_6576.
 category: soups
 meal: [lunch, dinner]
 servings: 4          # from the source ("divide into four plates")
