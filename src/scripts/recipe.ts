@@ -103,7 +103,10 @@ let loop = 0;
 const now = () => Date.now();
 const remaining = (x: Timer) => x.st === 'running' ? Math.max(0, Math.ceil(((x.end || 0) - now()) / 1000)) : x.left;
 const mmss = (s: number) => (s >= 3600 ? Math.floor(s / 3600) + ':' : '') + String(Math.floor((s % 3600) / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
-const persist = () => store.set(CKEY, cs, 'session');
+// Tells the update banner (Base layout) not to reload: a reload would lock the timer sound.
+const markTimers = () => document.documentElement.toggleAttribute('data-cb-timers',
+  Object.values(cs.timers).some((x) => x.st === 'running' || x.st === 'done'));
+const persist = () => { store.set(CKEY, cs, 'session'); markTimers(); };
 
 function show(screen: CookState['screen']) {
   cs.screen = screen;
@@ -236,6 +239,7 @@ function tick() {
   if (cs.screen === 'step') renderTimers();
 }
 function ensureLoop() {
+  markTimers();
   const need = !cook.hidden || Object.values(cs.timers).some((x) => x.st === 'running');
   if (need && !loop) loop = window.setInterval(tick, 250);
   else if (!need && loop) { clearInterval(loop); loop = 0; }

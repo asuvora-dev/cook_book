@@ -1,6 +1,8 @@
 // Cook Book service worker (generated at build time from scripts/sw-template.js).
-// Updates are silent: a new version waits and takes over on the next app launch,
-// so nothing changes in the middle of cooking.
+// A new version waits. The page offers "New version, tap to update" (never during
+// cooking mode); a tap sends SKIP_WAITING. Otherwise it takes over on the next app launch.
+// The previous version's page cache is kept until the next update, so a tab still running
+// the old pages (e.g. one frozen in the background mid-cooking) can load its files offline.
 const VERSION = '__VERSION__';
 const PRECACHE = __PRECACHE__;
 const PAGES = 'cb-pages-' + VERSION;
@@ -11,9 +13,30 @@ self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(PAGES).then((c) => c.addAll(PRECACHE)));
 });
 
+self.addEventListener('message', (e) => {
+  if (e.data && e.data.type === 'SKIP_WAITING') self.skipWaiting();
+});
+
+const META = 'cb-meta';
+const PAGES_URL = '/__pages.json';
+let prev = null; // older page caches still kept: names
+async function loadPrev() {
+  if (prev) return prev;
+  try { prev = (await (await (await caches.open(META)).match(PAGES_URL)).json()).prev || []; } catch { prev = []; }
+  return prev;
+}
+
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
-    for (const k of await caches.keys()) if (k.startsWith('cb-pages-') && k !== PAGES) await caches.delete(k);
+    const meta = await caches.open(META);
+    let cur = null;
+    try { cur = (await (await meta.match(PAGES_URL)).json()).cur; } catch {}
+    const olds = (await caches.keys()).filter((k) => k.startsWith('cb-pages-') && k !== PAGES);
+    // Keep the version this one replaces (all of them if an older worker never recorded it).
+    const keep = cur && cur !== PAGES ? olds.filter((k) => k === cur) : olds;
+    for (const k of olds) if (!keep.includes(k)) await caches.delete(k);
+    prev = keep;
+    await meta.put(PAGES_URL, new Response(JSON.stringify({ cur: PAGES, prev: keep }), { headers: { 'Content-Type': 'application/json' } }));
     await self.clients.claim();
   })());
 });
@@ -30,7 +53,6 @@ async function page(req) {
 // order (keyed by path), because browsers differ on whether a re-put moves a key. A saved photo is never
 // rewritten, so it can't go missing for a moment. All index and cache writes run one at a
 // time through `queue`.
-const META = 'cb-meta';
 const INDEX_URL = '/__photo-lru.json';
 let index = null;
 let queue = Promise.resolve();
@@ -70,6 +92,10 @@ async function asset(req) {
   const opts = { ignoreSearch: true, ignoreVary: true };
   const pre = await caches.match(req, { ...opts, cacheName: PAGES });
   if (pre) return { res: pre };
+  for (const name of await loadPrev()) {
+    const old = await caches.match(req, { ...opts, cacheName: name });
+    if (old) return { res: old };
+  }
   const saved = await caches.match(req, { ...opts, cacheName: PHOTOS });
   if (saved) return { res: saved, bg: () => touch(req, null) };
   const res = await fetch(req);
