@@ -17,7 +17,7 @@ steps:
     uses: [beet, paste, vinegar]
   - title: Add the potatoes
     timer: 15m
-    text: Cut the potatoes ({potatoes}) into cubes and add them to the broth, with the bay leaves. Cook for 15 min.
+    text: Lift out the beef, take the meat off the bone, cut it into pieces and return it to the pot. Cut the potatoes ({potatoes}) into cubes and add them to the broth, with the bay leaves. Cook for 15 min.
     uses: [potatoes, bay]
   - title: Add the cabbage
     timer: 10m
