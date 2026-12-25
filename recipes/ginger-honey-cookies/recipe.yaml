@@ -6,6 +6,7 @@ servings: 20         # not in the source; about 40 cookies, 2 per serving
 active_time: 50
 total_time: 100      # includes 30 min chilling and baking in batches
 added: 2026-12-25
+photo: photo.jpg
 
 ingredients:
   - id: honey
