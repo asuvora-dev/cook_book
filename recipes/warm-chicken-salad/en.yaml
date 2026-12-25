@@ -1,0 +1,43 @@
+title: Warm Chicken Salad
+summary: Golden fried chicken with warm peppers and tomatoes on crisp iceberg lettuce, with a creamy garlic-dill dressing. Ready in 25 minutes.
+equipment: [Large frying pan, Small bowl]
+
+steps:
+  - title: Fry the chicken
+    timer: 8m
+    text: Cut {chicken} chicken fillets into small pieces. Heat {oil} oil in a hot frying pan. Fry the chicken with salt and pepper until golden and cooked through. Move it to a plate.
+    uses: [chicken, oil, salt, pepperblack]
+  - title: Fry the pepper
+    timer: 4m
+    text: In the same pan, fry the sliced bell pepper ({pepper}).
+    uses: [pepper]
+  - title: Add the tomatoes
+    timer: 3m
+    text: Add the chopped tomatoes ({tomato}). Stir and cook for 3 min.
+    uses: [tomato]
+  - title: Add sesame and soy sauce
+    timer: 3m
+    text: Add {sesame} sesame seeds and {soy:1} soy sauce. Stir and cook for a few more minutes.
+    uses: [sesame, soy]
+  - title: Make the dressing
+    text: In a small bowl, mix {cream} sour cream or Greek yogurt, {soy:2} soy sauce and {water} water. Finely chop the dill and {garlic} garlic and stir them in. Add salt and pepper to taste.
+    uses: [cream, soy, water, garlic, dill, salt, pepperblack]
+  - title: Assemble and serve
+    text: Divide the iceberg lettuce leaves ({lettuce}) between plates. Top with the warm vegetables and the chicken. Pour the dressing over and serve right away.
+    uses: [lettuce]
+
+notes:
+  why:
+    - Cooking the vegetables in the same pan picks up the chicken flavour, so there is nothing extra to wash.
+    - Warm vegetables on cold lettuce give a nice contrast, so put it together just before eating.
+  tips:
+    - Soy sauce is salty and goes in both the salad and the dressing, so taste before adding more salt.
+    - Pat the chicken dry before frying so it browns instead of steaming.
+    - Do not crowd the pan. Fry the chicken in two batches if the pieces overlap.
+  substitutions:
+    - Use turkey fillet instead of chicken.
+    - Use sour cream for a softer dressing, or Greek yogurt for a lighter one.
+  serving:
+    - Eat it warm, with the dressing poured on at the last moment.
+  storage:
+    - Keep the chicken, vegetables and dressing separately in the fridge for up to 2 days. Warm the chicken and vegetables before serving.

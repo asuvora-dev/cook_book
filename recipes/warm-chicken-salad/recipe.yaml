@@ -1,0 +1,70 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshots (IMG_9569, IMG_9570). Photo: Anna's IMG_9853 (does not match exactly).
+category: meat-poultry
+meal: [lunch, dinner]
+servings: 2          # source gives no servings; our estimate
+active_time: 25
+total_time: 25
+added: 2026-12-25
+photo: photo.jpg
+
+ingredients:
+  - id: chicken
+    amount: 400
+    unit: g
+    en: chicken fillet (about 200 g each)
+    ua: куряче філе (близько 200 г кожне)
+  - id: pepper
+    amount: 1
+    unit: pcs
+    en: bell pepper
+    ua: болгарський перець
+  - id: tomato
+    amount: 3
+    unit: pcs
+    en: tomatoes
+    ua: помідори
+  - id: lettuce
+    amount: 0.5
+    unit: pcs
+    en: iceberg lettuce
+    ua: салат айсберг
+  - id: sesame
+    amount: 1
+    unit: tbsp
+    en: sesame seeds
+    ua: кунжут
+  - id: soy
+    amount: 3
+    unit: tbsp
+    en: soy sauce
+    ua: соєвий соус
+  - id: oil
+    amount: 1
+    unit: tbsp
+    en: vegetable oil, for frying
+    ua: олія для смаження
+  - id: salt
+    en: salt
+    ua: сіль
+  - id: pepperblack
+    en: black pepper
+    ua: чорний перець
+  - id: cream
+    amount: 4
+    unit: tbsp
+    en: sour cream or Greek yogurt
+    ua: сметана або грецький йогурт
+  - id: water
+    amount: 2
+    unit: tbsp
+    en: water
+    ua: вода
+  - id: garlic
+    amount: 2
+    unit: clove
+    en: garlic
+    ua: часник
+  - id: dill
+    en: fresh dill
+    ua: свіжий кріп
