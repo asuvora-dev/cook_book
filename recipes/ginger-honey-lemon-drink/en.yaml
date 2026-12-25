@@ -1,0 +1,27 @@
+title: Ginger, Honey & Lemon Drink
+summary: Fresh ginger steeped in boiling water, then sweetened with honey and brightened with lemon. Warm, spicy and ready in 15 minutes.
+equipment: [Grater, Cup or small teapot with a lid, Small sieve (optional)]
+
+steps:
+  - title: Grate the ginger
+    text: Wash the ginger and grate {ginger} of it on the fine side of a grater. Peel it first if the skin is thick.
+  - title: Pour the boiling water
+    text: Put the grated ginger in a cup or small teapot and pour in {water} boiling water.
+  - title: Let it steep
+    timer: 10m
+    text: Cover and leave it for 10 minutes. Leave it up to 15 minutes if you like it stronger.
+  - title: Add honey and lemon
+    text: Let the drink cool until warm, then stir in {honey} honey and {lemon} lemon juice. Taste and add more of either. Strain it if you don’t want ginger pieces.
+    uses: [honey, lemon]
+
+notes:
+  why:
+    - Honey goes in last. Boiling water dulls its flavour, so wait until the drink is warm, not hot.
+    - Grated ginger gives much more flavour than slices, so a short steep is enough.
+  tips:
+    - Leave the lemon out of the cup until the end. Lemon juice added too early tastes flat and slightly bitter.
+    - For a stronger drink, steep longer instead of adding more ginger. More ginger makes it sharp and burning.
+  substitutions:
+    - Ground ginger works too. Use ½ tsp instead of the fresh root.
+  serving:
+    - Drink it warm. It is also good cold, over ice.
