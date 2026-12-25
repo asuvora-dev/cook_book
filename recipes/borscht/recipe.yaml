@@ -6,6 +6,7 @@ active_time: 45
 total_time: 185
 added: 2026-12-25
 photo: photo.jpg
+extra_photo: written.jpg
 
 ingredients:
   - id: beef
