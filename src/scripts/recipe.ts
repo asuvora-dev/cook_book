@@ -90,6 +90,18 @@ photoFallback(heroImg, () => { $('#hero-pic').hidden = true; $('#ph-later').hidd
 const stImg = document.querySelector<HTMLImageElement>('.st-photo img');
 photoFallback(stImg, () => { if (stImg!.dataset.thumb && stImg!.src.indexOf(stImg!.dataset.thumb) < 0) stImg!.src = stImg!.dataset.thumb; });
 
+
+// ---------- second picture (only some recipes have one) ----------
+const extraFull = document.querySelector<HTMLDialogElement>('#extra-full');
+if (extraFull) {
+  const open = $('#extra-open');
+  photoFallback($<HTMLImageElement>('img', open), () => { open.hidden = true; $('#extra-later').hidden = false; });
+  open.addEventListener('click', () => { extraFull.showModal(); document.documentElement.style.overflow = 'hidden'; });
+  $('#extra-close').addEventListener('click', () => extraFull.close());
+  // Cooking mode locks page scroll too: leave the lock alone if it opened meanwhile.
+  extraFull.addEventListener('close', () => { if (cook.hidden) document.documentElement.style.overflow = ''; });
+}
+
 // ---------- cooking mode ----------
 const CKEY = 'cb-cook-' + data.slug;
 const cook = $('#cook');
@@ -299,6 +311,7 @@ function openCook() {
   if (!cook.hidden) return;
   if (cs.screen === 'finish') cs = { screen: 'start', step: 1, timers: {} };
   cook.hidden = false;
+  extraFull?.close(); // a finished timer can open cooking mode; the picture would cover its alert
   document.documentElement.style.overflow = 'hidden';
   show(cs.screen);
   wake();

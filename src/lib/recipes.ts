@@ -17,7 +17,7 @@ export interface LangData {
 export interface Recipe {
   slug: string; category: CategoryKey; meal: MealKey[]; servings: number;
   activeTime: number; totalTime: number; added?: string;
-  photo?: ImageMetadata; ingredients: Ingredient[]; en: LangData; ua: LangData;
+  photo?: ImageMetadata; extraPhoto?: ImageMetadata; ingredients: Ingredient[]; en: LangData; ua: LangData;
 }
 
 const ROOT = path.resolve(process.cwd(), 'recipes');
@@ -127,17 +127,17 @@ function loadRecipe(slug: string): Recipe {
   const noAmount = new Set(ingredients.filter((i) => i.amount === null).map((i) => i.id));
   const en = loadLang(slug, 'en', ids, noAmount);
   const ua = loadLang(slug, 'ua', ids, noAmount, en.steps.length);
-  let photo: ImageMetadata | undefined;
-  if (r.photo) {
-    const key = `/recipes/${slug}/${r.photo}`;
-    if (!photos[key]) fail(slug, `photo "${r.photo}" not found in the recipe folder`);
-    photo = photos[key].default;
-  }
+  const findPhoto = (field: 'photo' | 'extra_photo'): ImageMetadata | undefined => {
+    if (!r[field]) return undefined;
+    const key = `/recipes/${slug}/${r[field]}`;
+    if (!photos[key]) fail(slug, `${field} "${r[field]}" not found in the recipe folder`);
+    return photos[key].default;
+  };
   return {
     slug, category: r.category, meal: meal as MealKey[], servings: Number(r.servings),
     activeTime: Number(r.active_time || 0), totalTime: Number(r.total_time || r.active_time || 0),
     added: r.added ? String(r.added instanceof Date ? r.added.toISOString().slice(0, 10) : r.added) : undefined,
-    photo, ingredients, en, ua,
+    photo: findPhoto('photo'), extraPhoto: findPhoto('extra_photo'), ingredients, en, ua,
   };
 }
 

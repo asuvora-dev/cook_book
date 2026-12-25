@@ -50,6 +50,7 @@ One folder: `recipes/<slug>/` with `recipe.yaml`, `en.yaml`, `ua.yaml` (format: 
 - Anna's own photo first.
 - Otherwise Claude shows 3 free options (Unsplash or Pexels only, free license) and Anna picks one. Nothing is used before she sees it.
 - Saved in the repo as `recipes/<slug>/photo.jpg`, about 1200 px wide, tall photos cropped to about 4:3. Never linked from another site. No credit line needed.
+- Second picture (e.g. a card with the written recipe): save it as `written.jpg`, add `extra_photo: written.jpg`. It is shown whole, after the steps, in both languages, so don't crop it to 4:3. First cut off phone screenshot leftovers (status bar, buttons) if no text is lost. Keep it about 1300 px wide so small text stays readable.
 - No good photo? Skip it; the page works without one and a photo can be added later.
 
 ## 5. Pull request

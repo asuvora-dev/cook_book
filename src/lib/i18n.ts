@@ -76,6 +76,7 @@ export const T = {
     steps: 'Steps', notes: 'Notes', equipment: 'Equipment', orig: (n: number) => 'Recipe is for ' + n + ' ·',
     ticked: (a: number, b: number) => a + ' of ' + b, stepsN: (n: number) => n + (n === 1 ? ' step' : ' steps'),
     photoLater: 'Full photo loads when online', toTaste: 'to taste',
+    extraPhoto: 'Recipe picture', enlarge: 'Enlarge picture',
     // cooking mode
     closeCook: 'Close cooking mode', cooking: 'Cooking mode', begin: 'Start', forStep: 'For this step',
     rowLeft: 'Scroll left', rowRight: 'Scroll right',
@@ -100,6 +101,7 @@ export const T = {
     steps: 'Кроки', notes: 'Нотатки', equipment: 'Обладнання', orig: (n: number) => 'Рецепт на ' + n + ' ·',
     ticked: (a: number, b: number) => a + ' з ' + b, stepsN: (n: number) => n + ' ' + ukForm(n, ['крок', 'кроки', 'кроків']),
     photoLater: 'Фото завантажиться з інтернетом', toTaste: 'за смаком',
+    extraPhoto: 'Рецепт на картинці', enlarge: 'Збільшити картинку',
     closeCook: 'Закрити режим готування', cooking: 'Режим готування', begin: 'Почати', forStep: 'Для цього кроку',
     rowLeft: 'Гортати ліворуч', rowRight: 'Гортати праворуч',
     prev: 'Назад', next: 'Далі', finish: 'Завершити', resetTimer: 'Скинути таймер', startTimer: 'Запустити таймер',
