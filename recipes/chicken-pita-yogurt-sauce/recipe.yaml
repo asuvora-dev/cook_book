@@ -6,6 +6,7 @@ servings: 2          # source gives amounts per 1 pita; we chose 2 and doubled t
 active_time: 20
 total_time: 25
 added: 2026-12-25
+photo: photo.jpg
 
 ingredients:
   - id: pita
