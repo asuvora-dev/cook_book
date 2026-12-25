@@ -14,11 +14,12 @@ steps:
     uses: [garlic, parsley, honey, salt, bpepper]
   - title: Add the carrot
     text: Add the grated carrot and mix well.
+    uses: [carrot]
   - title: Chill
     timer: 30m
     text: Put the spread in the fridge for at least 30 min. It is even better overnight.
   - title: Serve
-    text: Serve with toasted bread, crackers or fresh vegetables.
+    text: Serve with toasted bread, croutons or fresh vegetables.
 
 notes:
   why:

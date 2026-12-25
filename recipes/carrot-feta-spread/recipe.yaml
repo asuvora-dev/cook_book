@@ -12,13 +12,13 @@ ingredients:
   - id: carrot
     amount: 150
     unit: g
-    en: carrots (about 2 medium)
-    ua: морква (приблизно 2 середні)
+    en: carrots
+    ua: морква
   - id: cottage
     amount: 120
     unit: g
     en: cottage cheese
-    ua: сир кисломолочний (творог)
+    ua: сир кисломолочний
   - id: yogurt
     amount: 120
     unit: g
