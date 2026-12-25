@@ -8,10 +8,10 @@ steps:
     uses: [pita, mince, spices, salt, oil]
   - title: Fry chicken side down
     timer: 5m
-    text: Heat a frying pan. Lay the pita in the pan, chicken side down. Press with a spatula and fry for 4–5 min, until golden and the chicken is cooked through.
+    text: Heat a frying pan. Fry the pitas one at a time: lay a pita in the pan, chicken side down. Press with a spatula and fry for 4–5 min, until golden and the chicken is cooked through.
   - title: Flip and finish
     timer: 3m
-    text: Turn the pita over and fry for another 2–3 min. Move it to a board.
+    text: Turn the pita over and fry for another 2–3 min. Move it to a board, then fry the second one the same way.
   - title: Make the sauce
     text: Grate the cucumber ({cucumber}) and squeeze out the extra liquid. Mix it with {yogurt} Greek yogurt, dill, {mustard} Dijon mustard, salt and pepper.
     uses: [cucumber, yogurt, dill, mustard, salt]
