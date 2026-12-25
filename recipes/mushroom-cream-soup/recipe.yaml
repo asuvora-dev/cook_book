@@ -5,6 +5,7 @@ servings: 4          # from the source ("divide into four plates")
 active_time: 25
 total_time: 30
 added: 2026-12-25
+photo: photo.jpg
 
 ingredients:
   - id: butter
