@@ -11,7 +11,7 @@ steps:
   - title: Add the butter
     text: Add {butter} soft butter in cubes and stir until it melts into the mass. Let the mass cool until it is warm, not hot.
   - title: Make the dough
-    text: Stir in the eggs ({eggs}) and mix well. Add {flour} flour a little at a time and mix. The dough turns out very soft.
+    text: Stir in the egg ({eggs}) and mix well. Add {flour} flour a little at a time and mix. The dough turns out very soft.
     uses: [eggs, flour]
   - title: Chill the dough
     timer: 30m
@@ -27,7 +27,7 @@ steps:
 
 notes:
   why:
-    - Adding the eggs to a warm mass, not a hot one, stops them from curdling.
+    - Adding the egg to a warm mass, not a hot one, stops it from curdling.
     - Chilling makes the soft dough firm enough to roll thin.
   tips:
     - The dough is very soft. Roll out half at a time and keep the rest in the fridge.

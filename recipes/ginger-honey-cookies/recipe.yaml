@@ -2,7 +2,7 @@
 # From Anna's Facebook screenshot (IMG_9668).
 category: baking-desserts
 meal: [snack]
-servings: 10         # Anna: 10 servings = 20 small cookies, 2 each (source dough makes ~40, so amounts are halved)
+servings: 10         # Anna: 10 servings = 20 small cookies, 2 each (source dough makes ~40, so dough amounts are halved; glaze is not)
 active_time: 40
 total_time: 80       # includes 30 min chilling and baking in batches
 added: 2026-12-25
@@ -57,8 +57,8 @@ ingredients:
   - id: eggs
     amount: 1
     unit: pcs
-    en: eggs
-    ua: яйця
+    en: egg
+    ua: яйце
   - id: white
     amount: 1
     unit: pcs
