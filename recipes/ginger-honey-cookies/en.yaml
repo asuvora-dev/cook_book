@@ -4,7 +4,7 @@ equipment: [Saucepan, Large heatproof bowl, Cling film, Rolling pin, Cookie cutt
 
 steps:
   - title: Boil the honey base
-    text: In a saucepan, mix {honey} honey, {sugar} sugar, {vanilla} vanilla, {nutmeg} nutmeg, {ginger} ginger and {cinnamon} cinnamon. Put on the heat, stir and bring to a boil.
+    text: In a saucepan, mix {honey} honey, {sugar} sugar, {vanilla} vanillin, {nutmeg} nutmeg, {ginger} ginger and {cinnamon} cinnamon. Put on the heat, stir and bring to a boil.
     uses: [honey, sugar, vanilla, nutmeg, ginger, cinnamon]
   - title: Add the soda
     text: Take the pan off the heat and pour the mass into a large heatproof bowl. Add {soda} baking soda and stir well.

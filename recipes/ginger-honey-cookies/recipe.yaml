@@ -2,7 +2,7 @@
 # From Anna's Facebook screenshot (IMG_9668).
 category: baking-desserts
 meal: [snack]
-servings: 20         # not in the source; about 40 cookies, 2 per serving
+servings: 20         # not in the source; about 40 small cookies, 2 per serving (Anna OK)
 active_time: 50
 total_time: 100      # includes 30 min chilling and baking in batches
 added: 2026-12-25
@@ -36,9 +36,10 @@ ingredients:
     ua: кориця мелена
   - id: vanilla
     amount: 1
-    unit: tsp
-    en: vanilla (vanillin or vanilla extract)
-    ua: ваніль (ванілін або екстракт)
+    unit: pinch
+    scale: false
+    en: vanillin powder (strong, a pinch is enough)
+    ua: ванілін у порошку (дуже міцний, достатньо щіпки)
   - id: butter
     amount: 140
     unit: g
