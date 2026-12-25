@@ -1,0 +1,36 @@
+title: Miso Soup with Mushrooms & Tofu
+summary: A light Japanese-style soup with golden mushrooms, ginger, tofu and bok choy. The miso goes in last, off the heat.
+equipment: [Medium pot, Small bowl]
+
+steps:
+  - title: Brown the mushrooms
+    timer: 6m
+    text: Heat {oil} sesame oil in a pot. Add the sliced mushrooms ({mushrooms}) and fry for about 6 min, until golden.
+    uses: [oil, mushrooms]
+  - title: Add stock and ginger
+    timer: 5m
+    text: Pour in {stock} vegetable stock and add {ginger} grated ginger. Simmer for 5 min.
+  - title: Add tofu and bok choy
+    timer: 3m
+    text: Add the tofu ({tofu}) and the chopped bok choy ({bokchoy}). Cook for 3 more min.
+  - title: Stir in the miso
+    text: Take the pot off the heat. Ladle a little hot stock into a small bowl, whisk {miso} miso paste into it until smooth, then pour it back into the pot. Season with salt and black pepper to taste.
+    uses: [miso, salt, pepper]
+
+notes:
+  why:
+    - Miso is added off the heat because boiling reduces its live cultures and dulls its taste.
+    - Frying the mushrooms first gives the broth a deeper, savoury flavour.
+  tips:
+    - Whisking the miso in a little hot stock first stops it from forming lumps.
+    - Taste before salting. Miso and stock are already salty.
+  substitutions:
+    - Shiitake, button or oyster mushrooms all work.
+    - No bok choy? Use spinach and add it for the last minute only.
+    - Red miso gives a stronger, saltier taste. Use a little less.
+  serving:
+    - Sprinkle with sesame seeds and sliced green onion if you like.
+  storage:
+    - Keeps 2 days in the fridge. Reheat gently and do not let it boil.
+  nutrition:
+    - About 280 kcal per serving (22 g protein, 20 g carbohydrates, 13 g fat, 5 g fibre).

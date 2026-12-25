@@ -1,0 +1,51 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: soups
+meal: [lunch, dinner]
+servings: 2          # our estimate: 4 cups of stock make 2 large bowls
+active_time: 15
+total_time: 25
+added: 2026-12-25
+photo: photo.jpg
+
+ingredients:
+  - id: oil
+    amount: 1
+    unit: tsp
+    en: sesame oil
+    ua: кунжутна олія
+  - id: mushrooms
+    amount: 150
+    unit: g
+    en: mixed mushrooms, sliced
+    ua: гриби (суміш), нарізані
+  - id: stock
+    amount: 960
+    unit: ml
+    en: low-salt vegetable stock
+    ua: овочевий бульйон з низьким вмістом солі
+  - id: ginger
+    amount: 1
+    unit: tbsp
+    en: fresh ginger, grated
+    ua: свіжий імбир, натертий
+  - id: tofu
+    amount: 200
+    unit: g
+    en: firm tofu, cut into cubes
+    ua: твердий тофу, нарізаний кубиками
+  - id: bokchoy
+    amount: 140
+    unit: g
+    en: baby bok choy, chopped
+    ua: молодий бок-чой, нарізаний
+  - id: miso
+    amount: 3
+    unit: tbsp
+    en: white miso paste
+    ua: біла місо-паста
+  - id: salt
+    en: salt
+    ua: сіль
+  - id: pepper
+    en: black pepper
+    ua: чорний перець
