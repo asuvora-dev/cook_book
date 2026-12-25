@@ -18,8 +18,9 @@ ingredients:
     amount: 50
     unit: g
     en: sugar or sweetener (up to this amount)
-    ua: цукор або підсолоджувач (не більше)
+    ua: цукор або підсолоджувач (не більше цієї кількості)
   - id: salt
+    amount: 1
     unit: pinch
     scale: false
     en: salt

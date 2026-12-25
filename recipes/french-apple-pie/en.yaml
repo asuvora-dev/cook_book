@@ -12,7 +12,7 @@ steps:
     text: Stir in {milk} milk and {butter} melted butter. Add {flour} flour and the grated zest of the lemon ({lemon}). Mix until smooth.
     uses: [milk, butter, flour, lemon]
   - title: Prepare the apples
-    text: Peel and core {apples} apples and slice them thin. Sprinkle the slices with the juice of the same lemon so they stay light.
+    text: Peel and core {apples} apples and slice them thin. Sprinkle the slices with the lemon juice so they stay light.
     uses: [apples, lemon]
   - title: Mix and fill the tin
     text: Add {bp} baking powder to the batter and stir it in. Fold in the apples gently, then spread everything in the tin. There will be a lot of apples and not much batter.
@@ -28,7 +28,7 @@ notes:
   tips:
     - Slice the apples thin so they bake through and the cake holds together.
     - Fold gently after adding the baking powder. Hard mixing knocks out the foam from the eggs.
-    - To check it is done, a thin knife in the middle should come out clean.
+    - To check it is done, push a thin knife into the middle. It should come out clean.
   substitutions:
     - Any sweetener can replace the sugar. Use up to the same amount.
   serving:
