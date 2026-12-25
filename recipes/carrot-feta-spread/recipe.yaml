@@ -1,0 +1,57 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshot (IMG_5202).
+category: vegetables
+meal: [breakfast, snack]
+servings: 4
+active_time: 15
+total_time: 45
+added: 2026-12-25
+photo: photo.jpg
+
+ingredients:
+  - id: carrot
+    amount: 150
+    unit: g
+    en: carrots (about 2 medium)
+    ua: морква (приблизно 2 середні)
+  - id: cottage
+    amount: 120
+    unit: g
+    en: cottage cheese
+    ua: сир кисломолочний (творог)
+  - id: yogurt
+    amount: 120
+    unit: g
+    en: yogurt, 3% fat
+    ua: йогурт 3%
+  - id: feta
+    amount: 120
+    unit: g
+    en: feta
+    ua: фета
+  - id: garlic
+    amount: 3
+    unit: clove
+    en: garlic, minced
+    ua: часник, подрібнений
+  - id: parsley
+    amount: 10
+    unit: g
+    en: fresh parsley, finely chopped
+    ua: свіжа петрушка, дрібно нарізана
+  - id: lemon
+    amount: 10
+    unit: ml
+    en: lemon juice
+    ua: лимонний сік
+  - id: honey
+    amount: 1
+    unit: tsp
+    en: honey
+    ua: мед
+  - id: salt
+    en: salt
+    ua: сіль
+  - id: bpepper
+    en: black pepper
+    ua: чорний перець

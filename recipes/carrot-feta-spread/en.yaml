@@ -1,0 +1,33 @@
+title: Carrot and Feta Spread
+summary: A creamy spread of cottage cheese, yogurt and feta with sweet grated carrot, garlic and parsley. Ready in a few minutes and best after a night in the fridge.
+equipment: [Stick blender, Fine grater, Bowl]
+
+steps:
+  - title: Blend the cheese base
+    text: Put {cottage} cottage cheese, {yogurt} yogurt, {feta} feta and {lemon} lemon juice in a bowl. Blend with a stick blender until creamy.
+    uses: [cottage, yogurt, feta, lemon]
+  - title: Grate the carrot
+    text: Grate the carrots ({carrot}) on a fine grater. If they are very juicy, squeeze out a little of the liquid.
+    uses: [carrot]
+  - title: Season the base
+    text: Stir in {garlic} garlic, {parsley} parsley, {honey} honey and black pepper. Taste before you add salt. The feta may be salty enough.
+    uses: [garlic, parsley, honey, salt, bpepper]
+  - title: Add the carrot
+    text: Add the grated carrot and mix well.
+  - title: Chill
+    timer: 30m
+    text: Put the spread in the fridge for at least 30 min. It is even better overnight.
+  - title: Serve
+    text: Serve with toasted bread, crackers or fresh vegetables.
+
+notes:
+  why:
+    - Chilling lets the garlic and carrot flavours blend into the cheese, so the spread tastes rounder the next day.
+  tips:
+    - Squeezing out extra carrot juice keeps the spread thick.
+    - Taste before adding salt, because feta is already salty.
+  serving:
+    - Spread on toasted bread or crackers.
+    - Serve with cucumber, pepper or celery sticks.
+  storage:
+    - Keeps in a closed container in the fridge for up to 3 days.
