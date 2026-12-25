@@ -6,7 +6,7 @@ import Amount from '../../components/Amount.astro';
 import StepText from '../../components/StepText.astro';
 import Cook from '../../components/Cook.astro';
 import { getRecipes } from '../../lib/recipes';
-import { heroImage, cardImage } from '../../lib/images';
+import { heroImage, cardImage, extraImage } from '../../lib/images';
 import { CATEGORIES, ICONS, NOTE_KINDS, T, duration, htmlLang, type Lang } from '../../lib/i18n';
 import { P } from '../../lib/paths';
 
@@ -21,6 +21,7 @@ const t = T[lang];
 const cat = CATEGORIES.find((c) => c.key === r.category)!;
 const hero = r.photo ? await heroImage(r.photo) : null;
 const thumb = r.photo ? await cardImage(r.photo) : null;
+const extra = r.extraPhoto ? await extraImage(r.extraPhoto) : null;
 const notes = d.notes.map((n) => ({ ...n, kind: NOTE_KINDS.find((k) => k.key === n.key)! }));
 
 // Data for the browser: servings scaler, ticks, cooking mode.
@@ -140,6 +141,19 @@ const other = lang === 'en' ? 'ua' : 'en';
             </ol>
           </section>
 
+          {extra && (
+            <section class="extra" aria-labelledby="extra-h">
+              <h2 class="serif" id="extra-h">{t.extraPhoto}</h2>
+              <button type="button" class="extra-btn" id="extra-open" aria-label={t.enlarge} aria-haspopup="dialog">
+                <picture>
+                  <source type="image/avif" srcset={extra.avif} />
+                  <img src={extra.webp} width={extra.width} height={extra.height} alt="" decoding="async" fetchpriority="low" />
+                </picture>
+              </button>
+              <p class="extra-later" id="extra-later" hidden><Icon d={P.camera} size={15} />{t.photoLater}</p>
+            </section>
+          )}
+
           {notes.length > 0 && (
             <section class="notes" aria-labelledby="notes-h">
               <h2 class="serif" id="notes-h">{t.notes}</h2>
@@ -162,6 +176,18 @@ const other = lang === 'en' ? 'ua' : 'en';
       </div>
     </div>
   </div>
+
+  {extra && (
+    <dialog class="extra-full" id="extra-full" aria-label={t.extraPhoto}>
+      <button type="button" class="round extra-close" id="extra-close" aria-label={t.close}><Icon d={P.close} size={22} /></button>
+      <div class="extra-scroll">
+        <picture>
+          <source type="image/avif" srcset={extra.avif} />
+          <img src={extra.webp} width={extra.width} height={extra.height} alt={`${d.title}: ${t.extraPhoto}`} decoding="async" loading="lazy" />
+        </picture>
+      </div>
+    </dialog>
+  )}
 
   <Cook recipe={r} lang={lang} heroSrc={thumb?.webp} heroFull={hero?.fallback} otherHref={`/${other}/${r.slug}/`} />
 
@@ -205,7 +231,7 @@ const other = lang === 'en' ? 'ua' : 'en';
   .link.sm { height: 28px; font-size: 13px; }
 
   .sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
-  .sec-head h2, .notes h2, .equip h2 { margin: 0; font-size: 27px; font-weight: 700; color: var(--green); }
+  .sec-head h2, .notes h2, .equip h2, .extra h2 { margin: 0; font-size: 27px; font-weight: 700; color: var(--green); }
   .tick-info { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; color: var(--muted); }
   .muted { font-size: 14px; font-weight: 700; color: var(--muted); }
   .ings { display: flex; flex-direction: column; gap: 6px; }
@@ -232,6 +258,17 @@ const other = lang === 'en' ? 'ua' : 'en';
   .step-h h3 { margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: var(--green); }
   .timer-pill { display: inline-flex; align-items: center; gap: 5px; height: 30px; padding: 0 11px; border-radius: 999px; background: var(--light); font-size: 14px; font-weight: 800; color: var(--green); white-space: nowrap; }
   .step-b p { margin: 0; font-size: 17px; line-height: 1.55; }
+
+  /* Second picture: whole, never cropped. Tap opens it large enough to read, scrollable. */
+  .extra { display: flex; flex-direction: column; gap: 12px; }
+  .extra-btn { display: block; padding: 0; border: 0; border-radius: 22px; overflow: hidden; background: var(--light); cursor: zoom-in; }
+  .extra-btn img { display: block; width: 100%; height: auto; }
+  .extra-later { margin: 0; padding: 16px 18px; border-radius: 22px; background: var(--light); display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: var(--muted); }
+  .extra-full { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: var(--ink); }
+  .extra-full::backdrop { background: var(--ink); }
+  .extra-scroll { width: 100%; height: 100%; overflow: auto; overscroll-behavior: contain; padding: calc(var(--safe-top) + 74px) 0 var(--safe-bottom); }
+  .extra-scroll img { display: block; width: clamp(760px, 100%, 1320px); max-width: none; height: auto; margin: 0 auto; }
+  .extra-close { position: absolute; top: calc(var(--safe-top) + 14px); right: 16px; z-index: 1; }
 
   .notes { display: flex; flex-direction: column; gap: 12px; }
   .note { border-radius: 22px; background: var(--light); padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; }

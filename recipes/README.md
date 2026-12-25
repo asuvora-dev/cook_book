@@ -18,6 +18,7 @@ active_time: 30            # minutes
 total_time: 50             # minutes
 added: 2026-12-18          # optional
 photo: photo.jpg           # optional, a file in this folder (jpg, png or webp, ~1200 px wide or more)
+extra_photo: written.jpg   # optional second picture, shown whole after the steps (e.g. a written recipe card)
 
 ingredients:
   - id: cream              # short name used in step text

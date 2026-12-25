@@ -10,6 +10,17 @@ export async function cardImage(src: ImageMetadata) {
   return { avif: avif.src, webp: webp.src };
 }
 
+/** Optional second picture on the recipe page: uncropped, one size, so the page and the
+ *  enlarged view share one file and both work offline once it is saved. */
+export async function extraImage(src: ImageMetadata) {
+  const width = Math.min(1400, src.width);
+  const [avif, webp] = await Promise.all([
+    getImage({ src, width, format: 'avif', quality: 60 }),
+    getImage({ src, width, format: 'webp', quality: 80 }),
+  ]);
+  return { avif: avif.src, webp: webp.src, width, height: Math.round((src.height * width) / src.width) };
+}
+
 /** Recipe page photo: 800 and 1200 px (cached on first view). */
 export async function heroImage(src: ImageMetadata) {
   const widths = [800, 1200].filter((w) => w <= src.width || w === 800);
