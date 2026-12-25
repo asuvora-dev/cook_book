@@ -1,0 +1,75 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Facebook screenshot (IMG_9668).
+category: baking-desserts
+meal: [snack]
+servings: 20         # not in the source; about 40 cookies, 2 per serving
+active_time: 50
+total_time: 100      # includes 30 min chilling and baking in batches
+added: 2026-12-25
+
+ingredients:
+  - id: honey
+    amount: 6
+    unit: tbsp
+    en: honey
+    ua: мед
+  - id: sugar
+    amount: 4
+    unit: tbsp
+    en: sugar
+    ua: цукор
+  - id: nutmeg
+    amount: 2
+    unit: tsp
+    en: ground nutmeg
+    ua: мускатний горіх мелений
+  - id: ginger
+    amount: 2
+    unit: tsp
+    en: ground ginger
+    ua: імбир мелений
+  - id: cinnamon
+    amount: 2
+    unit: tsp
+    en: ground cinnamon
+    ua: кориця мелена
+  - id: vanilla
+    amount: 1
+    unit: tsp
+    en: vanilla (vanillin or vanilla extract)
+    ua: ваніль (ванілін або екстракт)
+  - id: butter
+    amount: 140
+    unit: g
+    en: butter, soft
+    ua: вершкове масло, м’яке
+  - id: flour
+    amount: 480
+    unit: g
+    en: plain flour
+    ua: борошно
+  - id: soda
+    amount: 1.5
+    unit: tsp
+    en: baking soda
+    ua: сода
+  - id: eggs
+    amount: 2
+    unit: pcs
+    en: eggs
+    ua: яйця
+  - id: white
+    amount: 1
+    unit: pcs
+    en: egg white, for the glaze
+    ua: яєчний білок, для глазурі
+  - id: icing
+    amount: 1
+    unit: tbsp
+    en: icing sugar, for the glaze
+    ua: цукрова пудра, для глазурі
+  - id: lemon
+    amount: 1
+    unit: tsp
+    en: lemon juice, for the glaze
+    ua: лимонний сік, для глазурі

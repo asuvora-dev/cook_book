@@ -1,0 +1,38 @@
+title: Ginger-Honey Cookies
+summary: Soft, fluffy gingerbread-style cookies with honey, ginger, cinnamon and nutmeg. Cut into shapes and finished with a lemon glaze.
+equipment: [Saucepan, Deep plate, Cling film, Rolling pin, Cookie cutters, Baking tray, Baking paper]
+
+steps:
+  - title: Boil the honey base
+    text: In a saucepan, mix {honey} honey, {sugar} sugar, {vanilla} vanilla, {nutmeg} nutmeg, {ginger} ginger and {cinnamon} cinnamon. Put on the heat, stir and bring to a boil.
+    uses: [honey, sugar, vanilla, nutmeg, ginger, cinnamon]
+  - title: Add the soda
+    text: Take the pan off the heat and pour the mass into a deep plate. Add {soda} baking soda and stir well.
+  - title: Add the butter
+    text: Add {butter} soft butter in cubes and stir until it melts into the mass. Let the mass cool until it is warm, not hot.
+  - title: Make the dough
+    text: Stir in the eggs ({eggs}), one at a time. Add {flour} flour a little at a time and mix. The dough turns out very soft.
+    uses: [eggs, flour]
+  - title: Chill the dough
+    timer: 30m
+    text: Wrap the dough in cling film and chill it for 30–40 min. Meanwhile, heat the oven to 180 °C.
+  - title: Roll and cut
+    text: Roll the dough out to 3–4 mm thick. Cut shapes with cookie cutters and put them on a tray lined with baking paper.
+  - title: Bake
+    timer: 10m
+    text: Bake at 180 °C for 10 min. Bake in batches if needed. Cool the cookies on a rack.
+  - title: Glaze
+    text: Beat the egg white ({white}) with {icing} icing sugar and {lemon} lemon juice. Brush or drizzle over the cooled cookies and let the glaze dry.
+    uses: [white, icing, lemon]
+
+notes:
+  why:
+    - Adding the eggs to a warm mass, not a hot one, stops them from curdling.
+    - Chilling makes the soft dough firm enough to roll thin.
+  tips:
+    - The dough is very soft. Roll out half at a time and keep the rest in the fridge.
+    - A little flour on the table and the rolling pin helps if it sticks.
+    - The glaze is thin, as in the original. For a thicker glaze, add more icing sugar a teaspoon at a time.
+    - The glaze uses a raw egg white. Use a fresh egg, or leave the glaze out for small children.
+  serving:
+    - Nice with tea or coffee.
