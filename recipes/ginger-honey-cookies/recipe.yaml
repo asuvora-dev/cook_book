@@ -1,0 +1,76 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Facebook screenshot (IMG_9668).
+category: baking-desserts
+meal: [snack]
+servings: 10         # Anna: 10 servings = 20 small cookies, 2 each (source dough makes ~40, so dough amounts are halved; glaze is not)
+active_time: 40
+total_time: 80       # includes 30 min chilling and baking in batches
+added: 2026-12-25
+photo: photo.jpg
+
+ingredients:
+  - id: honey
+    amount: 3
+    unit: tbsp
+    en: honey
+    ua: мед
+  - id: sugar
+    amount: 2
+    unit: tbsp
+    en: sugar
+    ua: цукор
+  - id: nutmeg
+    amount: 1
+    unit: tsp
+    en: ground nutmeg
+    ua: мускатний горіх мелений
+  - id: ginger
+    amount: 1
+    unit: tsp
+    en: ground ginger
+    ua: імбир мелений
+  - id: cinnamon
+    amount: 1
+    unit: tsp
+    en: ground cinnamon
+    ua: кориця мелена
+  - id: vanilla
+    amount: 1
+    unit: pinch
+    en: vanillin powder (strong, a pinch is enough)
+    ua: ванілін у порошку (дуже міцний, достатньо дрібки)
+  - id: butter
+    amount: 70
+    unit: g
+    en: butter, soft
+    ua: вершкове масло, м’яке
+  - id: flour
+    amount: 240
+    unit: g
+    en: plain flour
+    ua: борошно
+  - id: soda
+    amount: 0.75
+    unit: tsp
+    en: baking soda
+    ua: сода
+  - id: eggs
+    amount: 1
+    unit: pcs
+    en: egg
+    ua: яйце
+  - id: white
+    amount: 1
+    unit: pcs
+    en: egg white, for the glaze
+    ua: яєчний білок, для глазурі
+  - id: icing
+    amount: 1
+    unit: tbsp
+    en: icing sugar, for the glaze
+    ua: цукрова пудра, для глазурі
+  - id: lemon
+    amount: 1
+    unit: tsp
+    en: lemon juice, for the glaze
+    ua: лимонний сік, для глазурі
