@@ -1,0 +1,29 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: drinks
+servings: 1
+active_time: 5
+total_time: 20
+added: 2026-12-25
+photo: photo.jpg
+
+ingredients:
+  - id: ginger
+    amount: 10
+    unit: g
+    en: fresh ginger root (about the size of a walnut)
+    ua: свіжий корінь імбиру (завбільшки з волоський горіх)
+  - id: water
+    amount: 200
+    unit: ml
+    en: boiling water
+    ua: окріп
+  - id: honey
+    amount: 1
+    unit: tsp
+    en: honey, to taste
+    ua: мед, на смак
+  - id: lemon
+    amount: 2
+    unit: tsp
+    en: lemon juice, to taste
+    ua: лимонний сік, на смак
