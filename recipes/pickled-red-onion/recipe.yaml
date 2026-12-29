@@ -19,7 +19,7 @@ ingredients:
     en: garlic
     ua: часник
   - id: vinegar
-    amount: 80
+    amount: 80             # source said 70-100 ml
     unit: ml
     en: apple cider vinegar
     ua: яблучний оцет
