@@ -1,11 +1,12 @@
 # Shared data for both languages. See recipes/README.md for every field.
-# From Anna's Instagram screenshots (IMG_6532-6534). No photo yet.
+# From Anna's Instagram screenshots (IMG_6532-6534). Photo: Anna's GarlicButterDrumsticks.jpeg (736x552 crop).
 category: meat-poultry
 meal: [lunch, dinner]
 servings: 4          # source gives no servings; our estimate (1 kg = about 8 drumsticks)
 active_time: 20
 total_time: 80       # incl. 30 min marinating
 added: 2026-12-29
+photo: photo.jpg
 
 ingredients:
   - id: chicken
