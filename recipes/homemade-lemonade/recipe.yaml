@@ -1,0 +1,38 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: drinks
+servings: 4
+active_time: 15
+total_time: 15
+added: 2026-12-29
+
+ingredients:
+  - id: lemon
+    amount: 3
+    unit: pcs
+    en: lemons
+    ua: лимони
+  - id: lime
+    amount: 1
+    unit: pcs
+    en: lime
+    ua: лайм
+  - id: sugar
+    amount: 5.5
+    unit: tbsp
+    en: icing sugar
+    ua: цукрова пудра
+  - id: mint
+    amount: 30
+    unit: g
+    en: fresh mint
+    ua: свіжа м’ята
+  - id: water
+    amount: 1
+    unit: l
+    en: cold drinking water
+    ua: холодна питна вода
+  - id: ice
+    amount: 400
+    unit: g
+    en: ice
+    ua: лід
