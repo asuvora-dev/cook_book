@@ -1,0 +1,42 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshots (IMG_9185, IMG_9186).
+category: baking-desserts
+meal: [breakfast, lunch, dinner]
+servings: 2          # not in the source; one boat per person
+active_time: 20
+total_time: 50
+added: 2026-12-29
+photo: photo.jpg
+
+ingredients:
+  - id: cottage
+    amount: 300
+    unit: g
+    en: cottage cheese
+    ua: кисломолочний сир
+  - id: eggs
+    amount: 2
+    unit: pcs
+    en: eggs
+    ua: яйця
+  - id: flour
+    amount: 3.5
+    unit: tbsp
+    en: flour
+    ua: борошно
+  - id: baking_powder
+    amount: 0.5
+    unit: tsp
+    en: baking powder
+    ua: розпушувач
+  - id: salt
+    en: salt
+    ua: сіль
+  - id: sulguni
+    amount: 60
+    unit: g
+    en: sulguni or another melting cheese
+    ua: сулугуні або інший сир, що плавиться
+  - id: oil
+    en: vegetable oil, for greasing
+    ua: олія для змащування

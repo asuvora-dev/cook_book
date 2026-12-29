@@ -1,0 +1,34 @@
+title: Protein Khachapuri Boats
+summary: Cheese boats made from cottage cheese, egg whites and a little flour, filled with melted cheese and finished with a soft egg yolk. High in protein, light in calories, good for breakfast, lunch or dinner.
+equipment: [Baking tray, Baking paper, Large bowl, Spoon, Grater, Stick blender (optional)]
+
+steps:
+  - title: Prepare
+    text: Heat the oven to 180 °C. Line the baking tray with baking paper. Separate the whites from the yolks of the eggs ({eggs}). Put the whites in a large bowl. Cover the yolks and keep them whole, you will need them later.
+  - title: Mix the dough
+    text: Add {cottage} cottage cheese, {flour} flour, {baking_powder} baking powder and salt to taste to the whites. Mix and mash well with a spoon. If the cottage cheese is coarse and grainy, blend the mixture with a stick blender.
+    uses: [cottage, flour, baking_powder, salt]
+  - title: Shape the boats
+    text: Lightly grease the paper with oil if you like. Grate {sulguni} sulguni. With a wet spoon, shape the dough into oval boats on the paper, one for each yolk, with a hollow in the middle. Wet the spoon again whenever the dough sticks. Fill each hollow with grated cheese.
+    uses: [sulguni, oil]
+  - title: Bake the boats
+    timer: 25m
+    text: Bake for 25 min at 180 °C. In an air fryer, bake for 15 min.
+  - title: Add the yolks
+    timer: 5m
+    text: Put one yolk in the middle of each boat. Bake for 5 more min in the oven, or 1–2 min in an air fryer, until the edge of the yolk is just set and the middle is still soft.
+    uses: [eggs]
+
+notes:
+  why:
+    - Cottage cheese gives protein and keeps the boats soft inside. A little flour and baking powder are enough to hold the shape.
+    - Only the whites go into the dough. The yolks are added at the end, so they stay soft and make the classic khachapuri centre.
+  tips:
+    - Wet the spoon, or your hands, with water so the dough does not stick.
+    - Baking on baking paper, or on paper lightly greased with oil, makes the boats easy to lift.
+    - Grainy cottage cheese gives a rougher dough. Blend it for a smooth, firm result.
+  substitutions:
+    - Use mozzarella or Edam if you have no sulguni.
+  serving:
+    - Serve hot, with tomato slices and fresh herbs.
+    - One boat is a full portion for one person. The yolk is best eaten right away.
