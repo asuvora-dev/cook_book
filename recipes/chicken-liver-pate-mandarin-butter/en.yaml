@@ -20,7 +20,7 @@ steps:
     uses: [liver, garlic, nutmeg, salt, pepper]
   - title: Add the juice and the spirit
     timer: 3m
-    text: Pour in the mandarin juice and let it bubble for about 1 min. Take the pan off the heat, add {spirit} cognac, whisky or rum and put it back on the heat. The alcohol boils away almost at once. Cook for about 2 min more.
+    text: Pour in the mandarin juice and let it bubble for about 1 min. Take the pan off the heat, add {spirit} cognac, whisky or rum and put it back on the heat. Cook for about 2 min more, so the sharp alcohol smell goes.
     uses: [spirit, mandarin]
   - title: Check the liver
     text: Push a probe thermometer into the thickest piece of liver. It must show at least 74 °C and the piece must be cooked through with no pink inside. If not, cook for 2 min more and check again. Take out the bay leaves and the thyme stems.
