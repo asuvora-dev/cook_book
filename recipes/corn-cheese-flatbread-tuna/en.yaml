@@ -1,0 +1,36 @@
+title: Corn & Cheese Flatbread with Tuna
+summary: A thin flatbread of corn and melted mozzarella, baked golden and topped with a creamy tuna mix with pickles, olives and red onion. Few ingredients, ready in 40 minutes.
+equipment: [Baking tray, Baking paper, Blender or stick blender, Grater]
+
+steps:
+  - title: Heat the oven
+    text: Heat the oven to 200 °C. Line the baking tray with baking paper. Drain the corn well and pat it dry with a paper towel.
+    uses: [corn]
+  - title: Make the base
+    text: Blend {corn} corn briefly into a coarse, sticky crumb. Do not make a smooth purée. Mix it with {cheese} grated mozzarella. Spread the mix on the paper in a thin, even round about 1 cm thick, and press it down firmly.
+    uses: [corn, cheese]
+  - title: Bake the base
+    timer: 20m
+    text: Bake for 20 min at 200 °C, until the top is golden and the edges are crisp.
+  - title: Make the topping
+    text: While the base bakes, mash the drained tuna with a fork in a bowl. Chop the pickled cucumbers ({pickles}), {olives} green olives and the red onion ({onion}). Mix everything with {mayo} mayonnaise and black pepper to taste.
+    uses: [tuna, pickles, olives, onion, mayo, pepper]
+  - title: Rest and top
+    timer: 3m
+    text: Let the flatbread rest for 3 min so it firms up. Spread the tuna mix over it, cut into pieces and serve.
+
+notes:
+  why:
+    - Cheese melts and holds the corn together, so the base turns into a crisp, flexible flatbread with no flour.
+    - The salty pickles and olives balance the sweet corn and the creamy mayonnaise.
+  tips:
+    - Dry the corn well. Extra water keeps the base soft and makes it fall apart.
+    - Do not blend the corn to a purée. A few small pieces make the base crisper.
+    - Use grated hard mozzarella, not fresh. Fresh mozzarella is too wet.
+  substitutions:
+    - Use another melting cheese, such as Edam or Gouda, if you have no hard mozzarella.
+    - Replace the mayonnaise with thick yogurt for a lighter topping.
+  serving:
+    - Serve warm. Cut into pieces, or fold it like a taco and eat with your hands.
+  storage:
+    - Keep the base and the topping separately in the fridge for up to 2 days. Warm the base in a pan or the oven, then add the topping.

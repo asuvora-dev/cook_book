@@ -1,0 +1,49 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshot (IMG_5142). The source has no steps and no amounts for most items.
+category: fish-seafood
+meal: [lunch, dinner, snack]
+servings: 2          # not in the source; chosen
+active_time: 15
+total_time: 40
+added: 2026-12-29
+photo: photo.jpg
+
+ingredients:
+  - id: corn
+    amount: 200
+    unit: g
+    en: canned sweet corn, drained
+    ua: консервована кукурудза, без рідини
+  - id: cheese
+    amount: 150
+    unit: g
+    en: hard mozzarella, grated
+    ua: тверда моцарела, терта
+  - id: tuna
+    amount: 1
+    unit: can
+    en: canned tuna, drained
+    ua: консервований тунець, без рідини
+  - id: pickles
+    amount: 2
+    unit: pcs
+    en: pickled cucumbers
+    ua: мариновані огірки
+  - id: olives
+    amount: 30
+    unit: g
+    en: green olives, pitted
+    ua: зелені оливки без кісточок
+  - id: onion
+    amount: 0.5
+    unit: pcs
+    en: red onion
+    ua: червона цибуля
+  - id: mayo
+    amount: 2
+    unit: tbsp
+    en: mayonnaise
+    ua: майонез
+  - id: pepper
+    en: black pepper
+    ua: чорний перець
