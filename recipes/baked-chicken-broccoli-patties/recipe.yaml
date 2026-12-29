@@ -1,0 +1,49 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshot (IMG_9395).
+category: meat-poultry
+meal: [lunch, dinner]
+servings: 4          # not in the source; 550 g of meat makes about 8 patties
+active_time: 25
+total_time: 65
+added: 2026-12-29
+photo: photo.jpg
+
+ingredients:
+  - id: chicken
+    amount: 550
+    unit: g
+    en: boneless chicken thigh fillet
+    ua: куряче філе стегна
+  - id: carrot
+    amount: 70
+    unit: g
+    en: carrot
+    ua: морква
+  - id: onion
+    amount: 60
+    unit: g
+    en: onion
+    ua: цибуля
+  - id: broccoli
+    amount: 60
+    unit: g
+    en: broccoli florets
+    ua: суцвіття броколі
+  - id: cheese
+    amount: 80
+    unit: g
+    en: hard cheese
+    ua: твердий сир
+  - id: egg
+    amount: 1
+    unit: pcs
+    en: egg
+    ua: яйце
+  - id: crumbs
+    amount: 40
+    unit: g
+    en: breadcrumbs
+    ua: панірувальні сухарі
+  - id: spices
+    en: salt, black pepper and garlic powder
+    ua: сіль, чорний перець і сухий часник
