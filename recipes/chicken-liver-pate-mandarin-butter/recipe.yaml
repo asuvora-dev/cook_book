@@ -1,0 +1,78 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's screenshots (IMG_9606, IMG_9607).
+category: meat-poultry
+meal: [breakfast, snack]
+servings: 20
+active_time: 70
+total_time: 330
+added: 2026-12-29
+photo: photo.jpg
+
+ingredients:
+  - id: liver
+    amount: 900
+    unit: g
+    en: chicken liver
+    ua: куряча печінка
+  - id: butter
+    amount: 180
+    unit: g
+    en: butter, 82% fat
+    ua: вершкове масло 82%
+  - id: onion
+    amount: 400
+    unit: g
+    en: onions
+    ua: цибуля
+  - id: garlic
+    amount: 4
+    unit: clove
+    en: garlic
+    ua: часник
+  - id: spirit
+    amount: 50
+    unit: ml
+    en: cognac, whisky or rum
+    ua: коньяк, віскі або ром
+  - id: mandarin
+    amount: 2
+    unit: pcs
+    en: mandarins, zest and juice
+    ua: мандарини, цедра й сік
+  - id: thyme
+    amount: 6
+    unit: pcs
+    en: fresh thyme (sprigs)
+    ua: свіжий чебрець (гілочок)
+  - id: parsley
+    amount: 20
+    unit: g
+    en: fresh parsley, chopped
+    ua: свіжа петрушка, подрібнена
+  - id: bay
+    amount: 2
+    unit: pcs
+    scale: false
+    en: bay leaves
+    ua: лаврові листки
+  - id: nutmeg
+    amount: 0.25
+    unit: tsp
+    en: ground nutmeg
+    ua: мелений мускатний горіх
+  - id: oil
+    amount: 1
+    unit: tbsp
+    en: neutral oil
+    ua: нейтральна олія
+  - id: sugar
+    amount: 1
+    unit: tsp
+    en: sugar
+    ua: цукор
+  - id: salt
+    en: salt
+    ua: сіль
+  - id: pepper
+    en: black pepper
+    ua: чорний перець
