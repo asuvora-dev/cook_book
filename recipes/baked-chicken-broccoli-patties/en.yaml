@@ -1,0 +1,41 @@
+title: Baked Chicken Patties with Broccoli
+summary: Juicy oven-baked patties made from chicken thigh mince, grated carrot, broccoli and cheese. No frying, just mix, shape and bake.
+equipment: [Sharp knife or food processor, Grater, Large bowl, Baking tray, Baking paper]
+
+steps:
+  - title: Make the chicken mince
+    text: Cut {chicken} chicken thigh fillet into small pieces, then chop it very finely with a knife until it looks like mince. You can also pulse it a few times in a food processor.
+    uses: [chicken]
+  - title: Prepare the vegetables
+    text: Grate the carrot ({carrot}) and the cheese ({cheese}). Chop the onion ({onion}) finely. Chop the broccoli florets ({broccoli}) into very small pieces.
+    uses: [carrot, cheese, onion, broccoli]
+  - title: Mix the patty mixture
+    text: Put the chicken, carrot, onion, broccoli and cheese in a large bowl. Add the egg ({egg}), {crumbs} breadcrumbs, and salt, pepper and garlic powder to taste. Mix well until everything is evenly combined.
+    uses: [egg, crumbs, spices]
+  - title: Rest the mixture
+    timer: 10m
+    text: Leave the mixture for 10 min so the breadcrumbs soak up the extra moisture. Meanwhile, heat the oven to 190 °C and line a baking tray with baking paper.
+  - title: Shape the patties
+    text: With wet hands, shape the mixture into oval patties about 2 cm thick. Place them on the lined tray with a little space between them.
+  - title: Bake
+    timer: 30m
+    text: Bake for 25–30 min, until the patties are golden and cooked through.
+
+notes:
+  why:
+    - Thigh meat stays juicy in the oven, and breadcrumbs soaked in the mixture keep the patties tender.
+    - Resting the mixture lets the breadcrumbs absorb moisture, so the patties hold their shape.
+  tips:
+    - Chop the chicken by hand or pulse it only briefly. Over-processed mince turns into a paste and the patties become dense.
+    - Wet your hands with cold water before shaping so the mixture does not stick.
+    - To check, cut one patty in half. The meat should be white inside, with no pink.
+  substitutions:
+    - Use chicken breast instead of thigh. The patties will be a little drier, so add a spoon of yogurt or cream to the mixture.
+    - Use zucchini instead of broccoli. Squeeze out the extra liquid after grating.
+    - Any hard cheese works. Parmesan gives a stronger taste.
+  serving:
+    - Serve hot with mashed potatoes, rice or buckwheat and a fresh salad.
+    - They are also good cold in a sandwich or lunch box.
+  storage:
+    - Keep in a container in the fridge for up to 3 days. Reheat in the oven or microwave.
+    - Freeze cooked patties for up to 2 months.
