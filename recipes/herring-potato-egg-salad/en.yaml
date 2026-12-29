@@ -1,20 +1,22 @@
 title: Herring, Potato & Egg Salad
-summary: Crushed warm potatoes and soft eggs with salted herring, red onion and two kinds of cucumber, in a creamy yogurt-mustard dressing.
-equipment: [Large pot, Fork, Large bowl]
+summary: Crushed warm potatoes and soft eggs with lightly salted herring, red onion and two kinds of cucumber, in a creamy yogurt-mustard dressing.
+equipment: [Large pot, Small pot, Fork, Large bowl, Small bowl]
 
 steps:
   - title: Boil the potatoes
     timer: 25m
     text: Wash the potatoes ({potatoes}) and boil them in their skins in salted water, until a knife slides in easily.
+    uses: [potatoes, salt]
   - title: Boil the eggs
     timer: 8m
-    text: Put the eggs ({eggs}) into boiling water and cook them. The yolk should be set but still a little soft.
+    text: Put the eggs ({eggs}) into a small pot of boiling water and cook them. The yolk should be set but still a little soft. When the timer ends, move the eggs to cold water at once.
   - title: Cool and peel
     timer: 15m
-    text: Drain the potatoes and eggs and let them cool a little. Peel both while still slightly warm.
+    text: Drain the potatoes and let them cool a little. Peel the potatoes and the eggs while still slightly warm.
+    uses: [potatoes, eggs]
   - title: Make the dressing
-    text: In a bowl, stir {yogurt} yogurt with {mayo} mayonnaise and {mustard} mustard. Add lemon juice, chopped herbs, salt and pepper to taste.
-    uses: [yogurt, mayo, mustard, lemon, herbs, salt, pepper]
+    text: In a bowl, stir {yogurt} yogurt with {mayo} mayonnaise and {mustard} mustard. Add lemon juice, chopped herbs and pepper to taste.
+    uses: [yogurt, mayo, mustard, lemon, herbs, pepper]
   - title: Prepare the rest
     text: Slice the red onion ({onion}) thin. Cut the herring ({herring}) into pieces, checking for small bones. Dice the pickled cucumbers ({pickles}) and the fresh cucumber ({cucumber}).
     uses: [onion, herring, pickles, cucumber]
@@ -22,15 +24,15 @@ steps:
     text: Crush the potatoes roughly with a fork in a large bowl and chop the eggs. Add the onion, herring and both cucumbers, pour over the dressing and fold gently.
     uses: [potatoes, eggs, onion, herring, pickles, cucumber]
   - title: Serve
-    text: Taste and add more lemon juice or pepper if needed. Scatter chopped green onions on top and serve.
-    uses: [greenonion]
+    text: Taste and add salt, lemon juice or pepper if needed. Scatter chopped green onions on top and serve.
+    uses: [greenonion, salt, lemon, pepper]
 
 notes:
   why:
     - Crushing the potatoes with a fork, rather than cutting them, lets them soak up the dressing.
     - Pickled and fresh cucumber give both sharpness and crunch against the soft potatoes.
   tips:
-    - Salted herring and pickles are already salty, so taste before adding salt.
+    - The herring and pickles are already salty, so add salt only at the end.
     - Soak very salty herring fillet in cold water or milk for 20 min, then pat dry.
     - Mix the salad shortly before serving, so the cucumbers stay crisp.
   substitutions:

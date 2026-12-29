@@ -21,8 +21,8 @@ ingredients:
   - id: herring
     amount: 130
     unit: g
-    en: salted herring fillet
-    ua: філе слабосолоного оселедця
+    en: lightly salted herring fillet
+    ua: слабосолений оселедець, філе
   - id: onion
     amount: 70
     unit: g
