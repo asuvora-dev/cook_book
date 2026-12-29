@@ -1,5 +1,5 @@
 title: Corn & Cheese Flatbread with Tuna
-summary: A thin flatbread of corn and melted mozzarella, baked golden and topped with a creamy tuna mix with pickles, olives and red onion. Few ingredients, ready in 35 minutes.
+summary: A thin flatbread of corn and melted mozzarella, baked golden and topped with a creamy tuna mix with pickles, olives and red onion. Few ingredients, ready in 40 minutes.
 equipment: [Baking tray, Baking paper, Blender or stick blender, Grater]
 
 steps:
@@ -9,10 +9,10 @@ steps:
     text: Blend {corn} corn briefly into a coarse, sticky crumb. Do not make a smooth purée. Mix it with {cheese} grated mozzarella. Spread the mix on the paper in a thin, even round about 1 cm thick, and press it down firmly.
     uses: [corn, cheese]
   - title: Bake the base
-    timer: 15m
-    text: Bake for 15 min at 200 °C, until the top is golden and the edges are crisp.
+    timer: 20m
+    text: Bake for 20 min at 200 °C, until the top is golden and the edges are crisp.
   - title: Make the topping
-    text: While the base bakes, mash the drained tuna in a bowl. Chop the pickled cucumbers ({pickles}), {olives} green olives and the red onion ({onion}). Mix everything with {mayo} mayonnaise and black pepper to taste.
+    text: While the base bakes, mash the drained tuna with a fork in a bowl. Chop the pickled cucumbers ({pickles}), {olives} green olives and the red onion ({onion}). Mix everything with {mayo} mayonnaise and black pepper to taste.
     uses: [tuna, pickles, olives, onion, mayo, pepper]
   - title: Rest and top
     timer: 3m
