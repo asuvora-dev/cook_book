@@ -1,0 +1,66 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshots (IMG_9528, IMG_9529).
+# Estimates (not in the source): servings, cube size, garlic head = 10 cloves, times, no browning, 10 min rest.
+category: meat-poultry
+meal: [lunch, dinner]
+servings: 4
+active_time: 25
+total_time: 185
+added: 2026-12-29
+
+ingredients:
+  - id: veal
+    amount: 1
+    unit: kg
+    en: boneless veal
+    ua: телятина без кістки
+  - id: onion
+    amount: 330
+    unit: g
+    en: onions
+    ua: цибуля
+  - id: celery
+    amount: 280
+    unit: g
+    en: celery root, peeled
+    ua: корінь селери, очищений
+  - id: butter
+    amount: 100
+    unit: g
+    en: butter
+    ua: вершкове масло
+  - id: garlic
+    amount: 10
+    unit: clove
+    en: garlic
+    ua: часник
+  - id: vinegar
+    amount: 1
+    unit: tbsp
+    en: vinegar 6%
+    ua: оцет 6%
+  - id: sugar
+    amount: 1
+    unit: tbsp
+    en: sugar
+    ua: цукор
+  - id: salt
+    amount: 10
+    unit: g
+    en: salt
+    ua: сіль
+  - id: pepper
+    amount: 0.5
+    unit: tsp
+    en: ground black pepper
+    ua: чорний мелений перець
+  - id: allspice
+    amount: 4
+    unit: pcs
+    en: allspice berries
+    ua: горошини духмяного перцю
+  - id: thyme
+    amount: 3
+    unit: pcs
+    en: fresh thyme sprigs
+    ua: гілочки свіжого чебрецю

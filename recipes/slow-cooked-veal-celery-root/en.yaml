@@ -1,0 +1,41 @@
+title: Slow-cooked Veal with Celery Root
+summary: Tender veal braised in butter with onions, celery root and garlic until it falls apart, with a creamy sauce made in the pot.
+equipment: [Heavy pot with a tight lid, Oven]
+
+steps:
+  - title: Season the veal
+    text: Heat the oven to 150 °C. Cut {veal} veal into 3–4 cm cubes and pat dry. Mix with {salt} salt and {pepper} pepper.
+  - title: Cut the vegetables
+    text: Slice {onion} onions. Cut {celery} celery root into 2 cm cubes. Peel {garlic} garlic and leave the cloves whole.
+    uses: [onion, celery, garlic]
+  - title: Fill the pot
+    text: Put {butter} butter in the pot. Add the onions, veal, celery root and garlic. Add the allspice berries ({allspice}) and thyme sprigs ({thyme}). Mix {vinegar} vinegar with {sugar} sugar and pour it over. Stir well.
+    uses: [butter, allspice, thyme, vinegar, sugar]
+  - title: Braise in the oven
+    timer: 2h 30m
+    text: Cover with a tight lid and cook in the oven at 150 °C for about 2 hours 30 min. Do not open the lid often.
+  - title: Check the meat
+    text: Take out the thyme stems and allspice if you see them. The veal should fall apart easily with a fork. If it is still firm, cook for 20 min more. Stir gently.
+  - title: Rest
+    timer: 10m
+    text: Leave the pot covered for 10 min. The sauce will settle and turn creamy.
+  - title: Serve
+    text: Spoon the veal with the creamy sauce into a well in a bowl of mashed potatoes. Put a crisp pickled gherkin on the side.
+
+notes:
+  why:
+    - The tight lid keeps all the steam in, so the meat cooks in its own juices and butter.
+    - A little vinegar and sugar balance the sweetness of the onions and the butter.
+    - Low heat for a long time turns the veal soft without drying it.
+  tips:
+    - On the stove, use the lowest heat and the same time. Check that the pot does not run dry.
+    - If the pot looks dry after 1 hour, add 100 ml of water.
+    - Make a deep well in the mashed potatoes so there is room for the sauce.
+  substitutions:
+    - Other meat works, but veal gets very tender.
+    - No fresh thyme? Use ½ tsp of dried thyme.
+    - Sour cream goes well with it too.
+  serving:
+    - With mashed potatoes and pickled gherkins.
+  storage:
+    - Cool and keep in the fridge up to 3 days. Reheat gently.
