@@ -8,7 +8,7 @@ steps:
     uses: [cucumber, lemon]
   - title: Fill the jug
     text: Put the cucumber, the lemon and the mint leaves ({mint}) in a jug. Pour in {water} cold water.
-    uses: [mint, water]
+    uses: [cucumber, lemon, mint, water]
   - title: Let it rest
     timer: 20m
     text: Leave it for 20 to 30 minutes. Taste after 20 minutes and leave it longer if you want more flavour.
