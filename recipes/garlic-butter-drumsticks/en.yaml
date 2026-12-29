@@ -1,6 +1,6 @@
 title: Garlic Butter Chicken Drumsticks (Air Fryer)
 summary: Drumsticks in a soy, honey and paprika marinade, cooked in the air fryer, then tossed in garlic butter and covered with melted Parmesan.
-equipment: [Air fryer, Small pan, Large bowl]
+equipment: [Air fryer, Small pan, 2 large bowls]
 
 steps:
   - title: Cut the drumsticks
@@ -20,10 +20,10 @@ steps:
     timer: 1m
     text: While the chicken cooks, melt {butter} butter in a small pan over low heat. Add {garlic} garlic and warm it for about 1 min, until it smells good but does not start to brown. Stir in {parsley} parsley and {lemon} lemon juice and take the pan off the heat.
   - title: Toss with the butter
-    text: Move the hot drumsticks to a large bowl. Pour the garlic butter over them and mix well.
+    text: Move the hot drumsticks to a clean large bowl. Pour the garlic butter over them and mix well.
     uses: [chicken]
   - title: Add the Parmesan
-    text: At once, sprinkle {parmesan} Parmesan over the drumsticks and mix again. On the hot chicken it melts a little, mixes with the garlic butter and covers the drumsticks in a tasty cheese layer.
+    text: At once, sprinkle generously with {parmesan} Parmesan over the drumsticks and mix again. On the hot chicken it melts a little, mixes with the garlic butter and covers the drumsticks in a tasty cheese layer.
 
 notes:
   why:
@@ -31,7 +31,7 @@ notes:
     - The garlic goes into the butter only to warm through. Hot butter and garlic that browns turns bitter.
     - Parmesan goes on the hot chicken right away, so it melts into the butter and sticks to the skin.
   tips:
-    - Cayenne is spicy. Start with the smaller amount if you are not sure.
+    - Cayenne is spicy. The amount here is mild. Use up to twice as much if you like it hot.
     - Do not crowd the basket. Cook in two batches if the drumsticks overlap.
     - Check the thickest part near the bone. The meat should not be pink and the juices should run clear.
   substitutions:
