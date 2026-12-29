@@ -20,7 +20,7 @@ steps:
     uses: [potatoes, eggs, cucumber, sausage, radish, dill, greenonion]
   - title: Mix the soup
     text: In a large bowl or pot, stir {kefir} kefir with {water} water. Add all the chopped food. Season with salt, black pepper and a pinch of sugar, and stir.
-    uses: [kefir, water, salt, pepper, sugar]
+    uses: [kefir, water, potatoes, eggs, cucumber, sausage, radish, dill, greenonion, salt, pepper, sugar]
   - title: Chill and serve
     timer: 1h
     text: Cover and chill in the fridge for at least 1 hour. Taste, adjust the salt, and serve cold with sour cream or mayonnaise to taste.
