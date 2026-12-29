@@ -1,0 +1,39 @@
+title: Roasted Zucchini Salad
+summary: Zucchini rounds roasted until the edges are golden, then tossed with a creamy yogurt, mustard and herb sauce. Good warm or cold.
+equipment: [2 baking trays, Baking paper, Large bowl, Small bowl]
+
+steps:
+  - title: Heat the oven
+    text: Heat the oven to 220 °C with the fan (convection) on. Line two baking trays with baking paper.
+  - title: Cut the zucchini
+    text: Cut {zucchini} zucchini into rounds about 1 cm thick. Put them in a large bowl.
+  - title: Salt and drain
+    timer: 20m
+    text: Sprinkle with {salt} salt, toss and leave for 20 min. Then blot the rounds dry with paper towels.
+  - title: Add the seasoning
+    text: Add {oil} olive oil, {paprika} paprika, {garlicpowder} garlic powder and black pepper. Toss so every round is coated.
+    uses: [oil, paprika, garlicpowder, bpepper]
+  - title: Roast
+    timer: 25m
+    text: Spread the zucchini in a single layer on the two trays. Roast for 25 min. If the edges are not browned yet, roast up to 5 min more.
+  - title: Make the sauce
+    text: While the zucchini roast, mix {yogurt} yogurt, {dijon} Dijon mustard, {garlic} garlic, {lemon} lemon juice, {dill} dill and {parsley} parsley in a small bowl.
+  - title: Cool
+    timer: 10m
+    text: Let the zucchini cool on the trays for 10 min.
+  - title: Mix and serve
+    text: Move the zucchini to a large bowl, add the sauce and toss gently. If you like, top with {parmesan} Parmesan.
+
+notes:
+  why:
+    - Salt pulls water out of the zucchini, so the rounds brown and stay firm instead of going soft.
+    - A single layer lets the edges brown. A crowded tray steams the zucchini.
+  tips:
+    - Salting matters most for young, juicy zucchini.
+    - Use a bigger tray or bake in two batches if the rounds do not fit in one layer.
+    - Other spices work too. Oregano goes well with this salad.
+  serving:
+    - Serve warm or cold, as a side dish or a light lunch.
+    - The salad tastes even better after some time in the fridge.
+  storage:
+    - Keeps in a closed container in the fridge for up to 2 days.
