@@ -27,7 +27,7 @@ ingredients:
     amount: 1
     unit: tbsp
     en: starch (corn or potato)
-    ua: крохмаль
+    ua: крохмаль (кукурудзяний або картопляний)
   - id: baking
     amount: 0.75
     unit: tsp

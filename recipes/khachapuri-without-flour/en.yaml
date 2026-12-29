@@ -5,15 +5,15 @@ equipment: [Frying pan (about 24 cm), Baking paper, Large bowl, Grater, Flat pla
 steps:
   - title: Mix the dough
     text: In a large bowl, mix {cottage} cottage cheese, {cheese} grated hard cheese, the eggs ({eggs}), {starch} starch, {baking} baking powder and a pinch of salt. Add chopped herbs if you like. The mixture should be thick, like dough. If it is too stiff to mix, add {milk} milk.
-    uses: [salt, herbs]
+    uses: [cottage, cheese, eggs, starch, baking, salt, herbs, milk]
   - title: Fill the pan
-    text: Line the frying pan with baking paper. Spread the mixture on it in an even round about 1.5 cm thick. Put the pan on the smallest heat.
+    text: Line the frying pan with baking paper. Spread the mixture on it in an even round about 1 cm thick. Put the pan on the smallest heat.
   - title: Cook the first side
     timer: 10m
     text: Cook for 10 min on very low heat, until the underside is golden and the top is set around the edges.
   - title: Flip and cook the second side
     timer: 10m
-    text: Cover the pan with a flat plate, flip the khachapuri onto it, then slide it back into the pan upside down. Cook for another 10 min on very low heat.
+    text: Cover the pan with a flat plate and flip the khachapuri onto it. Peel off the paper and put it back in the pan, then slide the khachapuri onto it, uncooked side down. Cook for another 10 min on very low heat.
   - title: Serve
     text: Slide the khachapuri onto a board, cut it into wedges and serve warm.
 
