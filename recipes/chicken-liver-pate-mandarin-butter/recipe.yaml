@@ -6,6 +6,7 @@ servings: 20
 active_time: 70
 total_time: 330
 added: 2026-12-29
+photo: photo.jpg
 
 ingredients:
   - id: liver
@@ -41,8 +42,8 @@ ingredients:
   - id: thyme
     amount: 6
     unit: pcs
-    en: thyme sprigs (or dried thyme)
-    ua: гілочки чебрецю (або сушений чебрець)
+    en: fresh thyme (sprigs)
+    ua: свіжий чебрець (гілочок)
   - id: parsley
     amount: 20
     unit: g
