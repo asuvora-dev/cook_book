@@ -4,6 +4,7 @@ servings: 3
 active_time: 15
 total_time: 20
 added: 2026-12-29
+photo: photo.jpg
 
 ingredients:
   - id: oil
