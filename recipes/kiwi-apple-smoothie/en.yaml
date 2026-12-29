@@ -13,7 +13,6 @@ steps:
     uses: [kiwi, apple]
   - title: Serve
     text: Pour the smoothie into glasses and put a kiwi slice on top of each.
-    uses: [kiwi]
 
 notes:
   tips:
