@@ -1,0 +1,70 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshot (IMG_9187). The source has no steps; steps and times are ours.
+category: fish-seafood
+meal: [lunch, dinner]
+servings: 4          # not in the source; our estimate
+active_time: 30
+total_time: 70
+added: 2026-12-29
+
+ingredients:
+  - id: potatoes
+    amount: 3
+    unit: pcs
+    en: medium potatoes
+    ua: картопля середнього розміру
+  - id: eggs
+    amount: 2
+    unit: pcs
+    en: eggs
+    ua: яйця
+  - id: herring
+    amount: 130
+    unit: g
+    en: salted herring fillet
+    ua: філе слабосолоного оселедця
+  - id: onion
+    amount: 70
+    unit: g
+    en: red onion
+    ua: червона цибуля
+  - id: pickles
+    amount: 140
+    unit: g
+    en: pickled cucumbers
+    ua: мариновані огірки
+  - id: cucumber
+    amount: 160
+    unit: g
+    en: fresh cucumber
+    ua: свіжий огірок
+  - id: greenonion
+    en: green onions, for serving
+    ua: зелена цибуля, для подачі
+  - id: yogurt
+    amount: 200
+    unit: g
+    en: plain yogurt
+    ua: натуральний йогурт
+  - id: mayo
+    amount: 30
+    unit: g
+    en: mayonnaise (28% fat)
+    ua: майонез (28%)
+  - id: mustard
+    amount: 20
+    unit: g
+    en: wholegrain mustard
+    ua: зерниста гірчиця
+  - id: lemon
+    en: lemon juice
+    ua: лимонний сік
+  - id: herbs
+    en: fresh herbs, chopped (dill, parsley)
+    ua: свіжа зелень, посічена (кріп, петрушка)
+  - id: salt
+    en: salt
+    ua: сіль
+  - id: pepper
+    en: black pepper
+    ua: чорний перець
