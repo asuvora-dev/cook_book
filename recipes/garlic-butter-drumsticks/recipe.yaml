@@ -1,0 +1,75 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshots (IMG_6532-6534). No photo yet.
+category: meat-poultry
+meal: [lunch, dinner]
+servings: 4          # source gives no servings; our estimate (1 kg = about 8 drumsticks)
+active_time: 20
+total_time: 80       # incl. 30 min marinating
+added: 2026-12-29
+
+ingredients:
+  - id: chicken
+    amount: 1
+    unit: kg
+    en: chicken drumsticks
+    ua: курячі гомілки
+  - id: soy
+    amount: 2
+    unit: tbsp
+    en: soy sauce
+    ua: соєвий соус
+  - id: oil
+    amount: 1
+    unit: tbsp
+    en: vegetable oil
+    ua: олія
+  - id: honey
+    amount: 1
+    unit: tsp
+    en: honey
+    ua: мед
+  - id: garlicpowder
+    amount: 1
+    unit: tsp
+    en: garlic powder
+    ua: сушений часник
+  - id: paprika
+    amount: 1
+    unit: tsp
+    en: sweet paprika
+    ua: солодка паприка
+  - id: cayenne
+    amount: 0.25
+    unit: tsp
+    en: cayenne pepper
+    ua: кайєнський перець
+  - id: salt
+    amount: 0.5
+    unit: tsp
+    en: salt
+    ua: сіль
+  - id: butter
+    amount: 35
+    unit: g
+    en: butter
+    ua: вершкове масло
+  - id: garlic
+    amount: 4
+    unit: clove
+    en: garlic, finely chopped
+    ua: часник, дрібно нарізаний
+  - id: parsley
+    amount: 2
+    unit: tbsp
+    en: parsley, finely chopped
+    ua: петрушка, дрібно нарізана
+  - id: lemon
+    amount: 1
+    unit: tsp
+    en: lemon juice
+    ua: лимонний сік
+  - id: parmesan
+    amount: 30
+    unit: g
+    en: Parmesan, finely grated
+    ua: пармезан, дрібно натертий
