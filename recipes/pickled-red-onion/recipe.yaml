@@ -1,0 +1,44 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshot (IMG_8164).
+category: vegetables
+meal: [lunch, dinner, snack]
+servings: 6
+active_time: 10
+total_time: 130
+added: 2026-12-29
+photo: photo.jpg
+
+ingredients:
+  - id: onion
+    amount: 1
+    unit: pcs
+    en: large red onion
+    ua: велика червона цибуля
+  - id: garlic
+    amount: 2
+    unit: clove
+    en: garlic
+    ua: часник
+  - id: vinegar
+    amount: 80             # source said 70-100 ml
+    unit: ml
+    en: apple cider vinegar
+    ua: яблучний оцет
+  - id: water
+    amount: 200
+    unit: ml
+    en: hot water
+    ua: гаряча вода
+  - id: sugar
+    amount: 1
+    unit: tbsp
+    en: sugar
+    ua: цукор
+  - id: salt
+    amount: 1
+    unit: tsp
+    en: salt
+    ua: сіль
+  - id: pepper
+    en: black peppercorns
+    ua: чорний перець горошком
