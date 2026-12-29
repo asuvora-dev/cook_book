@@ -6,6 +6,7 @@ servings: 4          # not in the source; 550 g of meat makes about 8 patties
 active_time: 25
 total_time: 65
 added: 2026-12-29
+photo: photo.jpg
 
 ingredients:
   - id: chicken
