@@ -1,0 +1,55 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshots (IMG_6797, IMG_6798).
+category: meat-poultry
+meal: [breakfast, snack]
+servings: 12
+active_time: 45
+total_time: 400
+added: 2026-12-29
+
+ingredients:
+  - id: liver
+    amount: 400
+    unit: g
+    en: chicken liver
+    ua: куряча печінка
+  - id: onion
+    amount: 1
+    unit: pcs
+    en: large onion, finely chopped
+    ua: велика цибулина, дрібно нарізана
+  - id: butter
+    amount: 120
+    unit: g
+    en: butter
+    ua: вершкове масло
+  - id: port
+    amount: 150
+    unit: ml
+    en: port or sweet wine
+    ua: портвейн або солодке вино
+  - id: thyme
+    amount: 1
+    unit: pcs
+    scale: false
+    en: thyme sprig (or herbs you like)
+    ua: гілочка тим’яну (або трави на ваш смак)
+  - id: nutmeg
+    amount: 1
+    unit: pinch
+    scale: false
+    en: ground nutmeg
+    ua: мелений мускатний горіх
+  - id: eggs
+    amount: 3
+    unit: pcs
+    en: eggs
+    ua: яйця
+  - id: salt
+    amount: 0.5
+    unit: tsp
+    en: salt
+    ua: сіль
+  - id: pepper
+    en: black pepper
+    ua: чорний перець
