@@ -1,0 +1,50 @@
+category: soups
+meal: [lunch, dinner]
+servings: 4
+active_time: 25
+total_time: 45
+added: 2026-12-29
+photo: photo.jpg
+
+ingredients:
+  - id: carrots
+    amount: 500
+    unit: g
+    en: carrots
+    ua: морква
+  - id: potato
+    amount: 1
+    unit: pcs
+    en: small potato
+    ua: невелика картопля
+  - id: oil
+    amount: 1
+    unit: tbsp
+    en: olive oil
+    ua: оливкова олія
+  - id: ginger
+    amount: 1
+    unit: tbsp
+    en: fresh ginger, grated
+    ua: свіжий імбир, натертий
+  - id: cumin
+    amount: 1
+    unit: tsp
+    en: ground cumin
+    ua: мелена зіра (кмин)
+  - id: stock
+    amount: 960
+    unit: ml
+    en: low-salt vegetable stock
+    ua: овочевий бульйон з низьким вмістом солі
+  - id: coconut
+    amount: 120
+    unit: ml
+    en: coconut milk
+    ua: кокосове молоко
+  - id: salt
+    en: salt
+    ua: сіль
+  - id: pepper
+    en: black pepper
+    ua: чорний перець

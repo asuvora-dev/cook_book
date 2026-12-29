@@ -1,0 +1,38 @@
+title: Carrot & Ginger Soup
+summary: A smooth, golden soup of carrots with fresh ginger and cumin, softened with coconut milk. Simple and quick.
+equipment: [Large pot (3 l), Stick blender or blender]
+
+steps:
+  - title: Prep the vegetables
+    text: "Peel the carrots and slice them ({carrots}). Peel and dice the potato ({potato} small). Grate {ginger} fresh ginger."
+    uses: [carrots, potato, ginger]
+  - title: Soften carrots and potato
+    timer: 6m
+    text: Heat {oil} olive oil in a large pot over medium heat. Add the carrots and potato and cook for 6 min, stirring now and then.
+    uses: [oil, carrots, potato]
+  - title: Add ginger and cumin
+    timer: 1m
+    text: Add the ginger and {cumin} cumin. Cook for 1 more min, stirring, until it smells good.
+    uses: [ginger, cumin]
+  - title: Simmer in the stock
+    timer: 20m
+    text: Pour in {stock} stock and bring to a boil. Reduce the heat and simmer for about 20 min, until the vegetables are soft.
+  - title: Blend and finish
+    text: Blend the soup with a stick blender until smooth. Stir in {coconut} coconut milk. Season with salt and black pepper to taste, and warm through gently if needed.
+    uses: [coconut, salt, pepper]
+
+notes:
+  why:
+    - Cooking the carrots in oil first brings out their sweetness before the stock goes in.
+    - The potato makes the soup creamier, and the coconut milk adds a soft, rounder taste.
+  tips:
+    - Use fresh ginger, not powder. Powder gives a flat, dusty taste.
+    - If you blend in a normal blender, fill it only halfway and hold the lid down with a towel. Hot soup can push the lid off.
+    - Use low-salt stock and add salt only at the end, so you can taste first.
+  substitutions:
+    - No coconut milk? Use a few spoons of cream or plain yogurt.
+    - Use chicken stock if you don't need it vegetarian.
+  serving:
+    - Swirl a little coconut milk or yogurt on top and add black pepper and fresh parsley.
+  storage:
+    - Cool and refrigerate within 2 hours. Keeps 3 days in the fridge. Reheat gently.
