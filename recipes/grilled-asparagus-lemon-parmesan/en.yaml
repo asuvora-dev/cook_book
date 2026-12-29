@@ -1,0 +1,41 @@
+title: Grilled Asparagus with Lemon & Parmesan
+summary: Asparagus blanched, then browned in a hot grill pan and finished with a garlic-lemon dressing and grated Parmesan. Ready in 25 minutes.
+equipment: [Pot, Large bowl for ice water, Grill pan, Small bowl, Grater]
+
+steps:
+  - title: Prepare the ice water
+    text: Fill a large bowl with cold water and plenty of ice. Bring a pot of water to the boil and add {waltsalt} salt. Snap or cut off the tough ends of the asparagus ({asparagus}).
+    uses: [waltsalt, asparagus]
+  - title: Blanch
+    timer: 3m
+    text: Put the asparagus in the boiling water for about 3 min, until bright green and just tender.
+    uses: [asparagus]
+  - title: Cool in ice water
+    timer: 1m
+    text: Lift the asparagus out carefully and move it straight into the ice water. Drain after 1 min. Pat dry well, so it browns instead of steaming.
+    uses: [asparagus]
+  - title: Heat the pan
+    timer: 3m
+    text: Heat a grill pan over high heat for about 3 min, until very hot.
+  - title: Grill
+    timer: 6m
+    text: Coat the asparagus with {oil:1} olive oil and lay it in the pan. Turn it often, for about 6 min, until golden on all sides.
+    uses: [asparagus, oil]
+  - title: Make the dressing
+    text: In a small bowl, mix the juice of the lemon ({lemon}) with the remaining {oil:4} olive oil and {garlic} finely chopped or grated garlic. Season with salt and black pepper.
+    uses: [lemon, oil, garlic, salt, bpepper]
+  - title: Dress and serve
+    text: Lay the asparagus on plates, spoon the dressing over it and grate {parmesan} Parmesan on top.
+    uses: [parmesan]
+
+notes:
+  why:
+    - Blanching and the ice bath keep the colour bright and the spears tender, and then a short grilling adds the browned flavour.
+  tips:
+    - Thick spears may need a minute longer in the boiling water. Thin ones need a minute less.
+    - Dry spears brown better, so pat them dry before they go in the pan.
+  substitutions:
+    - No grill pan? Use a heavy frying pan, or a very hot oven.
+  serving:
+    - Serve warm or at room temperature, as a side dish or a starter.
+    - Goes well with grilled fish or chicken.

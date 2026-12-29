@@ -1,0 +1,48 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's screenshots (IMG_2400, IMG_2401).
+category: vegetables
+meal: [lunch, dinner]
+servings: 4
+active_time: 15
+total_time: 25
+added: 2026-12-29
+photo: photo.jpg
+
+ingredients:
+  - id: asparagus
+    amount: 24
+    unit: pcs
+    en: asparagus spears
+    ua: спаржа
+  - id: waltsalt
+    amount: 1
+    unit: tbsp
+    scale: false
+    en: salt, for the blanching water
+    ua: сіль для води
+  - id: oil
+    amount: 5
+    unit: tbsp
+    en: olive oil
+    ua: оливкова олія
+  - id: lemon
+    amount: 1
+    unit: pcs
+    en: lemon (juice)
+    ua: лимон (сік)
+  - id: garlic
+    amount: 3
+    unit: clove
+    en: garlic
+    ua: часник
+  - id: parmesan
+    amount: 50
+    unit: g
+    en: Parmesan
+    ua: пармезан
+  - id: salt
+    en: salt
+    ua: сіль
+  - id: bpepper
+    en: freshly ground black pepper
+    ua: свіжомелений чорний перець
