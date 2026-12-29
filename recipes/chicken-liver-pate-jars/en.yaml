@@ -4,15 +4,15 @@ equipment: [Blender, Fine sieve (optional), Clean jars with lids (250 ml), Deep 
 
 steps:
   - title: Trim the liver
-    text: Cut the veins and the thin skin (membranes) off {liver} chicken liver. Pat the liver dry. This is what makes the pâté smooth and grain-free.
+    text: Cut the veins and the thin skin (membranes) off {liver} chicken liver. Pat the liver dry. This is what makes the pâté smooth, not grainy.
     uses: [liver]
   - title: Stew the onion
     timer: 10m
     text: Melt {butter} butter in a pan on medium-low heat. Add the onion, the thyme and a pinch of nutmeg. Stew gently for about 10 min until very soft.
     uses: [butter, onion, thyme, nutmeg]
   - title: Add the port
-    timer: 4m
-    text: Pour in {port} port. Simmer for 3–4 min, until most of the liquid has cooked away. Take out the thyme sprig.
+    timer: 8m
+    text: Pour in {port} port. Simmer for about 8 min, until most of the liquid has cooked away. Take out the thyme sprig.
     uses: [port]
   - title: Cool the onion
     timer: 15m
@@ -31,7 +31,7 @@ steps:
     text: Lift out one jar and push a probe thermometer into the middle of the pâté. It must show at least 74 °C. If it is lower, put the jar back for another 15 min and check again.
   - title: Cool fast
     timer: 20m
-    text: Move the jars to a bowl of cool water. Add cold water and ice a little at a time, so the glass does not crack. Dry the jars.
+    text: Move the jars to a bowl of cool water. Keep the water below the lids. Add cold water and ice a little at a time, so the glass does not crack. Dry the jars.
   - title: Chill
     timer: 4h
     text: Tighten the lids and put the jars in the fridge for at least 4 h. The pâté is best the next day.
@@ -54,6 +54,6 @@ notes:
   storage:
     - Keep the jars in the fridge at all times and eat within 5 days.
     - For longer, freeze the jars. Thaw them in the fridge overnight and eat within 2 days.
-    - Closed jars are not canned food. Do not keep them at room temperature, because low-acid meat needs a pressure canner to be safe.
+    - Closed jars are not canned food. Do not keep them at room temperature, because low-acid meat is only safe outside the fridge after pressure canning.
   nutrition:
-    - Liver is very rich in iron and vitamin A, so a spoonful or two on toast is plenty.
+    - Liver is very rich in iron and vitamin A, so a spoonful or two on toast is plenty. It is not recommended during pregnancy.
