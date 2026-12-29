@@ -1,0 +1,49 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshot (IMG_9396). Servings, pan size and thickness are not in the source; chosen.
+category: baking-desserts
+meal: [breakfast, lunch]
+servings: 2
+active_time: 10
+total_time: 30
+added: 2026-12-29
+
+ingredients:
+  - id: cottage
+    amount: 250
+    unit: g
+    en: cottage cheese
+    ua: кисломолочний сир
+  - id: cheese
+    amount: 100
+    unit: g
+    en: hard cheese, grated
+    ua: твердий сир, тертий
+  - id: eggs
+    amount: 2
+    unit: pcs
+    en: eggs
+    ua: яйця
+  - id: starch
+    amount: 1
+    unit: tbsp
+    en: starch (corn or potato)
+    ua: крохмаль
+  - id: baking
+    amount: 0.75
+    unit: tsp
+    en: baking powder
+    ua: розпушувач
+  - id: salt
+    amount: 1
+    unit: pinch
+    scale: false
+    en: salt
+    ua: сіль
+  - id: herbs
+    en: fresh herbs, chopped (optional)
+    ua: зелень, подрібнена (за бажанням)
+  - id: milk
+    amount: 3
+    unit: tbsp
+    en: milk (only if the mixture is too stiff)
+    ua: молоко (лише якщо суміш надто густа)

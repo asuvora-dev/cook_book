@@ -1,0 +1,34 @@
+title: Khachapuri without Flour
+summary: A soft cheese flatbread made from cottage cheese, hard cheese and eggs, with no flour. It cooks in one pan on very low heat, 10 minutes on each side.
+equipment: [Frying pan (about 24 cm), Baking paper, Large bowl, Grater, Flat plate for flipping]
+
+steps:
+  - title: Mix the dough
+    text: In a large bowl, mix {cottage} cottage cheese, {cheese} grated hard cheese, the eggs ({eggs}), {starch} starch, {baking} baking powder and a pinch of salt. Add chopped herbs if you like. The mixture should be thick, like dough. If it is too stiff to mix, add {milk} milk.
+    uses: [salt, herbs]
+  - title: Fill the pan
+    text: Line the frying pan with baking paper. Spread the mixture on it in an even round about 1.5 cm thick. Put the pan on the smallest heat.
+  - title: Cook the first side
+    timer: 10m
+    text: Cook for 10 min on very low heat, until the underside is golden and the top is set around the edges.
+  - title: Flip and cook the second side
+    timer: 10m
+    text: Cover the pan with a flat plate, flip the khachapuri onto it, then slide it back into the pan upside down. Cook for another 10 min on very low heat.
+  - title: Serve
+    text: Slide the khachapuri onto a board, cut it into wedges and serve warm.
+
+notes:
+  why:
+    - Eggs and starch bind the cheese, so the flatbread holds together without flour.
+    - Very low heat cooks the middle through before the outside burns.
+  tips:
+    - Keep the heat as low as it goes. Higher heat browns the outside while the middle stays wet.
+    - Baking paper in the pan makes the flip easy. Flip in one smooth move, with a plate.
+    - If the cottage cheese is very wet, drain it for a few minutes before mixing.
+  substitutions:
+    - Use any hard cheese that melts well, such as Edam or Gouda.
+    - Use cornstarch or potato starch, they work the same.
+  serving:
+    - Serve warm with sour cream, fresh tomatoes or a green salad.
+  storage:
+    - Keep in the fridge for up to 2 days. Warm in a dry pan on low heat.
