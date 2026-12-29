@@ -1,0 +1,41 @@
+title: Broccoli & Mint Soup
+summary: A quick, light green soup. Broccoli and celery are cooked for 5 minutes, then blended with fresh mint and topped with ricotta.
+equipment: [Medium pot, Stick blender, Kettle]
+
+steps:
+  - title: Prep the vegetables
+    text: Cut {broccoli} broccoli into small florets. Slice {celery} celery thinly and mince {garlic} garlic. Pick the mint leaves from the stems and keep them aside. Boil the water in a kettle.
+    uses: [broccoli, celery, garlic, mint, water]
+  - title: Soften celery and garlic
+    timer: 3m
+    text: Heat {oil} olive oil in a medium pot over medium heat. Add the celery and garlic and cook, stirring, for 2–3 min until slightly softened.
+    uses: [oil, celery, garlic]
+  - title: Cook the broccoli
+    timer: 5m
+    text: Add the broccoli and pour in {water} boiling water (or hot stock). Add {salt} salt and simmer for 5 min, until the broccoli is tender.
+    uses: [broccoli, water, salt]
+  - title: Blend with the mint
+    text: Take the pot off the heat and add the mint leaves. Blend with a stick blender until smooth. Taste and add more salt if needed.
+    uses: [mint]
+  - title: Serve
+    text: Ladle the soup into bowls and top with ricotta ({ricotta} in total).
+    uses: [ricotta]
+
+notes:
+  why:
+    - A short cook keeps the broccoli bright green and fresh tasting.
+    - Mint goes in at the end, so it flavours the soup without turning dark or bitter.
+  tips:
+    - Mint is the main flavour. Add it in two or three batches, tasting as you blend.
+    - Blend the hot soup in a tall pot, keeping the blender head under the surface to avoid splashes.
+    - Too thick? Stir in a splash of hot water. For a thicker soup, ladle out some of the liquid before blending and add it back as needed.
+  substitutions:
+    - Instead of ricotta, use cream cheese or Greek yogurt.
+    - Use hot stock instead of water for a deeper taste, and add less salt.
+  serving:
+    - Top with a mint leaf and a little black pepper.
+    - Good with toasted bread.
+  storage:
+    - Cool and refrigerate within 2 hours. Keeps 2 days in the fridge. The colour fades a little, so add fresh mint when you reheat it.
+  nutrition:
+    - About 75–80 kcal a bowl without ricotta, and about 55–70 kcal more for 40 g ricotta. An estimate.

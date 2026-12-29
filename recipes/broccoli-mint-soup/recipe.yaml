@@ -1,0 +1,49 @@
+category: soups
+meal: [lunch]
+servings: 3
+active_time: 15
+total_time: 20
+added: 2026-12-29
+photo: photo.jpg
+
+ingredients:
+  - id: oil
+    amount: 1
+    unit: tbsp
+    en: olive oil
+    ua: оливкова олія
+  - id: celery
+    amount: 100
+    unit: g
+    en: celery stalks
+    ua: селера, стебла
+  - id: garlic
+    amount: 1
+    unit: clove
+    en: garlic
+    ua: часник
+  - id: broccoli
+    amount: 300
+    unit: g
+    en: broccoli florets
+    ua: броколі, суцвіття
+  - id: water
+    amount: 600
+    unit: ml
+    en: boiling water or hot stock
+    ua: окріп або гарячий бульйон
+  - id: salt
+    amount: 0.5
+    unit: tsp
+    en: salt
+    ua: сіль
+  - id: mint
+    amount: 10
+    unit: g
+    en: fresh mint leaves
+    ua: свіжа м’ята, листя
+  - id: ricotta
+    amount: 120
+    unit: g
+    en: ricotta, for serving
+    ua: рикота, для подачі
