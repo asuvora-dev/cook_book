@@ -1,0 +1,76 @@
+category: soups
+meal: [lunch]
+servings: 4
+active_time: 20
+total_time: 140
+added: 2026-12-29
+
+ingredients:
+  - id: tomatoes
+    amount: 1000
+    unit: g
+    en: ripe tomatoes
+    ua: помідори, стиглі
+  - id: cucumber
+    amount: 200
+    unit: g
+    en: cucumber
+    ua: огірок
+  - id: pepper
+    amount: 200
+    unit: g
+    en: red sweet pepper
+    ua: червоний солодкий перець
+  - id: garlic
+    amount: 1
+    unit: clove
+    en: garlic
+    ua: часник
+  - id: bread
+    amount: 50
+    unit: g
+    en: white bread, crusts removed
+    ua: білий хліб без скоринки
+  - id: oil
+    amount: 70
+    unit: ml
+    en: olive oil
+    ua: оливкова олія
+  - id: vinegar
+    amount: 20
+    unit: ml
+    en: sherry or red wine vinegar
+    ua: хересний або червоний винний оцет
+  - id: salt
+    amount: 10
+    unit: g
+    en: salt
+    ua: сіль
+  - id: blackpepper
+    amount: 0.5
+    unit: tsp
+    en: ground black pepper
+    ua: чорний мелений перець
+  - id: sugar
+    amount: 1
+    unit: tsp
+    en: sugar, only if needed
+    ua: цукор, за потреби
+  - id: topcucumber
+    en: cucumber, finely diced, for serving
+    ua: огірок, дрібно нарізаний, для подачі
+  - id: toptomato
+    en: tomato, finely diced, for serving
+    ua: помідор, дрібно нарізаний, для подачі
+  - id: toppepper
+    en: red sweet pepper, finely diced, for serving
+    ua: червоний солодкий перець, дрібно нарізаний, для подачі
+  - id: croutons
+    en: croutons, for serving
+    ua: крутони, для подачі
+  - id: basil
+    en: fresh basil leaves, for serving
+    ua: свіжий базилік, листочки, для подачі
+  - id: topoil
+    en: olive oil, for serving
+    ua: оливкова олія, для подачі

@@ -1,0 +1,39 @@
+title: Gazpacho
+summary: A cold tomato soup you don't cook at all. Fresh vegetables and a little bread are blended smooth, chilled and served with diced vegetables, croutons and basil.
+equipment: [Large bowl or pot, Stick blender, Fine sieve (optional)]
+
+steps:
+  - title: Prep the vegetables
+    text: Cut {tomatoes} tomatoes, {cucumber} cucumber and {pepper} red pepper into rough pieces. Peel the garlic. Tear the bread into pieces.
+    uses: [tomatoes, cucumber, pepper, garlic, bread]
+  - title: Season
+    text: Put the tomatoes, cucumber, pepper and garlic in a large bowl or pot. Add {salt} salt, {blackpepper} black pepper and {vinegar} vinegar. Add {sugar} sugar only if the tomatoes taste sour.
+    uses: [tomatoes, cucumber, pepper, garlic, salt, blackpepper, vinegar, sugar]
+  - title: Blend the vegetables
+    text: Blend with a stick blender until the mixture is smooth.
+  - title: Add the bread
+    text: Add {bread} bread and blend again. The bread makes the soup thicker and gives it a smooth, velvety texture.
+  - title: Add the oil
+    text: With the blender still running, pour in {oil} olive oil in a thin stream. For an extra smooth soup, rub it through a fine sieve. If it is too thick, add a little cold water.
+    uses: [oil]
+  - title: Chill
+    timer: 2h
+    text: Cover the soup and chill it in the fridge for 2 hours, until well cold.
+  - title: Serve
+    text: Ladle the cold soup into bowls. Top with finely diced cucumber, tomato and red pepper, croutons and basil leaves. Add a few drops of olive oil.
+    uses: [topcucumber, toptomato, toppepper, croutons, basil, topoil]
+
+notes:
+  why:
+    - Bread is what makes gazpacho thick and velvety instead of watery.
+    - Pouring the oil in a thin stream while blending mixes it into the soup so it doesn't separate.
+  tips:
+    - Use really ripe tomatoes. The whole taste of the soup depends on them.
+    - Taste after blending. Add more salt or vinegar if needed, and sugar only if the tomatoes are sour.
+    - Blend in a tall bowl or pot to keep splashes off the kitchen.
+  substitutions:
+    - No sherry vinegar? Red wine vinegar works the same way.
+  serving:
+    - Serve well chilled, topped with the diced vegetables, croutons, basil and a few drops of olive oil.
+  storage:
+    - Keeps 2 days in the fridge. Stir before serving.
