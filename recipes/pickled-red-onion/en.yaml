@@ -1,0 +1,34 @@
+title: Pickled Red Onion
+summary: Crisp, sweet and sour red onion in a quick vinegar brine. Make a jar once and add it to salads, bowls, sandwiches and almost anything else.
+equipment: [Jar with a lid (about 0.7 l), Jug or bowl]
+
+steps:
+  - title: Slice the onion
+    text: Peel the onion ({onion}) and slice it thinly into half rings.
+    uses: [onion]
+  - title: Fill the jar
+    text: Put the onion, {garlic} garlic and black peppercorns into a clean jar.
+    uses: [onion, garlic, pepper]
+  - title: Make the brine
+    text: In a jug, stir together {water} hot water, {vinegar} apple cider vinegar, {sugar} sugar and {salt} salt until the sugar and salt dissolve.
+    uses: [water, vinegar, sugar, salt]
+  - title: Pour and close
+    text: Pour the brine over the onion so it is fully covered. Press the onion down gently and close the jar.
+  - title: Chill
+    timer: 2h
+    text: Put the jar in the fridge for at least 2 hours. It is even better overnight.
+  - title: Serve
+    text: Take out as much onion as you need and add it to salads, sandwiches, tacos, bowls or roasted vegetables.
+
+notes:
+  why:
+    - Hot brine softens the sharp bite of raw onion and starts the pickling. The vinegar and sugar give the sweet and sour taste.
+  tips:
+    - The source gave 70 to 100 ml of vinegar. Use less for a milder onion and more for a sharper one.
+    - Slice the onion as evenly as you can so all the pieces pickle at the same speed.
+  substitutions:
+    - White wine vinegar or rice vinegar can replace apple cider vinegar.
+  serving:
+    - Good on salads, sandwiches, burgers, tacos, grain bowls and with roasted meat or fish.
+  storage:
+    - Keeps in a closed jar in the fridge for up to 2 weeks.
