@@ -5,6 +5,7 @@ equipment: [Baking tray, Baking paper, Blender or stick blender, Grater]
 steps:
   - title: Heat the oven
     text: Heat the oven to 200 °C. Line the baking tray with baking paper. Drain the corn well and pat it dry with a paper towel.
+    uses: [corn]
   - title: Make the base
     text: Blend {corn} corn briefly into a coarse, sticky crumb. Do not make a smooth purée. Mix it with {cheese} grated mozzarella. Spread the mix on the paper in a thin, even round about 1 cm thick, and press it down firmly.
     uses: [corn, cheese]
