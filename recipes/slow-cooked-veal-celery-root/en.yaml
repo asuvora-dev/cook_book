@@ -6,7 +6,7 @@ steps:
   - title: Season the veal
     text: Heat the oven to 150 °C. Cut {veal} veal into 3–4 cm cubes and pat dry. Mix with {salt} salt and {pepper} pepper.
   - title: Cut the vegetables
-    text: Slice {onion} onions. Cut {celery} celery root into 2 cm cubes. Peel {garlic} garlic and leave the cloves whole.
+    text: Slice {onion} onions into half-rings. Cut {celery} celery root into 2 cm cubes. Peel {garlic} garlic and leave the cloves whole.
     uses: [onion, celery, garlic]
   - title: Fill the pot
     text: Put {butter} butter in the pot. Add the onions, veal, celery root and garlic. Add the allspice berries ({allspice}) and thyme sprigs ({thyme}). Mix {vinegar} vinegar with {sugar} sugar and pour it over. Stir well.
@@ -34,8 +34,8 @@ notes:
   substitutions:
     - Other meat works, but veal gets very tender.
     - No fresh thyme? Use ½ tsp of dried thyme.
-    - Sour cream goes well with it too.
   serving:
     - With mashed potatoes and pickled gherkins.
+    - Sour cream goes well with it too.
   storage:
     - Cool and keep in the fridge up to 3 days. Reheat gently.
