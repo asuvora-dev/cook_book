@@ -33,7 +33,7 @@ ingredients:
     unit: pcs
     scale: false
     en: thyme sprig (or herbs you like)
-    ua: гілочка тим’яну (або трави на ваш смак)
+    ua: гілочка чебрецю (або трави на ваш смак)
   - id: nutmeg
     amount: 1
     unit: pinch
