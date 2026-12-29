@@ -9,7 +9,7 @@ steps:
     text: Add {cottage} cottage cheese, {flour} flour, {baking_powder} baking powder and salt to taste to the whites. Mix and mash well with a spoon. If the cottage cheese is coarse and grainy, blend the mixture with a stick blender.
     uses: [cottage, flour, baking_powder, salt]
   - title: Shape the boats
-    text: Grate {sulguni} cheese. With a wet spoon, shape the dough into oval boats on the paper, with a hollow in the middle. Wet the spoon again whenever the dough sticks. Lightly grease the paper with oil if you like. Fill each hollow with grated cheese.
+    text: Lightly grease the paper with oil if you like. Grate {sulguni} sulguni. With a wet spoon, shape the dough into oval boats on the paper, one for each yolk, with a hollow in the middle. Wet the spoon again whenever the dough sticks. Fill each hollow with grated cheese.
     uses: [sulguni, oil]
   - title: Bake the boats
     timer: 25m
@@ -17,6 +17,7 @@ steps:
   - title: Add the yolks
     timer: 5m
     text: Put one yolk in the middle of each boat. Bake for 5 more min in the oven, or 1–2 min in an air fryer, until the edge of the yolk is just set and the middle is still soft.
+    uses: [eggs]
 
 notes:
   why:

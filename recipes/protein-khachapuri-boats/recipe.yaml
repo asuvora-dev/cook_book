@@ -35,8 +35,8 @@ ingredients:
   - id: sulguni
     amount: 60
     unit: g
-    en: sulguni or another melting cheese, grated
-    ua: сулугуні або інший сир, що плавиться, тертий
+    en: sulguni or another melting cheese
+    ua: сулугуні або інший сир, що плавиться
   - id: oil
     en: vegetable oil, for greasing
     ua: олія для змащування
