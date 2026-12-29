@@ -1,0 +1,31 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: drinks
+servings: 4
+active_time: 10
+total_time: 40
+added: 2026-12-29
+
+ingredients:
+  - id: water
+    amount: 1
+    unit: l
+    en: cold water
+    ua: холодна вода
+  - id: orange
+    amount: 60
+    unit: g
+    en: orange segments
+    ua: часточки апельсина
+  - id: grapefruit
+    amount: 60
+    unit: g
+    en: grapefruit segments
+    ua: часточки грейпфрута
+  - id: rosemary
+    amount: 1
+    unit: pcs
+    en: fresh rosemary (sprigs)
+    ua: свіжий розмарин (гілочок)
+  - id: ice
+    en: ice cubes, to serve
+    ua: лід, для подачі
