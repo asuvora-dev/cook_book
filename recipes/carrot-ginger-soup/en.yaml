@@ -4,14 +4,16 @@ equipment: [Large pot (3 l), Stick blender or blender]
 
 steps:
   - title: Prep the vegetables
-    text: "Peel the carrots and slice them ({carrots}). Peel and dice the small potato (pieces: {potato}). Grate {ginger} fresh ginger."
+    text: "Peel the carrots and slice them ({carrots}). Peel and dice the potato ({potato} small). Grate {ginger} fresh ginger."
     uses: [carrots, potato, ginger]
   - title: Soften carrots and potato
     timer: 6m
     text: Heat {oil} olive oil in a large pot over medium heat. Add the carrots and potato and cook for 6 min, stirring now and then.
+    uses: [oil, carrots, potato]
   - title: Add ginger and cumin
     timer: 1m
     text: Add the ginger and {cumin} cumin. Cook for 1 more min, stirring, until it smells good.
+    uses: [ginger, cumin]
   - title: Simmer in the stock
     timer: 20m
     text: Pour in {stock} stock and bring to a boil. Reduce the heat and simmer for about 20 min, until the vegetables are soft.
