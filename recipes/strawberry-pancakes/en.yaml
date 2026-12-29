@@ -1,0 +1,38 @@
+title: Strawberry Pancakes
+summary: Thick, fluffy pancakes with mashed strawberries in the batter. Best when strawberries are in season.
+equipment: [Non-stick frying pan with a lid, Large bowl, Small bowl, Sieve, Fork, Spatula, Pastry brush]
+
+steps:
+  - title: Mash the strawberries
+    text: Hull the strawberries and put them in a large bowl with {sugar} sugar. Mash with a fork into a rough purée with a few small pieces left.
+    uses: [strawberries, sugar]
+  - title: Wet mix
+    text: Add {yogurt} yogurt, the eggs ({eggs}) and {salt} salt to the bowl. Stir until even.
+    uses: [yogurt, eggs, salt]
+  - title: Add the dry ingredients
+    text: Mix {flour} flour with {bp} baking powder and sift it into the bowl. Stir just until no dry flour is left. The batter should be thick and fall off the spoon in a lump.
+    uses: [flour, bp]
+  - title: Cook the first side
+    timer: 4m
+    text: Heat a non-stick pan on very low heat and brush it lightly with oil. Spoon in the batter, about 4 tbsp for each pancake, and leave space between them. Cover and cook for 4 min, until the edges are set.
+    uses: [oil]
+  - title: Flip and finish
+    timer: 3m
+    text: Flip the pancakes and cook for 3 min more, covered, until they are done in the middle. Cook the rest of the batter the same way, brushing the pan with a little oil between batches. Serve hot.
+    uses: [oil]
+
+notes:
+  why:
+    - Very low heat is what makes them cook through before the outside burns. The strawberry sugar browns fast on a hot pan.
+    - Room temperature ingredients mix evenly, and the baking powder works better in a batter that is not cold.
+  tips:
+    - Take the eggs and yogurt out of the fridge about 30 min before you start.
+    - If the batter is too runny to hold its shape, stir in a spoon of flour. If it is too stiff, add a spoon of yogurt.
+    - Test with one small pancake first, then adjust the heat.
+  substitutions:
+    - Frozen strawberries work out of season. Thaw them, drain the extra juice and mash as usual.
+    - Add about a third more sugar for sweeter pancakes.
+  serving:
+    - Best hot, with a scoop of ice cream and a few fresh strawberries.
+  storage:
+    - Keeps 2 days in the fridge in a closed box. Warm in a dry pan or toaster.

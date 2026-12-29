@@ -1,0 +1,50 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: baking-desserts
+meal: [breakfast, snack]
+servings: 4   # about 12 small pancakes
+active_time: 30
+total_time: 40
+added: 2026-12-29
+photo: photo.jpg
+
+ingredients:
+  - id: strawberries
+    amount: 180
+    unit: g
+    en: fresh strawberries
+    ua: свіжа полуниця
+  - id: sugar
+    amount: 3
+    unit: tbsp
+    en: sugar
+    ua: цукор
+  - id: salt
+    amount: 0.25
+    unit: tsp
+    en: salt
+    ua: сіль
+  - id: yogurt
+    amount: 180
+    unit: g
+    en: thick Greek yogurt
+    ua: густий грецький йогурт
+  - id: eggs
+    amount: 3
+    unit: pcs
+    en: eggs
+    ua: яйця
+  - id: flour
+    amount: 200
+    unit: g
+    en: plain wheat flour
+    ua: пшеничне борошно
+  - id: bp
+    amount: 1.5
+    unit: tsp
+    en: baking powder
+    ua: розпушувач
+  - id: oil
+    amount: 1
+    unit: tbsp
+    en: neutral oil, for the pan
+    ua: нейтральна олія, для сковорідки
