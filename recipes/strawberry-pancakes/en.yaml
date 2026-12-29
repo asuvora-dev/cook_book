@@ -1,6 +1,6 @@
 title: Strawberry Pancakes
 summary: Thick, fluffy pancakes with mashed strawberries in the batter. Best when strawberries are in season.
-equipment: [Non-stick frying pan with a lid, Large bowl, Fork, Spatula, Pastry brush]
+equipment: [Non-stick frying pan with a lid, Large bowl, Small bowl, Sieve, Fork, Spatula, Pastry brush]
 
 steps:
   - title: Mash the strawberries
@@ -13,12 +13,13 @@ steps:
     text: Mix {flour} flour with {bp} baking powder and sift it into the bowl. Stir just until no dry flour is left. The batter should be thick and fall off the spoon in a lump.
     uses: [flour, bp]
   - title: Cook the first side
-    timer: 3m
-    text: Heat a non-stick pan on very low heat and brush it lightly with oil. Spoon in the batter, about 2 tbsp for each pancake, and leave space between them. Cover and cook for 3 min, until the edges are set.
+    timer: 4m
+    text: Heat a non-stick pan on very low heat and brush it lightly with oil. Spoon in the batter, about 4 tbsp for each pancake, and leave space between them. Cover and cook for 4 min, until the edges are set.
     uses: [oil]
   - title: Flip and finish
-    timer: 2m
-    text: Flip the pancakes and cook for 2 min more, covered, until they are done in the middle. Cook the rest of the batter the same way, brushing the pan with a little oil between batches. Serve hot.
+    timer: 3m
+    text: Flip the pancakes and cook for 3 min more, covered, until they are done in the middle. Cook the rest of the batter the same way, brushing the pan with a little oil between batches. Serve hot.
+    uses: [oil]
 
 notes:
   why:
@@ -30,7 +31,7 @@ notes:
     - Test with one small pancake first, then adjust the heat.
   substitutions:
     - Frozen strawberries work out of season. Thaw them, drain the extra juice and mash as usual.
-    - Use 4 tbsp sugar for a sweeter pancake.
+    - Add about a third more sugar for sweeter pancakes.
   serving:
     - Best hot, with a scoop of ice cream and a few fresh strawberries.
   storage:
