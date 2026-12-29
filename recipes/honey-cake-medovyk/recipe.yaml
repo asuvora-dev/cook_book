@@ -1,0 +1,62 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshots (IMG_9292, IMG_9293).
+category: baking-desserts
+meal: [snack]
+servings: 12         # our estimate, source gives none (one 30 x 40 cm tray, 4 layers)
+active_time: 45
+total_time: 335      # 45 min active + 15 min baking + 30 min cooling + 4 h in the fridge, rounded
+added: 2026-12-29
+photo: photo.jpg
+
+ingredients:
+  - id: butter
+    amount: 200
+    unit: g
+    en: butter
+    ua: вершкове масло
+  - id: honey
+    amount: 180
+    unit: g
+    en: honey
+    ua: мед
+  - id: soda
+    amount: 1
+    unit: tsp
+    en: baking soda
+    ua: сода
+  - id: eggs
+    amount: 4
+    unit: pcs
+    en: eggs
+    ua: яйця
+  - id: sugar
+    amount: 200
+    unit: g
+    en: sugar
+    ua: цукор
+  - id: salt
+    amount: 1
+    unit: pinch
+    scale: false
+    en: salt
+    ua: сіль
+  - id: flour
+    amount: 300
+    unit: g
+    en: plain flour
+    ua: борошно
+  - id: cream
+    amount: 300
+    unit: ml
+    en: cold whipping cream (33–36% fat)
+    ua: холодні жирні вершки для збивання (33–36%)
+  - id: sour
+    amount: 400
+    unit: g
+    en: thick sour cream, cold
+    ua: густа холодна сметана
+  - id: icing
+    amount: 150
+    unit: g
+    en: icing sugar
+    ua: цукрова пудра

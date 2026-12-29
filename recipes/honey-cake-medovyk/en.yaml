@@ -1,0 +1,46 @@
+title: Honey Cake (Medovyk)
+summary: A quick honey cake. The thin honey sponge is baked in one tray in 15 minutes, cut into four layers and stacked with a light sour cream and whipped cream filling.
+equipment: [Saucepan, 2 large bowls, Hand mixer, Baking tray (about 30 × 40 cm), Baking paper, Long knife]
+
+steps:
+  - title: Get ready
+    text: Heat the oven to 180 °C and line the baking tray with baking paper.
+  - title: Heat the honey base
+    timer: 5m
+    text: In a saucepan, combine {honey} honey and {butter} butter. Heat over medium heat, stirring all the time, until the butter melts. Add {soda} baking soda and stir quickly. The mass foams and turns amber. Take it off the heat and leave it while you beat the eggs.
+    uses: [honey, butter, soda]
+  - title: Beat the eggs
+    timer: 5m
+    text: In a large bowl, beat the eggs ({eggs}) with {sugar} sugar and a pinch of salt until pale and fluffy.
+    uses: [eggs, sugar, salt]
+  - title: Make the batter
+    text: Add {flour} flour a little at a time and fold it in gently. Check that the honey mass is warm, not hot, so it does not cook the eggs. Pour it in in a thin stream, stirring, until the batter is smooth and runny.
+    uses: [flour]
+  - title: Bake the sheet
+    timer: 12m
+    text: Pour the batter onto the lined tray and level it. Bake at 180 °C for 12–15 min, until golden and springy.
+  - title: Cool and cut
+    timer: 30m
+    text: Let the sheet cool for about 15 min. Cut it into 2 equal pieces, then cut each piece in half again to get 4 layers. Let the 4 layers cool completely before adding the cream.
+  - title: Make the cream
+    text: Whip the cold cream ({cream}) with {icing} icing sugar until it holds soft peaks. Add {sour} sour cream and fold in gently until smooth.
+    uses: [cream, icing, sour]
+  - title: Build the cake
+    text: Put one layer on a plate and spread it with cream. Repeat with the other layers. Cover the top and sides with the rest of the cream.
+  - title: Let it soak
+    timer: 4h
+    text: Cover the cake and chill it for at least 4 h, so the layers soften and soak up the cream.
+
+notes:
+  why:
+    - The baking soda reacts with the hot honey and butter, so the sponge turns soft and light.
+    - Time in the fridge lets the layers soak up the cream and turn tender.
+  tips:
+    - Use cold cream, cold sour cream and a cold bowl. Warm cream will not whip.
+    - Spread the batter to an even thickness, right into the corners, so the sheet bakes evenly.
+    - Watch the edges near the end of baking. A thin sheet browns fast.
+    - For a double batch, bake two trays.
+  serving:
+    - Cut into squares and serve with tea or coffee.
+  storage:
+    - Keep covered in the fridge for up to 4 days.
