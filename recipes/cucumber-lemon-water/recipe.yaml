@@ -1,0 +1,28 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: drinks
+servings: 4
+active_time: 5
+total_time: 25
+added: 2026-12-29
+
+ingredients:
+  - id: water
+    amount: 1
+    unit: l
+    en: cold water
+    ua: холодна вода
+  - id: cucumber
+    amount: 0.5
+    unit: pcs
+    en: cucumber
+    ua: огірок
+  - id: lemon
+    amount: 4
+    unit: slice
+    en: lemon
+    ua: лимон
+  - id: mint
+    amount: 8
+    unit: pcs
+    en: fresh mint leaves
+    ua: листочків свіжої м’яти
