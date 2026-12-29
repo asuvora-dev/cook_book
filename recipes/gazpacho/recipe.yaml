@@ -24,8 +24,8 @@ ingredients:
   - id: garlic
     amount: 1
     unit: clove
-    en: garlic, large clove
-    ua: часник, великий зубчик
+    en: garlic, large
+    ua: часник, великий
   - id: bread
     amount: 50
     unit: g
