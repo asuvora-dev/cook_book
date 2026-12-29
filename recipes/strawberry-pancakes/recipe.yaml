@@ -5,6 +5,7 @@ servings: 4   # about 12 small pancakes
 active_time: 30
 total_time: 40
 added: 2026-12-29
+photo: photo.jpg
 
 ingredients:
   - id: strawberries
