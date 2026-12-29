@@ -1,0 +1,74 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshot (IMG_5141).
+category: vegetables
+meal: [lunch, dinner]
+servings: 4
+active_time: 25
+total_time: 75
+added: 2026-12-29
+photo: photo.jpg
+
+ingredients:
+  - id: zucchini
+    amount: 1000
+    unit: g
+    en: zucchini
+    ua: кабачки
+  - id: salt
+    amount: 1.5
+    unit: tsp
+    en: salt
+    ua: сіль
+  - id: oil
+    amount: 1
+    unit: tbsp
+    en: olive oil
+    ua: оливкова олія
+  - id: paprika
+    amount: 1
+    unit: tsp
+    en: paprika
+    ua: паприка
+  - id: garlicpowder
+    amount: 1
+    unit: tsp
+    en: garlic powder
+    ua: сухий часник
+  - id: bpepper
+    en: black pepper
+    ua: чорний перець
+  - id: yogurt
+    amount: 150
+    unit: g
+    en: Greek yogurt or sour cream
+    ua: грецький йогурт або сметана
+  - id: dijon
+    amount: 1
+    unit: tbsp
+    en: Dijon mustard
+    ua: дижонська гірчиця
+  - id: garlic
+    amount: 3
+    unit: clove
+    en: garlic, minced
+    ua: часник, подрібнений
+  - id: lemon
+    amount: 1
+    unit: tbsp
+    en: lemon juice
+    ua: лимонний сік
+  - id: dill
+    amount: 10
+    unit: g
+    en: fresh dill, finely chopped
+    ua: свіжий кріп, дрібно нарізаний
+  - id: parsley
+    amount: 10
+    unit: g
+    en: fresh parsley, finely chopped
+    ua: свіжа петрушка, дрібно нарізана
+  - id: parmesan
+    amount: 30
+    unit: g
+    en: Parmesan, thinly sliced (optional)
+    ua: пармезан слайсами (за бажанням)
