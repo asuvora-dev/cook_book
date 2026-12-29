@@ -14,8 +14,8 @@ steps:
   - title: Add the bread
     text: Add {bread} bread and blend again. The bread makes the soup thicker and gives it a smooth, velvety texture.
   - title: Add the oil
-    text: With the blender still running, pour in {oil} olive oil in a thin stream. For an extra smooth soup, rub it through a fine sieve. If it is too thick, add a little cold water.
-    uses: [oil]
+    text: With the blender still running, pour in {oil} olive oil in a thin stream. For an extra smooth soup, rub it through a fine sieve. If it is too thick, add {water} cold water.
+    uses: [oil, water]
   - title: Chill
     timer: 2h
     text: Cover the soup and chill it in the fridge for 2 hours, until well cold.

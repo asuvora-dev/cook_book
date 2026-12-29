@@ -24,8 +24,8 @@ ingredients:
   - id: garlic
     amount: 1
     unit: clove
-    en: garlic
-    ua: часник
+    en: garlic, large clove
+    ua: часник, великий зубчик
   - id: bread
     amount: 50
     unit: g
@@ -56,6 +56,11 @@ ingredients:
     unit: tsp
     en: sugar, only if needed
     ua: цукор, за потреби
+  - id: water
+    amount: 50
+    unit: ml
+    en: cold water, only if the soup is too thick
+    ua: холодна вода, лише якщо суп надто густий
   - id: topcucumber
     en: cucumber, finely diced, for serving
     ua: огірок, дрібно нарізаний, для подачі
