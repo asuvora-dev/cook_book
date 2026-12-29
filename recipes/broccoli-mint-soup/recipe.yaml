@@ -15,7 +15,7 @@ ingredients:
     amount: 100
     unit: g
     en: celery stalks
-    ua: селер, стебла
+    ua: селера, стебла
   - id: garlic
     amount: 1
     unit: clove
