@@ -1,0 +1,43 @@
+title: Okroshka on Kefir
+summary: A cold summer soup of kefir and water with potatoes, eggs, radishes, cucumber, sausage and fresh herbs. Chop, mix and chill.
+equipment: [Large pot, Small pot, Knife, Large bowl or pot (3 l)]
+
+steps:
+  - title: Boil the potatoes
+    timer: 25m
+    text: Wash the potatoes ({potatoes}) and boil them in their skins in salted water, until a knife slides in easily.
+    uses: [potatoes, salt]
+  - title: Boil the eggs
+    timer: 10m
+    text: While the potatoes cook, put the eggs ({eggs}) into a small pot of boiling water and cook them until hard. When the timer ends, move the eggs to cold water at once.
+    uses: [eggs]
+  - title: Cool and peel
+    timer: 15m
+    text: Drain the potatoes and let the potatoes and eggs cool. Then peel both.
+    uses: [potatoes, eggs]
+  - title: Chop everything
+    text: Cut the potatoes, eggs, cucumber ({cucumber}) and sausage ({sausage}) into small cubes. Slice the radishes ({radish}) into thin half-circles. Chop the dill ({dill}) and the green onions ({greenonion}).
+    uses: [potatoes, eggs, cucumber, sausage, radish, dill, greenonion]
+  - title: Mix the soup
+    text: In a large bowl or pot, stir {kefir} kefir with {water} water. Add all the chopped food. Season with salt, black pepper and a pinch of sugar, and stir.
+    uses: [kefir, water, salt, pepper, sugar]
+  - title: Chill and serve
+    timer: 1h
+    text: Cover and chill in the fridge for at least 1 hour. Taste, adjust the salt, and serve cold with sour cream or mayonnaise to taste.
+    uses: [sourcream, mayo, salt]
+
+notes:
+  why:
+    - Kefir thinned with water makes a light, tangy base that suits hot days.
+    - A tiny pinch of sugar softens the sourness of the kefir without making the soup sweet.
+  tips:
+    - Chill the kefir and water first, and let the potatoes and eggs cool fully, so the soup is cold from the start.
+    - Taste after chilling. Cold dulls the salt, so you may need a little more.
+    - Cut everything to a similar small size, so each spoonful has a bit of everything.
+  substitutions:
+    - Use smoked sausage for a stronger taste, or boiled sausage for a milder one.
+    - No kefir? Thin plain yogurt with a little extra water.
+  serving:
+    - Add a spoon of sour cream or mayonnaise to each bowl, and serve with dark bread.
+  storage:
+    - Keeps 1 day in the fridge, covered. The vegetables soften over time.
