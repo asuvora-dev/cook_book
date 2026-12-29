@@ -14,7 +14,7 @@ ingredients:
     unit: pcs
     en: asparagus spears
     ua: спаржа
-  - id: waltsalt
+  - id: watersalt
     amount: 1
     unit: tbsp
     scale: false

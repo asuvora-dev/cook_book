@@ -4,8 +4,8 @@ equipment: [Pot, Large bowl for ice water, Grill pan, Small bowl, Grater]
 
 steps:
   - title: Prepare the ice water
-    text: Fill a large bowl with cold water and plenty of ice. Bring a pot of water to the boil and add {waltsalt} salt. Snap or cut off the tough ends of the asparagus ({asparagus}).
-    uses: [waltsalt, asparagus]
+    text: Fill a large bowl with cold water and plenty of ice. Bring a pot of water to the boil and add {watersalt} salt. Snap or cut off the tough ends of the asparagus ({asparagus}).
+    uses: [watersalt, asparagus]
   - title: Blanch
     timer: 3m
     text: Put the asparagus in the boiling water for about 3 min, until bright green and just tender.
@@ -19,7 +19,7 @@ steps:
     text: Heat a grill pan over high heat for about 3 min, until very hot.
   - title: Grill
     timer: 6m
-    text: Coat the asparagus with {oil:1} olive oil and lay it in the pan. Turn it often, for about 6 min, until golden on all sides.
+    text: Coat the asparagus with {oil:1} olive oil and lay it in the pan in a single layer (in batches if it does not all fit). Turn it often, for about 6 min per batch, until golden on all sides.
     uses: [asparagus, oil]
   - title: Make the dressing
     text: In a small bowl, mix the juice of the lemon ({lemon}) with the remaining {oil:4} olive oil and {garlic} finely chopped or grated garlic. Season with salt and black pepper.
