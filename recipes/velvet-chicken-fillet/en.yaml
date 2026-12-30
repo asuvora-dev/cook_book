@@ -1,0 +1,38 @@
+title: Velvet Chicken Fillet
+summary: Soft, juicy chicken pieces in a thin starch coating, browned hard and finished in a sweet-salty soy, honey and sesame sauce.
+equipment: [Large frying pan (two if you can), Lid, Small bowl]
+
+steps:
+  - title: Cut the chicken
+    text: Cut {chicken} chicken fillet into small pieces and put them in a bowl.
+    uses: [chicken]
+  - title: Marinate
+    timer: 30m
+    text: Add the egg white ({eggwhite}), {soy:1} soy sauce, {vinegar:1} apple cider vinegar, {starch} starch and black pepper to taste. Mix well and leave for 30 min.
+    uses: [eggwhite, soy, vinegar, starch, pepper]
+  - title: Mix the sauce
+    text: While the chicken marinates, stir together {soy:4} soy sauce, {honey} honey, {vinegar:1} apple cider vinegar and {sesame} sesame seeds in a small bowl.
+    uses: [soy, honey, vinegar, sesame]
+  - title: Heat the pan
+    text: Heat the frying pan really well. Pour in {oil} oil.
+    uses: [oil]
+  - title: Brown the chicken
+    timer: 6m
+    text: Fry the pieces on both sides over high heat until golden. Do not cover the pan.
+  - title: Add the sauce
+    timer: 3m
+    text: Lower the heat and pour the sauce over the chicken. Stir and cook for about 3 min.
+  - title: Cover and finish
+    timer: 5m
+    text: Cover with a lid and cook a few more minutes. Check often so the sauce does not burn. The chicken is ready when it is white all the way through.
+
+notes:
+  tips:
+    - Mom’s page gives 500–600 g of fillet and 4–5 tbsp of oil. The recipe is set for 3 servings.
+    - The pan must be very hot before the chicken goes in, and the lid stays off while it browns. The lid goes on only at the end.
+    - Fry in two pans so the pieces do not crowd. You can combine everything in one pan at the end.
+    - Keep an eye on it under the lid. It cooks fast.
+  serving:
+    - Goes well with rice or buckwheat and fresh vegetables.
+  storage:
+    - Keep in the fridge for up to 2 days. Warm gently in a pan.
