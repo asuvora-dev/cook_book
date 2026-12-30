@@ -1,0 +1,29 @@
+title: Homemade Lemonade
+summary: Fresh lemon and lime juice with zest, icing sugar and plenty of mint, topped up with cold water and ice. A refreshing drink for adults and kids. Makes about 4 glasses.
+equipment: [Large jug (about 2 l), Juicer, Fine grater, Wooden spoon or muddler]
+
+steps:
+  - title: Zest and juice the citrus
+    text: Finely grate the zest of the lemons ({lemon}) and the lime ({lime}) into a large jug. Then squeeze the juice of all the fruit into the jug.
+    uses: [lemon, lime]
+  - title: Add the sugar and half the mint
+    text: Add {sugar} icing sugar and {mint:15} mint to the jug.
+    uses: [sugar, mint]
+  - title: Bruise the mint
+    text: Gently crush the mint with a wooden spoon or muddler, just enough to release its juice. Don’t mash it to a pulp.
+  - title: Stir until the sugar dissolves
+    timer: 2m
+    text: Stir well until all the sugar has dissolved. Taste it and add a little more sugar if you like it sweeter.
+  - title: Top up and serve
+    text: Add {ice} ice, {water} cold water and the remaining {mint:15} mint. Stir and serve straight away.
+    uses: [ice, water, mint]
+
+notes:
+  why:
+    - Crushing the mint a little releases its flavour into the juice, so the whole jug tastes of mint.
+    - Icing sugar dissolves quickly in cold juice, so there is no need to make a syrup.
+  tips:
+    - Roll the lemons on the counter before cutting them. They give more juice.
+    - Wash the fruit well before grating the zest.
+  serving:
+    - Serve in tall glasses with extra ice and a mint sprig.
