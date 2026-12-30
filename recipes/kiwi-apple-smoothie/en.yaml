@@ -1,0 +1,23 @@
+title: Kiwi & Apple Smoothie
+summary: A bright green smoothie of ripe kiwi and a little apple, blended until smooth. Two glasses, ready in 10 minutes.
+equipment: [Blender, Knife, Cutting board]
+
+steps:
+  - title: Prepare the kiwi
+    text: Peel {kiwi} kiwi and cut it into large pieces. Keep a few thin slices aside for decoration.
+  - title: Prepare the apple
+    text: Peel {apple} apple and cut out the core. Cut the apple into small cubes.
+  - title: Blend
+    timer: 1m
+    text: Put the kiwi pieces and apple cubes into the blender. Blend until completely smooth.
+    uses: [kiwi, apple]
+  - title: Serve
+    text: Pour the smoothie into glasses and put a kiwi slice on top of each.
+
+notes:
+  tips:
+    - Drink it soon after blending. The apple darkens slowly and the smoothie thickens as it stands.
+  serving:
+    - Serve cold. Chill the fruit first if you like it colder.
+  nutrition:
+    - About 48 kcal per 100 g.
