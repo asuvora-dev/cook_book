@@ -50,7 +50,7 @@ One folder: `recipes/<slug>/` with `recipe.yaml`, `en.yaml`, `ua.yaml` (format: 
 - Anna's own photo first.
 - Otherwise Claude makes one with an AI image tool. No stock photos and no photos from other websites.
 - It must match the recipe: the right dish, shape and main ingredients, and no main ingredient the recipe doesn't have. Garnish and props may differ.
-- Same look every time: light wooden table, speckled cream ceramic, soft window light, seen from about 45 degrees. No text, no people.
+- Same look every time: light wooden table, speckled cream ceramic (clear glass for cold drinks), soft window light, seen from about 45 degrees. No text, no people.
 - Claude sends Anna the photo file. Nothing is used before she says yes.
 - Saved in the repo as `recipes/<slug>/photo.jpg`, about 1200 px wide, landscape 4:3 (crop tall photos). Never linked from another site. No credit line needed.
 - Second picture (e.g. a card with the written recipe): save it as `written.jpg`, add `extra_photo: written.jpg`. It is shown whole, after the steps, in both languages, so don't crop it to 4:3. First cut off phone screenshot leftovers (status bar, buttons) if no text is lost. Keep it about 1300 px wide so small text stays readable.
