@@ -6,6 +6,7 @@ servings: 3          # page gives no servings; our estimate (about 180 g fillet 
 active_time: 25
 total_time: 55
 added: 2026-12-30
+photo: photo.jpg
 
 ingredients:
   - id: chicken
