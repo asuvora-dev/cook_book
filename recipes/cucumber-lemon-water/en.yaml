@@ -1,0 +1,25 @@
+title: Cucumber & Lemon Water
+summary: Light, fresh water with cucumber, lemon and mint. No sugar. Ready after a 20 minute rest.
+equipment: [Jug or large jar, Sharp knife, Cutting board]
+
+steps:
+  - title: Slice the fruit
+    text: Wash the cucumber and the lemon. Cut the cucumber ({cucumber}) into thin rounds and the lemon into thin slices ({lemon}).
+    uses: [cucumber, lemon]
+  - title: Fill the jug
+    text: Put the cucumber, the lemon and the mint leaves ({mint}) in a jug. Pour in {water} cold water.
+    uses: [cucumber, lemon, mint, water]
+  - title: Let it rest
+    timer: 20m
+    text: Leave it for 20 to 30 minutes. Taste after 20 minutes and leave it longer if you want more flavour.
+  - title: Serve
+    text: Stir and pour into glasses. You get a light, fresh drink with no sugar.
+
+notes:
+  why:
+    - Thin slices give more flavour in less time.
+  tips:
+    - Gently press the mint leaves with your fingers before you add them. They give more aroma.
+    - Serve cold. Add ice cubes to the glasses if you like.
+  storage:
+    - Keep it in the fridge and drink it within a day.
