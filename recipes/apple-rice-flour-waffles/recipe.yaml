@@ -1,9 +1,9 @@
 # Shared data for both languages. See recipes/README.md for every field.
 category: baking-desserts
 meal: [breakfast, snack]
-servings: 2   # about 4 small waffles
+servings: 2   # about 6 small waffles
 active_time: 15
-total_time: 30
+total_time: 35
 added: 2026-12-30
 
 ingredients:
