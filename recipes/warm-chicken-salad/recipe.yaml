@@ -1,5 +1,5 @@
 # Shared data for both languages. See recipes/README.md for every field.
-# From Anna's Instagram screenshots (IMG_9569, IMG_9570). Photo: Anna's IMG_9853 (does not match exactly).
+# From Anna's Instagram screenshots (IMG_9569, IMG_9570).
 category: meat-poultry
 meal: [lunch, dinner]
 servings: 2          # source gives no servings; our estimate
