@@ -17,8 +17,8 @@ ingredients:
   - id: onion
     amount: 350
     unit: g
-    en: onion
-    ua: цибуля
+    en: onion (1 large)
+    ua: цибуля (1 велика)
   - id: eggs
     amount: 2
     unit: pcs
@@ -74,4 +74,4 @@ ingredients:
     ua: розм’якшене вершкове масло (за бажанням)
   - id: extra
     en: extra milk or cream, only if the mince is too firm (optional)
-    ua: ще молоко або вершки, лише якщо фарш щільний (за бажанням)
+    ua: ще молоко або вершки, лише якщо фарш густий (за бажанням)
