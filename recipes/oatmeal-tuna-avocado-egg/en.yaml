@@ -13,23 +13,24 @@ steps:
   - title: Warm the garlic
     timer: 1m
     text: While the oats cook, warm {oil} olive oil in a small pan on low heat. Add the garlic and cook for 1 min, until it smells sweet but is not brown. Take the pan off the heat.
-    uses: [oil]
+    uses: [oil, garlic]
   - title: Poach the eggs
     timer: 3m
     text: Bring a small pot of water to a gentle simmer. Crack each egg ({eggs}) into a cup, then slide it carefully into the water. Cook for 3 min, until the white is set and the yolk is still runny. Lift out with a slotted spoon and drain on a paper towel.
     uses: [eggs]
   - title: Build the bowls
     text: Divide the oatmeal between bowls. Top with the tuna, avocado and a poached egg. Spoon the garlic oil over the top, then add pepper and Parmesan if you like. Serve at once.
-    uses: [pepper, parmesan]
+    uses: [oats, tuna, avocado, eggs, garlic, oil, pepper, parmesan]
 
 notes:
   why:
-    - Oats cooked in salted water taste like a savoury porridge, which pairs well with tuna and avocado.
+    - Oats cooked in salted water turn savoury, so they pair well with tuna and avocado.
     - The runny yolk works as a sauce for the whole bowl.
   tips:
     - Break the tuna into flakes with a fork before you add it.
     - Poach the eggs in batches if your pot is small. Keep the first ones warm in a bowl of warm water.
     - For a looser oatmeal, stir in a splash of hot water at the end.
+    - The yolk stays runny. For small children, pregnant women, older people and anyone with a weak immune system, cook the eggs until the yolk is firm.
   substitutions:
     - Use tuna in water for a lighter bowl, or in olive oil for a richer one.
     - A fried or soft-boiled egg works if you do not want to poach.
