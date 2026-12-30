@@ -5,6 +5,7 @@ servings: 2   # about 6 small waffles
 active_time: 15
 total_time: 35
 added: 2026-12-30
+photo: photo.jpg
 
 ingredients:
   - id: apples
