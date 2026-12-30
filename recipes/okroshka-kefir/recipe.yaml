@@ -1,0 +1,74 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's screenshot (IMG_2326). Servings, times, radish/cucumber/dill/onion weights and the egg time are our estimates.
+category: soups
+meal: [lunch, dinner]
+servings: 4          # not in the source; our estimate
+active_time: 35
+total_time: 130
+added: 2026-12-29
+photo: photo.jpg
+
+ingredients:
+  - id: potatoes
+    amount: 4
+    unit: pcs
+    en: medium potatoes
+    ua: картопля середнього розміру
+  - id: eggs
+    amount: 5
+    unit: pcs
+    en: eggs
+    ua: яйця
+  - id: radish
+    amount: 100
+    unit: g
+    en: radishes
+    ua: редиска
+  - id: cucumber
+    amount: 250
+    unit: g
+    en: fresh cucumber
+    ua: свіжий огірок
+  - id: sausage
+    amount: 300
+    unit: g
+    en: smoked or boiled sausage
+    ua: копчена або варена ковбаса
+  - id: kefir
+    amount: 500
+    unit: ml
+    en: kefir
+    ua: кефір
+  - id: water
+    amount: 600
+    unit: ml
+    en: boiled cooled water or still mineral water
+    ua: кип’ячена охолоджена або негазована мінеральна вода
+  - id: dill
+    amount: 30
+    unit: g
+    en: dill
+    ua: кріп
+  - id: greenonion
+    amount: 40
+    unit: g
+    en: green onions
+    ua: зелена цибуля
+  - id: sugar
+    amount: 1
+    unit: pinch
+    scale: false
+    en: sugar
+    ua: цукор
+  - id: salt
+    en: salt
+    ua: сіль
+  - id: pepper
+    en: black pepper
+    ua: чорний перець
+  - id: sourcream
+    en: sour cream, for serving
+    ua: сметана, для подачі
+  - id: mayo
+    en: mayonnaise, for serving
+    ua: майонез, для подачі
