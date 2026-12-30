@@ -1,0 +1,58 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshot (IMG_1814). Source had no amounts, so amounts are our estimates.
+category: vegetables
+meal: [lunch, snack]
+servings: 2
+active_time: 25
+total_time: 30
+
+ingredients:
+  - id: eggplant
+    amount: 300
+    unit: g
+    en: eggplant, cut into small cubes
+    ua: баклажан, нарізаний маленькими кубиками
+  - id: pepper
+    amount: 1
+    unit: pcs
+    en: bell pepper, cut a little bigger
+    ua: солодкий перець, нарізаний трохи крупніше
+  - id: oil
+    amount: 2
+    unit: tbsp
+    en: olive oil for the vegetables
+    ua: оливкова олія для овочів
+  - id: garlic
+    amount: 2
+    unit: clove
+    en: garlic, minced
+    ua: часник, подрібнений
+  - id: basil
+    amount: 1
+    unit: tsp
+    en: dried basil
+    ua: сушений базилік
+  - id: oregano
+    amount: 1
+    unit: tsp
+    en: dried oregano
+    ua: сушений орегано
+  - id: salt
+    en: salt
+    ua: сіль
+  - id: bpepper
+    en: black pepper
+    ua: чорний перець
+  - id: bread
+    amount: 4
+    unit: slice
+    en: ciabatta, sliced
+    ua: чіабата, нарізана
+  - id: breadoil
+    amount: 1
+    unit: tbsp
+    en: olive oil for the bread
+    ua: оливкова олія для хліба
+  - id: freshbasil
+    en: fresh basil (optional)
+    ua: свіжий базилік (за бажанням)
