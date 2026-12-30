@@ -1,0 +1,30 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: drinks
+servings: 1
+active_time: 5
+total_time: 25
+added: 2026-12-30
+photo: photo.jpg
+
+ingredients:
+  - id: apple
+    amount: 1
+    unit: pcs
+    en: green apple
+    ua: зелене яблуко
+  - id: cinnamon
+    amount: 1
+    unit: pcs
+    en: cinnamon stick
+    ua: паличка кориці
+  - id: turmeric
+    amount: 1
+    unit: pinch
+    scale: false
+    en: ground turmeric
+    ua: мелена куркума
+  - id: water
+    amount: 300
+    unit: ml
+    en: water
+    ua: вода

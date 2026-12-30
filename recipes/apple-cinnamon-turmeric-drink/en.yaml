@@ -1,0 +1,30 @@
+title: Apple, Cinnamon & Turmeric Drink
+summary: A green apple simmered with a cinnamon stick and a pinch of turmeric. A warm, lightly sweet drink, ready in about 25 minutes.
+equipment: [Small pot with a lid, Knife and board, Cup, Small sieve (optional)]
+
+steps:
+  - title: Prepare the apple
+    text: Wash the apple ({apple} green). Cut it into slices and remove the core. Keep the peel on.
+    uses: [apple]
+  - title: Add everything to the pot
+    text: Put the apple slices, the cinnamon stick ({cinnamon}), a pinch of turmeric and {water} water into a small pot. Bring it to the boil.
+    uses: [apple, cinnamon, turmeric, water]
+  - title: Boil
+    timer: 9m
+    text: Reduce the heat a little, cover and boil gently for 9 minutes. The apple should be soft.
+  - title: Cool until warm
+    timer: 5m
+    text: Take the pot off the heat and let the drink cool until it is warm, not hot. Pour it into a cup. Strain it first if you prefer a clear drink.
+    uses: []
+
+notes:
+  tips:
+    - Turmeric stains. Use a pot and spoon you don’t mind colouring a little.
+    - Stir the turmeric in well, because it settles at the bottom of the cup.
+  substitutions:
+    - Use a red or sweeter apple if you want a milder, sweeter drink.
+    - Ground cinnamon works too. Use ¼ tsp instead of the stick.
+  serving:
+    - Drink it warm. You can eat the soft apple slices with it.
+  storage:
+    - Best fresh. If you keep it, put it in the fridge and drink it within 1 day, reheated until warm.
