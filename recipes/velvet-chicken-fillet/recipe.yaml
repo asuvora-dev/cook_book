@@ -1,0 +1,53 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Mom's handwritten page "Бархатное куриное филе".
+category: moms-recipes
+meal: [lunch, dinner]
+servings: 3          # page gives no servings; our estimate (about 180 g fillet each)
+active_time: 25
+total_time: 55
+added: 2026-12-30
+
+ingredients:
+  - id: chicken
+    amount: 550
+    unit: g
+    en: chicken fillet (500–600 g)
+    ua: куряче філе (500–600 г)
+  - id: eggwhite
+    amount: 1
+    unit: pcs
+    en: egg white
+    ua: яєчний білок
+  - id: soy
+    amount: 5
+    unit: tbsp
+    en: soy sauce (1 for the marinade, 4 for the sauce)
+    ua: соєвий соус (1 для маринаду, 4 для соусу)
+  - id: vinegar
+    amount: 2
+    unit: tbsp
+    en: apple cider vinegar 6% (1 for the marinade, 1 for the sauce)
+    ua: яблучний оцет 6% (1 для маринаду, 1 для соусу)
+  - id: starch
+    amount: 1
+    unit: tbsp
+    en: starch (corn or potato)
+    ua: крохмаль (кукурудзяний або картопляний)
+  - id: pepper
+    en: black pepper
+    ua: чорний перець
+  - id: honey
+    amount: 1
+    unit: tsp
+    en: honey
+    ua: мед
+  - id: sesame
+    amount: 1
+    unit: tbsp
+    en: sesame seeds
+    ua: кунжут
+  - id: oil
+    amount: 4.5
+    unit: tbsp
+    en: vegetable oil, for frying (4–5)
+    ua: рослинна олія для смаження (4–5)
