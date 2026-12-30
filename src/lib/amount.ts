@@ -1,22 +1,25 @@
 // Scaled, rounded amounts. Used at build time and in the browser,
 // so it must stay free of Node or DOM imports.
 
+type UkForms = [one: string, few: string, many: string, fraction: string];
+
 export type Unit = 'g' | 'kg' | 'ml' | 'l' | 'tsp' | 'tbsp' | 'cup' | 'pcs' | 'clove' | 'pinch' | 'slice' | 'can';
 
-// en: [one, many]  ua: [one, few, many]  ('' = no unit word)
-export const UNITS: Record<Unit, { en: string | [string, string]; ua: string | [string, string, string]; round: 'metric' | 'decimal' | 'quarter' | 'half' }> = {
+// en: [one, many]  ua: [one, few, many, fraction]  ('' = no unit word)
+// fraction = genitive singular, used for ½, 1½, 2½ …: "1½ зубчика", not "1½ зубчики".
+export const UNITS: Record<Unit, { en: string | [string, string]; ua: string | UkForms; round: 'metric' | 'decimal' | 'quarter' | 'half' }> = {
   g: { en: 'g', ua: 'г', round: 'metric' },
   ml: { en: 'ml', ua: 'мл', round: 'metric' },
   kg: { en: 'kg', ua: 'кг', round: 'decimal' },
   l: { en: 'l', ua: 'л', round: 'decimal' },
   tsp: { en: 'tsp', ua: 'ч. л.', round: 'quarter' },
   tbsp: { en: 'tbsp', ua: 'ст. л.', round: 'quarter' },
-  cup: { en: ['cup', 'cups'], ua: ['склянка', 'склянки', 'склянок'], round: 'quarter' },
+  cup: { en: ['cup', 'cups'], ua: ['склянка', 'склянки', 'склянок', 'склянки'], round: 'quarter' },
   pcs: { en: '', ua: '', round: 'half' },
-  clove: { en: ['clove', 'cloves'], ua: ['зубчик', 'зубчики', 'зубчиків'], round: 'half' },
-  pinch: { en: ['pinch', 'pinches'], ua: ['дрібка', 'дрібки', 'дрібок'], round: 'half' },
-  slice: { en: ['slice', 'slices'], ua: ['скибка', 'скибки', 'скибок'], round: 'half' },
-  can: { en: ['can', 'cans'], ua: ['банка', 'банки', 'банок'], round: 'half' },
+  clove: { en: ['clove', 'cloves'], ua: ['зубчик', 'зубчики', 'зубчиків', 'зубчика'], round: 'half' },
+  pinch: { en: ['pinch', 'pinches'], ua: ['дрібка', 'дрібки', 'дрібок', 'дрібки'], round: 'half' },
+  slice: { en: ['slice', 'slices'], ua: ['скибка', 'скибки', 'скибок', 'скибки'], round: 'half' },
+  can: { en: ['can', 'cans'], ua: ['банка', 'банки', 'банок', 'банки'], round: 'half' },
 };
 
 export interface Amountable { amount?: number | null; unit?: Unit; scale?: boolean }
@@ -28,8 +31,8 @@ function frac(v: number, step: number) {
   const f = FR[Math.round((r - w) * 100)] || '';
   return { n: r, txt: w === 0 ? f || '0' : String(w) + f };
 }
-function ukForm(n: number, f: [string, string, string]) {
-  if (n % 1 !== 0) return f[1];
+function ukForm(n: number, f: UkForms) {
+  if (n % 1 !== 0) return f[3];
   const a = n % 10, b = n % 100;
   if (a === 1 && b !== 11) return f[0];
   if (a >= 2 && a <= 4 && (b < 12 || b > 14)) return f[1];
@@ -53,7 +56,7 @@ export function formatAmount(base: number, unit: Unit, k: number, lang: 'en' | '
   }
   const word = u[lang];
   if (Array.isArray(word)) {
-    const w = lang === 'ua' ? ukForm(n, word as [string, string, string]) : n > 1 ? word[1] : word[0];
+    const w = lang === 'ua' ? ukForm(n, word as UkForms) : n > 1 ? word[1] : word[0];
     return txt + ' ' + w;
   }
   return word ? txt + ' ' + word : txt;
