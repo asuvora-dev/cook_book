@@ -1,0 +1,36 @@
+title: Apple Waffles with Rice Flour
+summary: Small crisp waffles made with rice flour, with grated apple and cinnamon in the batter.
+equipment: [Waffle iron, Large bowl, Small bowl, Grater, Spoon, Fork, Pastry brush]
+
+steps:
+  - title: Grate the apples
+    text: Wash the apples and cut out the cores. Grate them with the peel on, using the coarse side of a grater, into a large bowl.
+    uses: [apples]
+  - title: Mix the batter
+    text: Add the egg ({egg}), {sugar} sugar, {oil} oil, {cinnamon} cinnamon and vanilla to taste. Stir well. In a small bowl, mix {flour} rice flour with {bp} baking powder. Add it to the large bowl and stir until no dry flour is left. The batter will be thick.
+    uses: [egg, sugar, oil, cinnamon, vanilla, flour, bp]
+  - title: Let it rest
+    timer: 5m
+    text: Leave the batter for 5 min. Rice flour needs a little time to soak up the apple juice. Heat the waffle iron meanwhile and grease it lightly with a little extra oil.
+  - title: Bake the waffles
+    timer: 4m
+    text: Put a spoonful of batter in each section of the hot waffle iron and press it flat with the spoon. Close the lid and bake for about 4 min, until golden and set. Bake the rest of the batter in batches.
+  - title: Serve
+    timer: 1m
+    text: Lift the waffles out with a fork and let them stand for a minute so they turn crisp. Serve warm.
+
+notes:
+  why:
+    - Rice flour makes the waffles crisp on the outside, and the grated apple keeps them moist inside.
+    - Baking powder helps them rise a little, since there is not much egg in the batter.
+  tips:
+    - The batter is thick on purpose. If it is too dry to hold together, stir in a spoon of water or milk.
+    - Don't open the waffle iron too early. The waffles stick until they are set and golden.
+    - Grease the iron lightly before every batch if it is not non-stick.
+  substitutions:
+    - Use any sweet-tart apples that are not too watery.
+    - Honey and maple syrup both work for serving.
+  serving:
+    - Warm, with Greek yogurt or a little honey.
+  storage:
+    - Keeps 1 day in a closed box. Crisp up again in a toaster or a dry pan.

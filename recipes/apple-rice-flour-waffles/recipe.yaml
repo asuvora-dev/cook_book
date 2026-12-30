@@ -1,0 +1,48 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: baking-desserts
+meal: [breakfast, snack]
+servings: 2   # about 6 small waffles
+active_time: 15
+total_time: 35
+added: 2026-12-30
+photo: photo.jpg
+
+ingredients:
+  - id: apples
+    amount: 2
+    unit: pcs
+    en: apples
+    ua: яблука
+  - id: egg
+    amount: 1
+    unit: pcs
+    en: egg
+    ua: яйце
+  - id: flour
+    amount: 150
+    unit: g
+    en: rice flour
+    ua: рисове борошно
+  - id: sugar
+    amount: 2
+    unit: tbsp
+    en: sugar
+    ua: цукор
+  - id: oil
+    amount: 1
+    unit: tbsp
+    en: vegetable oil
+    ua: рослинна олія
+  - id: cinnamon
+    amount: 0.5
+    unit: tsp
+    en: ground cinnamon
+    ua: мелена кориця
+  - id: bp
+    amount: 3
+    unit: g
+    en: baking powder
+    ua: розпушувач
+  - id: vanilla
+    en: vanilla (extract or sugar)
+    ua: ваніль (екстракт або цукор)
