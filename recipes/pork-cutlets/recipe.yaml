@@ -17,8 +17,8 @@ ingredients:
   - id: onion
     amount: 350
     unit: g
-    en: onion (1 large)
-    ua: цибуля (1 велика)
+    en: onion
+    ua: цибуля
   - id: eggs
     amount: 2
     unit: pcs
