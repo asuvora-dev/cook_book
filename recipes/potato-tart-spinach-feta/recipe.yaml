@@ -6,6 +6,7 @@ servings: 4          # not in the source; chosen
 active_time: 30
 total_time: 100
 added: 2026-12-30
+photo: photo.jpg
 
 ingredients:
   - id: potatoes
