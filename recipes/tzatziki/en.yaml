@@ -14,7 +14,7 @@ steps:
     uses: [yogurt, cucumber, garlic, lemon, dill, mint, salt, pepper, sugar]
   - title: Add the oil
     text: Stir in {oil} olive oil. Taste and add more salt or lemon juice if you like.
-    uses: [oil, salt, lemon]
+    uses: [oil]
   - title: Chill
     timer: 30m
     text: Cover the sauce and put it in the fridge for 30 min, so the flavours blend.
@@ -29,7 +29,7 @@ notes:
     - Taste after chilling. Cold food tastes less salty, so you may need a little more salt.
     - Garlic gets stronger as the sauce stands, so start with less.
   substitutions:
-    - No Greek yogurt? Use thick plain yogurt. If it is thin, strain it through a clean cloth for 1 hour first.
+    - No Greek yogurt? Use thick plain yogurt. If it is thin, strain it through a clean cloth in the fridge for 1 hour first.
   serving:
     - Serve with grilled meat such as kebab or shashlik, or with grilled salmon.
     - Serve with pita bread as a dip, or alongside salads.
