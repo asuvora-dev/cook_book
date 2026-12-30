@@ -11,7 +11,7 @@ added: 2026-12-30
 
 ingredients:
   - id: oil
-    amount: 100
+    amount: 150
     unit: ml
     en: olive oil
     ua: оливкова олія
@@ -46,7 +46,7 @@ ingredients:
     en: plain flour
     ua: борошно
   - id: semolina
-    amount: 100
+    amount: 50
     unit: g
     en: semolina
     ua: манна крупа

@@ -1,12 +1,12 @@
 title: Melomakarona
 summary: Soft Greek and Cypriot Christmas cookies made with olive oil, orange juice and warm spices. After baking they are dipped in honey syrup and sprinkled with walnuts.
-equipment: [Large bowl, Whisk, Baking tray, Baking paper, Cooling rack, Saucepan, Slotted spoon]
+equipment: [Large bowl, Medium bowl, Whisk, Baking tray, Baking paper, Cooling rack, Saucepan, Slotted spoon]
 
 steps:
   - title: Get ready
     text: Heat the oven to 180 °C and line the baking tray with baking paper.
   - title: Mix the wet part
-    text: Whisk {oil} olive oil, {juice} orange juice, {sugar} sugar, {zest} orange zest, {cinnamon} cinnamon and {cloves} ground cloves until the sugar dissolves.
+    text: In a medium bowl, whisk {oil} olive oil, {juice} orange juice, {sugar} sugar, {zest} orange zest, {cinnamon} cinnamon and {cloves} ground cloves until the sugar dissolves.
   - title: Mix the dry part
     text: In a large bowl, mix {flour} flour, {semolina} semolina, {powder} baking powder and {soda} baking soda.
   - title: Make the dough
@@ -23,6 +23,7 @@ steps:
     timer: 5m
     text: In a saucepan, bring {honey} honey and {water} water to a boil. Simmer on low heat for 5 min and skim off the foam. Keep the syrup warm.
   - title: Dip in the syrup
+    timer: 30s
     text: Dip the cookies in the warm syrup for about 30 seconds on each side. Turn them with a slotted spoon, lift them out and let the extra syrup drip off on the rack. Work in batches.
   - title: Add the walnuts
     text: While the syrup is still wet, sprinkle {walnuts} walnuts over the cookies.
@@ -32,7 +33,7 @@ steps:
 
 notes:
   why:
-    - Cool cookies in warm syrup soak it up evenly and stay soft inside. Hot cookies fall apart, and cold syrup does not soak in.
+    - Cool cookies in warm syrup soak it up evenly and stay soft inside. Hot cookies fall apart, and cold syrup does not soak in well.
   tips:
     - If the dough is sticky, add flour a spoon at a time. Too much flour makes the cookies dry.
     - Bake all the dough soon after mixing, because the baking soda starts to work as soon as it meets the orange juice.
