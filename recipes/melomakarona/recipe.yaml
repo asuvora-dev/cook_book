@@ -1,0 +1,78 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshot (IMG_9714). The source lists only the main ingredients
+# (olive oil, orange juice, spices, honey, ground nuts) and has no amounts or steps,
+# so all amounts and steps are our estimates of a classic melomakarona.
+category: baking-desserts
+meal: [snack]
+servings: 8          # our estimate (about 3 cookies each)
+active_time: 45
+total_time: 130      # 45 min active + 22 min baking + 30 min cooling + 30 min soaking, rounded
+added: 2026-12-30
+photo: photo.jpg
+
+ingredients:
+  - id: oil
+    amount: 150
+    unit: ml
+    en: olive oil
+    ua: оливкова олія
+  - id: juice
+    amount: 100
+    unit: ml
+    en: orange juice
+    ua: апельсиновий сік
+  - id: sugar
+    amount: 50
+    unit: g
+    en: sugar
+    ua: цукор
+  - id: zest
+    amount: 2
+    unit: tsp
+    en: orange zest, finely grated
+    ua: цедра апельсина, дрібно натерта
+  - id: cinnamon
+    amount: 1
+    unit: tsp
+    en: ground cinnamon
+    ua: кориця мелена
+  - id: cloves
+    amount: 0.25
+    unit: tsp
+    en: ground cloves
+    ua: гвоздика мелена
+  - id: flour
+    amount: 300
+    unit: g
+    en: plain flour
+    ua: борошно
+  - id: semolina
+    amount: 50
+    unit: g
+    en: semolina
+    ua: манна крупа
+  - id: powder
+    amount: 2
+    unit: tsp
+    en: baking powder
+    ua: розпушувач
+  - id: soda
+    amount: 0.5
+    unit: tsp
+    en: baking soda
+    ua: сода
+  - id: honey
+    amount: 200
+    unit: g
+    en: honey, for the syrup
+    ua: мед, для сиропу
+  - id: water
+    amount: 100
+    unit: ml
+    en: water, for the syrup
+    ua: вода, для сиропу
+  - id: walnuts
+    amount: 80
+    unit: g
+    en: walnuts, finely chopped
+    ua: волоські горіхи, дрібно посічені
