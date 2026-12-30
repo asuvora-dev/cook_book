@@ -21,6 +21,7 @@ export const ICONS = {
   soups: 'M4 10h16v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM2 10h20M9 6c0-1 1-2 1-3M14 6c0-1 1-2 1-3',
   'baking-desserts': 'M4 20h16v-8H4zM4 16h16M8 12V9M12 12V8M16 12V9',
   drinks: 'M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 11h1.5a2.5 2.5 0 0 1 0 5H17M8 3v3M12 3v3',
+  'moms-recipes': 'M12 20C7 16 3 12.5 3 8.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 9 1.5C21 12.5 17 16 12 20z',
 } as const;
 
 export type CategoryKey = keyof typeof ICONS;
@@ -33,6 +34,8 @@ export const CATEGORIES: { key: CategoryKey; en: string; ua: string }[] = [
   { key: 'soups', en: 'Soups', ua: 'Супи' },
   { key: 'baking-desserts', en: 'Baking & desserts', ua: 'Випічка та десерти' },
   { key: 'drinks', en: 'Drinks', ua: 'Напої' },
+  // Mom's handwritten recipes of any type; kept apart from Anna's own (Anna, 2026-12-30).
+  { key: 'moms-recipes', en: 'Mom’s Recipes', ua: 'Мамині Рецепти' },
 ];
 
 export const MEALS = [
