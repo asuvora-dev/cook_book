@@ -1,0 +1,48 @@
+title: Kutia
+summary: A traditional Ukrainian Christmas Eve dish. Soft wheat grains with poppy seeds, walnuts, raisins and honey, moistened with uzvar, a compote of dried fruit.
+equipment: [Large pot with a lid, Small pot, 2 bowls, Sieve, Stick blender or mortar]
+
+steps:
+  - title: Soak the wheat
+    timer: 8h
+    text: Rinse {wheat} wheat berries well. Cover with plenty of cold water and soak for 8 h, or overnight.
+  - title: Cook the wheat
+    timer: 1h 30m
+    text: Drain the wheat and put it in a large pot with {water} fresh water. Bring to a boil, then cover and simmer on low heat until the grains are tender and some have split. Add a little hot water if it gets dry.
+  - title: Steep the poppy seeds
+    timer: 30m
+    text: Put {poppy} poppy seeds in a bowl and pour boiling water over them. Cover and leave to soften.
+  - title: Grind the poppy seeds
+    text: Drain the poppy seeds through a fine sieve. Grind them with a stick blender or in a mortar until they turn pasty and a little milky.
+  - title: Soak the raisins
+    timer: 10m
+    text: Put {raisins} raisins in a bowl, cover with hot water and leave to soften. Drain well.
+  - title: Simmer the uzvar
+    timer: 20m
+    text: Rinse {fruit} dried fruit and put it in a small pot with {uzvarwater} water. Bring to a boil and simmer on low heat.
+  - title: Steep the uzvar
+    timer: 30m
+    text: Take the pot off the heat, cover it and leave the uzvar to steep. Strain it and keep the liquid.
+  - title: Cool the wheat
+    timer: 15m
+    text: Drain the cooked wheat and spread it in a wide bowl to cool a little.
+  - title: Mix
+    text: Chop {walnuts} walnuts. Add the walnuts, the ground poppy seeds, the raisins and the cooled wheat to one large bowl. Stir in honey to taste. Add a few spoonfuls of strained uzvar until the kutia is moist but not runny.
+    uses: [walnuts, poppy, raisins, wheat, honey]
+  - title: Let it rest
+    timer: 30m
+    text: Cover the kutia and leave it for the flavours to blend. Taste and add more honey if you like.
+    uses: [honey]
+
+notes:
+  why:
+    - Soaking softens the grain evenly, so the wheat cooks until tender without staying hard inside.
+    - Steeping the poppy seeds in hot water softens them and makes them easier to grind.
+  tips:
+    - Barley can be used instead of wheat.
+    - Drink the rest of the uzvar warm or cold, with the fruit.
+    - Toast the walnuts in a dry pan for a deeper flavour.
+  serving:
+    - Serve at room temperature or cold, in small bowls.
+  storage:
+    - Keeps 2–3 days in the fridge. Stir in a spoon of uzvar when serving if it has dried out.
