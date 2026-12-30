@@ -1,0 +1,41 @@
+title: Mom’s Cutlets
+summary: Soft, juicy pork cutlets with bread soaked in milk and a little Dijon and oyster sauce. Fried to a crust, then finished slowly in a pot.
+equipment: [Large bowl, Grater, Large frying pan, Heavy pot with a lid]
+
+steps:
+  - title: Soak the bread
+    timer: 15m
+    text: Cut the crusts off {bread} slices of bread. Pour {milk} warm milk over the bread and mash it well with your hands. Leave it to soak for 15 min.
+    uses: [bread, milk]
+  - title: Prepare the onion
+    text: Peel {onion} onion and grate it on a fine grater, or chop it very finely.
+    uses: [onion]
+  - title: Mix the mince
+    text: Put the pork mince in a large bowl. Add the onion, the soaked bread, {eggs} eggs, {mustard} Dijon mustard, {garlic} dried garlic, {oyster} oyster sauce, {soda} baking soda and {salt} salt. If you like, add a spoon of softened butter. Mix well with your hands until smooth.
+    uses: [mince, onion, eggs, mustard, garlic, oyster, soda, salt, butter]
+  - title: Check how loose it is
+    text: Do this last. Look at the mince. If it feels firm, stir in a little milk or cream, one spoon at a time. The bread is already wet, so you may not need any.
+    uses: [extra]
+  - title: Shape the cutlets
+    text: With wet hands, shape the mince into oval cutlets about 2 cm thick. Put them on a board or tray.
+  - title: Fry on high heat
+    timer: 7m
+    text: Heat a large pan well and add {oil} oil. Fry the cutlets in batches, about 3–4 min on each side, until they have a golden crust. Move each batch to a pot.
+    uses: [oil]
+  - title: Finish in the pot
+    timer: 25m
+    text: Pour {water} water into the pot. Cover it and cook the cutlets on the stove over low heat for about 25 min, until they are cooked through and soft.
+    uses: [water]
+
+notes:
+  why:
+    - Bread soaked in milk keeps the cutlets soft and juicy. Mom takes off the crusts so the mince stays smooth.
+    - Frying on a hot pan gives a crust. The slow time in the pot finishes the meat gently, so the middle is cooked and does not dry out.
+  tips:
+    - Add the extra milk or cream at the very end. How much you need depends on how loose the mince already is.
+    - To check the salt, fry a small piece of mince first and taste it.
+    - Do not crowd the pan. Fry in batches so the cutlets brown instead of steaming.
+  serving:
+    - Serve hot with mashed potatoes, buckwheat or pasta and a fresh salad.
+  storage:
+    - Keep in a container in the fridge for up to 3 days. Reheat in a pan with a spoon of water.
