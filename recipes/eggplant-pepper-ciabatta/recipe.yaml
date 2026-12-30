@@ -5,6 +5,7 @@ meal: [lunch, snack]
 servings: 2
 active_time: 25
 total_time: 30
+added: 2026-12-30
 
 ingredients:
   - id: eggplant
@@ -46,8 +47,8 @@ ingredients:
   - id: bread
     amount: 4
     unit: slice
-    en: ciabatta, sliced
-    ua: чіабата, нарізана
+    en: ciabatta
+    ua: чіабата
   - id: breadoil
     amount: 1
     unit: tbsp

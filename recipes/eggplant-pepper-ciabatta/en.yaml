@@ -1,6 +1,6 @@
 title: Eggplant & Pepper on Ciabatta
 summary: Small cubes of eggplant and bell pepper, fried in one pan with garlic and herbs, then piled on crisp ciabatta. Ready in 30 minutes.
-equipment: [Large non-stick frying pan, Plate, Knife]
+equipment: [Large non-stick frying pan, Plate, Knife and cutting board]
 
 steps:
   - title: Cut the vegetables
@@ -14,10 +14,10 @@ steps:
     text: Add {oil} olive oil, {garlic} garlic, {basil} dried basil, {oregano} dried oregano, salt and black pepper. Stir and fry over medium heat until the vegetables are fully cooked and soft.
     uses: [oil, garlic, basil, oregano, salt, bpepper]
   - title: Move to a plate
-    text: Move the vegetables to a plate. Keep the pan, it still has the flavoured oil in it.
+    text: Move the vegetables to a plate. Don’t wash the pan. It still has the flavoured oil in it.
   - title: Fry the bread
     timer: 4m
-    text: Slice the ciabatta ({bread}). Add {breadoil} olive oil to the same pan, with a pinch of the same dried herbs. Fry the slices for 2 min on each side, until golden and crisp.
+    text: Slice the ciabatta ({bread}). Add {breadoil} olive oil to the same pan, with the oil and herbs left in it. Fry the slices for 2 min on each side, until golden and crisp.
     uses: [bread, breadoil]
   - title: Pile on and serve
     text: Pile the vegetables on the hot bread and serve at once. Sprinkle with fresh basil, if you like.
@@ -26,7 +26,7 @@ steps:
 notes:
   why:
     - High heat with no oil browns the vegetables fast, so they fry instead of steaming. Oil added later flavours them without making them heavy.
-    - Frying the bread in the same pan soaks up the garlic and herb flavour left behind.
+    - Bread fried in the same pan soaks up the garlic and herb flavour left behind.
   tips:
     - Use a good non-stick pan. Eggplant sticks to other pans when there is no oil.
     - If the vegetables start to catch, lower the heat a little before adding the oil.
