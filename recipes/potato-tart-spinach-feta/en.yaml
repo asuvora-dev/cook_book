@@ -1,5 +1,5 @@
 title: Potato Tart with Spinach & Feta
-summary: A tart whose crust is mashed potato, filled with eggs, three kinds of cheese, spinach and cherry tomatoes. No flour, lots of protein.
+summary: A tart whose crust is mashed potato, filled with eggs, four kinds of cheese, spinach and cherry tomatoes. No flour, lots of protein.
 equipment: [Pot, Potato masher, Baking dish (about 24 cm), Paper towel]
 
 steps:
@@ -13,7 +13,8 @@ steps:
     timer: 20m
     text: Bake the base for 20 min, until the edges are golden.
   - title: Add the filling
-    text: Crack the eggs ({eggs}) over the hot base. Crumble in {feta} feta and {katiki} soft goat cheese, then add {graviera} graviera, {parmesan} Parmesan, {spinach} spinach and {tomatoes} cherry tomatoes. Season with black pepper and gently mix with your hand so the egg spreads between the pieces.
+    timer: 10m
+    text: Let the base cool for 10 min, until you can touch it safely. Crack the eggs ({eggs}) over it. Crumble in {feta} feta and {katiki} soft goat cheese, then add {graviera} graviera cheese, {spinach} spinach and {tomatoes} cherry tomatoes. Season with black pepper and gently mix with your hand so the egg spreads between the pieces. Sprinkle {parmesan} Parmesan on top.
     uses: [eggs, feta, katiki, graviera, parmesan, spinach, tomatoes, pepper]
   - title: Bake the tart
     timer: 20m
@@ -29,7 +30,7 @@ notes:
   tips:
     - Pat the spinach and the cut tomatoes with a paper towel before adding them.
     - The tart is ready when a knife in the middle comes out clean and the egg does not wobble.
-    - A smooth mash holds the base best, so mash it well and leave no lumps.
+    - A smooth mash makes the firmest base, so mash it well and leave no lumps.
   substitutions:
     - If you cannot find graviera, use Gruyère.
     - Use any soft fresh cheese, such as ricotta, instead of the goat cheese.

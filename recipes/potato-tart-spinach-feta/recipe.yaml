@@ -4,7 +4,7 @@ category: vegetables
 meal: [lunch, dinner]
 servings: 4          # not in the source; chosen
 active_time: 30
-total_time: 80
+total_time: 100
 added: 2026-12-30
 
 ingredients:
@@ -45,7 +45,7 @@ ingredients:
     amount: 30
     unit: g
     en: graviera cheese, grated
-    ua: сир граві’єра, тертий
+    ua: сир гравієра, тертий
   - id: parmesan
     amount: 30
     unit: g
