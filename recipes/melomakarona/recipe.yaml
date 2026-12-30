@@ -8,6 +8,7 @@ servings: 8          # our estimate (about 3 cookies each)
 active_time: 45
 total_time: 130      # 45 min active + 22 min baking + 30 min cooling + 30 min soaking, rounded
 added: 2026-12-30
+photo: photo.jpg
 
 ingredients:
   - id: oil
