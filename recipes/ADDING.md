@@ -23,7 +23,8 @@ One folder: `recipes/<slug>/` with `recipe.yaml`, `en.yaml`, `ua.yaml` (format: 
 **Folder name (slug)**: short English words, lower case, joined by `-` (e.g. `lemon-chicken`). It becomes the URL and never changes.
 
 **recipe.yaml**
-- `category`: exactly one of `fish-seafood`, `meat-poultry`, `vegetables`, `soups`, `baking-desserts`, `drinks`. Dish type beats main ingredient (fish soup → `soups`).
+- `category`: exactly one of `fish-seafood`, `meat-poultry`, `vegetables`, `soups`, `baking-desserts`, `drinks`, `moms-recipes`. Dish type beats main ingredient (fish soup → `soups`).
+  - `moms-recipes` (Мамині Рецепти) is for recipes from Anna's mom, whatever the dish type. They go only there, never in the other categories. If Anna already has the same dish, add `moms-` to the folder name (`moms-borscht`).
 - `meal`: optional, any of `breakfast`, `lunch`, `dinner`, `snack`. Leave out if none fits.
 - `servings`, `active_time`, `total_time` (minutes), `added` (today's date), `photo: photo.jpg` if there is one.
 - Every ingredient = one number + one unit: `g kg ml l tsp tbsp cup pcs clove pinch slice can`.

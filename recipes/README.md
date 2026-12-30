@@ -11,7 +11,7 @@ a language is missing, or the two languages have a different number of steps.
 ## recipe.yaml (shared)
 
 ```yaml
-category: soups            # fish-seafood, meat-poultry, vegetables, soups, baking-desserts, drinks
+category: soups            # fish-seafood, meat-poultry, vegetables, soups, baking-desserts, drinks, moms-recipes
 meal: [lunch, dinner]      # optional: breakfast, lunch, dinner, snack
 servings: 8
 active_time: 30            # minutes
