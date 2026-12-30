@@ -1,0 +1,64 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshots (IMG_9406-9413). The source has no oven temperature, times or servings; chosen.
+category: vegetables
+meal: [lunch, dinner]
+servings: 4          # not in the source; chosen
+active_time: 30
+total_time: 100
+added: 2026-12-30
+photo: photo.jpg
+
+ingredients:
+  - id: potatoes
+    amount: 750
+    unit: g
+    en: small potatoes
+    ua: дрібна картопля
+  - id: oil
+    amount: 2
+    unit: tbsp
+    en: olive oil
+    ua: оливкова олія
+  - id: salt
+    amount: 1
+    unit: tsp
+    en: salt
+    ua: сіль
+  - id: pepper
+    en: freshly ground black pepper
+    ua: свіжомелений чорний перець
+  - id: eggs
+    amount: 4
+    unit: pcs
+    en: eggs
+    ua: яйця
+  - id: katiki
+    amount: 75
+    unit: g
+    en: soft fresh goat cheese (e.g. Katiki Domokou)
+    ua: м’який свіжий козячий сир (напр. Katiki Domokou)
+  - id: feta
+    amount: 50
+    unit: g
+    en: feta
+    ua: фета
+  - id: graviera
+    amount: 30
+    unit: g
+    en: graviera cheese, grated
+    ua: сир гравієра, тертий
+  - id: parmesan
+    amount: 30
+    unit: g
+    en: Parmesan, grated
+    ua: пармезан, тертий
+  - id: spinach
+    amount: 60
+    unit: g
+    en: fresh spinach, raw and dried well
+    ua: свіжий шпинат, сирий і добре просушений
+  - id: tomatoes
+    amount: 60
+    unit: g
+    en: cherry tomatoes, cut and drained
+    ua: помідори чері, нарізані й без соку
