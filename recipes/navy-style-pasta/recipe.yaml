@@ -1,0 +1,60 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's mom's handwritten page "Макароны по-флотски".
+category: moms-recipes
+meal: [lunch, dinner]
+servings: 4          # not in the source; 300 g pasta + 600 g mince feeds about 4
+active_time: 30
+total_time: 50
+added: 2026-12-30
+photo: photo.jpg
+
+ingredients:
+  - id: pasta
+    amount: 300
+    unit: g
+    en: pasta (e.g. penne or spirals)
+    ua: макарони (наприклад, пенне або спіральки)
+  - id: mince
+    amount: 600
+    unit: g
+    en: pork mince
+    ua: свинячий фарш
+  - id: onion
+    amount: 1
+    unit: pcs
+    en: onion, finely chopped
+    ua: цибуля, дрібно нарізана
+  - id: garlic
+    amount: 2
+    unit: clove
+    en: garlic, finely chopped
+    ua: часник, дрібно нарізаний
+  - id: carrot
+    amount: 1
+    unit: pcs
+    en: medium carrot, finely chopped
+    ua: середня морква, дрібно нарізана
+  - id: oil
+    amount: 2
+    unit: tbsp
+    en: sunflower oil
+    ua: соняшникова олія
+  - id: water
+    amount: 120
+    unit: ml
+    en: hot water
+    ua: гаряча вода
+  - id: herbs
+    amount: 20
+    unit: g
+    en: fresh herbs (e.g. parsley and dill), finely chopped
+    ua: свіжа зелень (наприклад, петрушка й кріп), дрібно нарізана
+  - id: salt
+    en: salt
+    ua: сіль
+  - id: pepper
+    en: black pepper
+    ua: чорний перець
+  - id: butter
+    en: butter (optional, for frying)
+    ua: вершкове масло (за бажанням, для смаження)

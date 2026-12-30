@@ -1,0 +1,41 @@
+title: Navy-Style Pasta
+summary: Pasta mixed with pork mince that is fried with onion, garlic and carrot, then simmered in a little water. A simple family dinner from Mom's notebook.
+equipment: [Large deep frying pan, Pot for the pasta, Knife and board, Colander]
+
+steps:
+  - title: Chop everything
+    text: Wash and peel the onion ({onion}), garlic ({garlic}) and carrot ({carrot}). Chop them finely. Wash and finely chop the fresh herbs ({herbs}).
+    uses: [onion, garlic, carrot, herbs]
+  - title: Fry the vegetables
+    timer: 5m
+    text: Heat {oil} sunflower oil in a large frying pan. Fry the onion, garlic and carrot for about 5 min, stirring, until they soften. You can add a piece of butter for extra flavour.
+    uses: [oil, onion, garlic, carrot, butter]
+  - title: Brown the mince
+    timer: 12m
+    text: Add the pork mince ({mince}) to the pan. Fry for 10–15 min, stirring often and breaking up the lumps.
+    uses: [mince]
+  - title: Simmer the mince
+    timer: 5m
+    text: Season the mince lightly with salt and pepper. Pour in {water} of hot water and simmer on low heat for 5 min. Meanwhile, bring a large pot of salted water to the boil.
+    uses: [water, salt, pepper]
+  - title: Cook the pasta
+    timer: 10m
+    text: Cook the pasta ({pasta}) in the boiling water until just done. The time is on the pack, usually about 10 min. Drain it.
+    uses: [pasta]
+  - title: Mix
+    text: Add the pasta to the mince and stir well. Taste and add salt and pepper if needed.
+    uses: [pasta, mince, salt, pepper]
+  - title: Rest and serve
+    timer: 5m
+    text: Leave the pasta for 5 min so it takes up the flavour. Sprinkle with the chopped herbs and serve hot.
+    uses: [herbs]
+
+notes:
+  tips:
+    - While the mince simmers you can add chopped tomatoes, adjika or ketchup. Fresh coriander is nice with it too.
+    - Fry the mince in a wide pan so it browns and does not steam.
+    - If it looks dry when you mix, add a spoon of the hot pasta water.
+  serving:
+    - Serve hot with sliced fresh tomatoes or cucumbers, or a pickled vegetable on the side.
+  storage:
+    - Keep in a container in the fridge for up to 3 days. Reheat in a pan with a splash of water.
