@@ -6,6 +6,7 @@ servings: 2
 active_time: 20
 total_time: 25
 added: 2026-12-30
+photo: photo.jpg
 
 ingredients:
   - id: oats
