@@ -1,0 +1,40 @@
+title: Baked Apples with Seeds
+summary: Whole apples filled with pumpkin and sunflower seeds, honey and cinnamon, baked soft and topped with cool yogurt.
+equipment: [Baking dish, Small bowl, Small knife, Teaspoon]
+
+steps:
+  - title: Preheat the oven
+    timer: 10m
+    text: Heat the oven to 200 °C (fan 180 °C). Prepare the apples while it heats.
+  - title: Core the apples
+    text: Cut a thin slice off the top of each apple. Scoop out the core with a knife and teaspoon to make a hollow about 3 cm wide. Leave the bottom whole so the honey stays in.
+    uses: [apples]
+  - title: Mix the filling
+    text: In a small bowl, mix {pumpkin:15} pumpkin seeds, {sunflower:15} sunflower seeds, {honey} honey and {cinnamon} cinnamon.
+  - title: Fill the apples
+    text: Stand the apples in the baking dish. Press the filling into the hollows. Pour {water} water into the dish, around the apples.
+  - title: Bake
+    timer: 25m
+    text: Bake 25 min, then push a knife into the side of an apple. It should slide in easily. If the apple is still firm, bake 5–10 min more. If the seeds darken too fast, cover them with foil.
+  - title: Let them cool a little
+    timer: 5m
+    text: Rest 5 min. The filling is very hot straight from the oven.
+  - title: Top and serve
+    text: Spoon {yogurt} yogurt over the apples. Sprinkle with {pumpkin:5} pumpkin seeds and {sunflower:5} sunflower seeds.
+
+notes:
+  why:
+    - A whole bottom keeps the honey inside the apple.
+    - The water in the dish stops leaking honey from burning.
+    - Seeds added at the end stay crunchy. The baked ones turn soft and sticky.
+  tips:
+    - Firm apples like Granny Smith, Braeburn or Pink Lady hold their shape best.
+    - Small apples cook faster. Start checking them after 15 min.
+    - If an apple wobbles, shave a very thin slice off its base, but don’t cut through to the hollow.
+  substitutions:
+    - Maple syrup instead of honey.
+    - Coconut yogurt instead of Greek yogurt.
+  serving:
+    - Warm, with a few coconut flakes or a little more cinnamon on top.
+  storage:
+    - Without yogurt, keeps 2 days in the fridge. Reheat and add the yogurt just before serving.

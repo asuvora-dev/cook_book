@@ -1,0 +1,45 @@
+# Shared data for both languages. See recipes/README.md for every field.
+category: baking-desserts
+meal: [breakfast, snack]
+servings: 2
+active_time: 15
+total_time: 45
+added: 2026-12-30
+photo: photo.jpg
+
+ingredients:
+  - id: apples
+    amount: 2
+    unit: pcs
+    en: firm apples, medium, peel on
+    ua: тверді яблука, середні, зі шкіркою
+  - id: pumpkin
+    amount: 20
+    unit: g
+    en: pumpkin seeds, shelled, unsalted
+    ua: гарбузове насіння, очищене, несолоне
+  - id: sunflower
+    amount: 20
+    unit: g
+    en: sunflower seeds, shelled, unsalted
+    ua: соняшникове насіння, очищене, несолоне
+  - id: honey
+    amount: 1
+    unit: tbsp
+    en: honey
+    ua: мед
+  - id: cinnamon
+    amount: 0.5
+    unit: tsp
+    en: ground cinnamon
+    ua: мелена кориця
+  - id: water
+    amount: 50
+    unit: ml
+    en: water, for the dish
+    ua: вода, у форму
+  - id: yogurt
+    amount: 60
+    unit: g
+    en: thick Greek yogurt
+    ua: густий грецький йогурт
