@@ -1,0 +1,39 @@
+title: Oatmeal with Tuna, Avocado & Poached Egg
+summary: A savoury breakfast oatmeal with garlic olive oil, flaked tuna, ripe avocado and a soft poached egg. Filling and ready in 25 minutes.
+equipment: [Medium pot, Small pot, Small frying pan, Slotted spoon, Fork]
+
+steps:
+  - title: Prepare the toppings
+    text: Open the tuna and drain it. Peel the avocado ({avocado}) and slice it. Chop the garlic ({garlic}) finely.
+    uses: [tuna, avocado, garlic]
+  - title: Cook the oatmeal
+    timer: 5m
+    text: Bring {water} water and {salt} salt to a boil in a medium pot. Add {oats} oats and cook on medium heat for 5 min, stirring often, until thick and creamy.
+    uses: [water, salt, oats]
+  - title: Warm the garlic
+    timer: 1m
+    text: While the oats cook, warm {oil} olive oil in a small pan on low heat. Add the garlic and cook for 1 min, until it smells sweet but is not brown. Take the pan off the heat.
+    uses: [oil]
+  - title: Poach the eggs
+    timer: 3m
+    text: Bring a small pot of water to a gentle simmer. Crack each egg ({eggs}) into a cup, then slide it carefully into the water. Cook for 3 min, until the white is set and the yolk is still runny. Lift out with a slotted spoon and drain on a paper towel.
+    uses: [eggs]
+  - title: Build the bowls
+    text: Divide the oatmeal between bowls. Top with the tuna, avocado and a poached egg. Spoon the garlic oil over the top, then add pepper and Parmesan if you like. Serve at once.
+    uses: [pepper, parmesan]
+
+notes:
+  why:
+    - Oats cooked in salted water taste like a savoury porridge, which pairs well with tuna and avocado.
+    - The runny yolk works as a sauce for the whole bowl.
+  tips:
+    - Break the tuna into flakes with a fork before you add it.
+    - Poach the eggs in batches if your pot is small. Keep the first ones warm in a bowl of warm water.
+    - For a looser oatmeal, stir in a splash of hot water at the end.
+  substitutions:
+    - Use tuna in water for a lighter bowl, or in olive oil for a richer one.
+    - A fried or soft-boiled egg works if you do not want to poach.
+  serving:
+    - Add a squeeze of lemon, chilli flakes or a few fresh herbs on top.
+  storage:
+    - Best fresh. Avocado browns quickly, so do not make the bowls ahead.

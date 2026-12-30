@@ -1,0 +1,56 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshot (IMG_4455). The source has no steps; steps, times and some amounts are ours.
+category: fish-seafood
+meal: [breakfast]
+servings: 2
+active_time: 20
+total_time: 25
+added: 2026-12-30
+
+ingredients:
+  - id: oats
+    amount: 150
+    unit: g
+    en: rolled oats
+    ua: вівсяні пластівці
+  - id: water
+    amount: 450
+    unit: ml
+    en: water, for the oats
+    ua: вода, для вівсянки
+  - id: salt
+    amount: 0.5
+    unit: tsp
+    en: salt
+    ua: сіль
+  - id: eggs
+    amount: 2
+    unit: pcs
+    en: eggs
+    ua: яйця
+  - id: tuna
+    amount: 1
+    unit: can
+    en: canned tuna (about 150 g), drained
+    ua: консервований тунець (близько 150 г), без рідини
+  - id: avocado
+    amount: 1
+    unit: pcs
+    en: ripe avocado
+    ua: стигле авокадо
+  - id: garlic
+    amount: 1
+    unit: clove
+    en: garlic
+    ua: часник
+  - id: oil
+    amount: 1
+    unit: tbsp
+    en: olive oil
+    ua: оливкова олія
+  - id: pepper
+    en: black pepper
+    ua: чорний перець
+  - id: parmesan
+    en: Parmesan, grated (optional)
+    ua: пармезан, тертий (за бажанням)
