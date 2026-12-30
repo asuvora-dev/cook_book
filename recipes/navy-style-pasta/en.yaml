@@ -9,7 +9,7 @@ steps:
   - title: Fry the vegetables
     timer: 5m
     text: Heat {oil} sunflower oil in a large frying pan. Fry the onion, garlic and carrot for about 5 min, stirring, until they soften. You can add a piece of butter for extra flavour.
-    uses: [butter]
+    uses: [oil, onion, garlic, carrot, butter]
   - title: Brown the mince
     timer: 12m
     text: Add the pork mince ({mince}) to the pan. Fry for 10–15 min, stirring often and breaking up the lumps.
@@ -24,9 +24,11 @@ steps:
     uses: [pasta]
   - title: Mix
     text: Add the pasta to the mince and stir well. Taste and add salt and pepper if needed.
+    uses: [pasta, mince, salt, pepper]
   - title: Rest and serve
     timer: 5m
     text: Leave the pasta for 5 min so it takes up the flavour. Sprinkle with the chopped herbs and serve hot.
+    uses: [herbs]
 
 notes:
   tips:
