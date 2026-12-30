@@ -1,0 +1,37 @@
+title: Tzatziki
+summary: A cool Greek yogurt sauce with cucumber, garlic, lemon and fresh herbs. Serve it as a dip or with grilled meat and fish.
+equipment: [Grater, Large bowl, Clean towel]
+
+steps:
+  - title: Grate the cucumber
+    text: Grate the cucumber ({cucumber}) on a coarse grater. Squeeze it hard in your hands or in a clean towel, and pour away the liquid.
+    uses: [cucumber]
+  - title: Prepare the flavourings
+    text: Crush the garlic ({garlic}). Grate the zest of the lemon ({lemon}) and squeeze its juice. Take the leaves from the dill ({dill}) and mint ({mint}) sprigs and chop them finely.
+    uses: [garlic, lemon, dill, mint]
+  - title: Mix the sauce
+    text: In a large bowl, stir {yogurt} yogurt with the squeezed cucumber, garlic, lemon zest and juice, dill and mint. Add {salt} salt, {pepper} black pepper and a pinch of sugar.
+    uses: [yogurt, cucumber, garlic, lemon, dill, mint, salt, pepper, sugar]
+  - title: Add the oil
+    text: Stir in {oil} olive oil. Taste and add more salt or lemon juice if you like.
+    uses: [oil, salt, lemon]
+  - title: Chill
+    timer: 30m
+    text: Cover the sauce and put it in the fridge for 30 min, so the flavours blend.
+  - title: Serve
+    text: Stir once more and serve cold with grilled meat or fish, pita or salads.
+
+notes:
+  why:
+    - Squeezing the grated cucumber keeps the sauce thick instead of watery.
+    - Chilling lets the garlic, herbs and lemon blend into the yogurt.
+  tips:
+    - Taste after chilling. Cold food tastes less salty, so you may need a little more salt.
+    - Garlic gets stronger as the sauce stands, so start with less.
+  substitutions:
+    - No Greek yogurt? Use thick plain yogurt. If it is thin, strain it through a clean cloth for 1 hour first.
+  serving:
+    - Serve with grilled meat such as kebab or shashlik, or with grilled salmon.
+    - Serve with pita bread as a dip, or alongside salads.
+  storage:
+    - Keeps in a closed container in the fridge for up to 2 days. Stir before serving, because the cucumber may release a little liquid.

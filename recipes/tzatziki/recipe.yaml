@@ -1,0 +1,61 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's Instagram screenshot (IMG_8311). The source has no method. Steps, servings, times, cucumber weight, garlic, spoon amounts and storage are our estimates.
+category: vegetables
+meal: [lunch, dinner, snack]
+servings: 6          # not in the source; our estimate
+active_time: 15
+total_time: 45
+added: 2026-12-30
+
+ingredients:
+  - id: yogurt
+    amount: 500
+    unit: g
+    en: Greek yogurt
+    ua: грецький йогурт
+  - id: cucumber
+    amount: 250
+    unit: g
+    en: large cucumber
+    ua: великий огірок
+  - id: garlic
+    amount: 1.5
+    unit: clove
+    en: garlic
+    ua: часник
+  - id: lemon
+    amount: 0.5
+    unit: pcs
+    en: lemon (zest and juice)
+    ua: лимон (цедра й сік)
+  - id: dill
+    amount: 3
+    unit: pcs
+    en: fresh dill (sprigs)
+    ua: свіжий кріп (гілочок)
+  - id: mint
+    amount: 2
+    unit: pcs
+    en: fresh mint (sprigs)
+    ua: свіжа м’ята (гілочок)
+  - id: salt
+    amount: 0.5
+    unit: tsp
+    en: salt
+    ua: сіль
+  - id: pepper
+    amount: 0.5
+    unit: tsp
+    en: black pepper
+    ua: чорний перець
+  - id: sugar
+    amount: 1
+    unit: pinch
+    scale: false
+    en: sugar
+    ua: цукор
+  - id: oil
+    amount: 20
+    unit: ml
+    en: olive oil
+    ua: оливкова олія
