@@ -1,0 +1,30 @@
+title: Citrus & Rosemary Water
+summary: Cold water with orange, grapefruit and a sprig of rosemary. Fresh, lightly scented and tastes like a summer holiday.
+equipment: [Large jug, Sharp knife, Chopping board]
+
+steps:
+  - title: Cut the citrus
+    text: Wash the orange and the grapefruit well. Cut them, with the peel on, into thin wedges, take out any seeds and weigh {orange} orange and {grapefruit} grapefruit.
+  - title: Fill the jug
+    text: Put the orange and grapefruit segments in the jug. Rub the rosemary sprigs ({rosemary}) between your fingers to release the scent, then add them. Pour in {water} cold water.
+    uses: [orange, grapefruit, rosemary, water]
+  - title: Chill and infuse
+    timer: 30m
+    text: Cover the jug and put it in the fridge for 30 minutes so the flavours go into the water.
+  - title: Serve
+    text: Add ice cubes to the glasses, pour in the water and add a few fruit segments from the jug.
+    uses: [ice]
+
+notes:
+  why:
+    - Segments give a clean, fresh flavour. Squeezing the fruit would make the water cloudy and sharp.
+  tips:
+    - Take the rosemary out after the first hour or two. It turns bitter if it stays in too long.
+    - Start with water that is already cold from the fridge. The ice then melts more slowly and waters the drink down less.
+  substitutions:
+    - Use lemon or lime instead of grapefruit for a sharper, less bitter drink. For a milder, sweeter one, use more orange instead.
+    - For a citrus tonic with bubbles, infuse the fruit and rosemary in half the water, then top up with cold sparkling water just before serving.
+  serving:
+    - Serve very cold, in a clear jug so the fruit shows.
+  storage:
+    - Keep it in the fridge and drink it the same day. The citrus peel makes it bitter after that.
