@@ -4,7 +4,7 @@ category: baking-desserts
 meal: [breakfast, snack]
 servings: 8          # our estimate, Anna gave none (1 kg of cheese, 20 x 30 cm dish)
 active_time: 15
-total_time: 75       # 15 min prep + 45 min covered + up to 15 min uncovered
+total_time: 90       # 15 min prep + 45 min covered + up to 15 min uncovered + 15 min cooling
 added: 2026-12-31
 photo: photo.jpg
 
@@ -12,8 +12,8 @@ ingredients:
   - id: cheese
     amount: 1
     unit: kg
-    en: cottage cheese (tvorog / farmer's cheese, 4 packs of 250 g)
-    ua: кисломолочний сир (4 пачки по 250 г)
+    en: cottage cheese (tvorog / farmer's cheese, sold in packs of 250 g)
+    ua: кисломолочний сир (продається в пачках по 250 г)
   - id: eggs
     amount: 5
     unit: pcs

@@ -16,6 +16,7 @@ steps:
     text: Remove the foil and brush the top with {butter:20} melted butter. Bake 10–15 more minutes until golden. Check often.
     uses: [butter]
   - title: Cool and serve
+    timer: 10m
     text: Let it cool in the dish for 10–15 minutes so it holds its shape, then cut into squares.
 
 notes:
