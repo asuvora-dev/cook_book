@@ -1,0 +1,32 @@
+title: Cottage Cheese Casserole (Zapikanka)
+summary: Ukrainian baked cottage cheese with a soft middle and a golden top. Five simple ingredients, one dish.
+equipment: [Baking dish (about 20 × 30 cm), Large bowl, Foil, Brush or spoon]
+
+steps:
+  - title: Mix
+    text: In a large bowl, mix {cheese} cottage cheese, {eggs} eggs, {salt} salt, {sugar} white sugar and {semolina} semolina until smooth.
+  - title: Prepare the dish
+    text: Heat the oven to 200 °C. Grease the bottom and sides of the dish with {butter:15} butter so nothing sticks. Spoon in the mixture and level the top.
+    uses: [butter]
+  - title: Bake covered
+    timer: 45m
+    text: Cover the dish tightly with foil. Bake for 45 minutes.
+  - title: Brown the top
+    timer: 10m
+    text: Remove the foil and brush the top with {butter:20} melted butter. Bake 10–15 more minutes until golden. Check often.
+    uses: [butter]
+  - title: Cool and serve
+    timer: 10m
+    text: Let it cool in the dish for 10–15 minutes so it holds its shape, then cut into squares.
+
+notes:
+  why:
+    - Foil keeps the steam in, so the casserole sets without drying out. The top browns only once it is off.
+  tips:
+    - If the cheese is wet, drain it in a sieve first. A watery mix stays soft in the middle.
+    - For a sweeter casserole, use 5 tbsp of sugar.
+    - Let the mix stand 10 minutes before baking so the semolina swells (optional).
+  serving:
+    - Serve warm or cold with sour cream, jam, honey or fresh berries.
+  storage:
+    - Keeps 3 days in the fridge. Warm a slice for a minute in the microwave or a few minutes in the oven.

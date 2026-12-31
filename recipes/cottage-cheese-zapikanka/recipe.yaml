@@ -1,0 +1,42 @@
+# Shared data for both languages. See recipes/README.md for every field.
+# From Anna's voice dictation (2026-12-31).
+category: baking-desserts
+meal: [breakfast, snack]
+servings: 8          # our estimate, Anna gave none (1 kg of cheese, 20 x 30 cm dish)
+active_time: 15
+total_time: 90       # 15 min prep + 45 min covered + up to 15 min uncovered + 15 min cooling
+added: 2026-12-31
+photo: photo.jpg
+
+ingredients:
+  - id: cheese
+    amount: 1
+    unit: kg
+    en: cottage cheese (tvorog / farmer's cheese, sold in packs of 250 g)
+    ua: кисломолочний сир (продається в пачках по 250 г)
+  - id: eggs
+    amount: 5
+    unit: pcs
+    en: eggs
+    ua: яйця
+  - id: salt
+    amount: 1
+    unit: pinch
+    scale: false
+    en: salt
+    ua: сіль
+  - id: sugar
+    amount: 4
+    unit: tbsp
+    en: white sugar
+    ua: білий цукор
+  - id: semolina
+    amount: 4
+    unit: tbsp
+    en: semolina
+    ua: манна крупа
+  - id: butter
+    amount: 35
+    unit: g
+    en: butter
+    ua: вершкове масло
