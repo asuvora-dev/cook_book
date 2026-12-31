@@ -6,7 +6,7 @@ servings: 8          # our estimate, Anna gave none (1 kg of cheese, 20 x 30 cm 
 active_time: 15
 total_time: 75       # 15 min prep + 45 min covered + up to 15 min uncovered
 added: 2026-12-31
-# photo: photo.jpg   # added after Anna's OK
+photo: photo.jpg
 
 ingredients:
   - id: cheese
